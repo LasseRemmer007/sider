@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>REMMER CALLING – rederispil i Amiga-stil</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a1430;--pan:#16244c;--pan2:#0f1a3a;--hi:#7f9be0;--lo:#050a1c;--txt:#eef2ff;--dim:#8a98c8;--or:#ff9a1a;--rd:#e8402a;--gn:#5cd65c;--yl:#ffe066;--btn:#b8bccc;--btnhi:#f0f2fa;--btnlo:#5a5e70}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#000;overflow:hidden;font-family:'VT323',ui-monospace,Menlo,Consolas,monospace}
+#wrap{position:absolute;left:50%;top:50%;width:960px;height:640px;margin:-320px 0 0 -480px;transform-origin:50% 50%}
+#screen{position:relative;width:960px;height:640px;background:var(--bg);color:var(--txt);font-size:20px;line-height:1.05;overflow:hidden;user-select:none}
+canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+.scr{position:absolute;inset:0;display:none}
+.scr.on{display:block}
+.topbar{height:28px;display:flex;align-items:center;gap:18px;padding:0 10px;background:linear-gradient(#e9ecf8,#b9bfd6);color:#0b1a4a;border-bottom:2px solid #000;font-size:21px;white-space:nowrap}
+.topbar b{color:#a0300a}
+.topbar .sp{flex:1}
+.btn{display:inline-block;background:var(--btn);color:#10142a;border:2px solid;border-color:var(--btnhi) var(--btnlo) var(--btnlo) var(--btnhi);font:inherit;font-size:20px;padding:2px 10px 1px;cursor:pointer;text-transform:uppercase;white-space:nowrap;line-height:1.05}
+.btn:hover{background:#d4d8e6}
+.btn:active,.btn.on{border-color:var(--btnlo) var(--btnhi) var(--btnhi) var(--btnlo);background:#9ea3b6}
+.btn.or{background:var(--or);color:#2a1000}
+.btn.or:hover{background:#ffb44d}
+.btn.rd{background:#e06050;color:#1a0000}
+.btn[disabled]{opacity:.45;pointer-events:none}
+.btn.sm{font-size:18px;padding:0 6px}
+.panel{background:var(--pan);border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi)}
+.inset{background:var(--pan2);border:2px solid;border-color:var(--lo) var(--hi) var(--hi) var(--lo)}
+.ttl{background:repeating-linear-gradient(#ff9a1a 0 2px,#e8602a 2px 4px);color:#1a0800;padding:2px 8px;font-size:21px;text-transform:uppercase;letter-spacing:1px;border-bottom:2px solid #000}
+.ttl.bl{background:repeating-linear-gradient(#5f86e8 0 2px,#3a5cc0 2px 4px);color:#fff}
+table{border-collapse:collapse;width:100%}
+th{color:var(--or);text-align:left;font-weight:normal;padding:1px 6px;border-bottom:1px solid #34467e;font-size:19px}
+td{padding:1px 6px;font-size:19px;white-space:nowrap}
+tr.sel td{background:#2b4590}
+tr.hov:hover td{background:#22397a;cursor:pointer}
+tr.no td{color:#5f6c98}
+.num{text-align:right}
+.g{color:var(--gn)}.r{color:#ff6a50}.y{color:var(--yl)}.o{color:var(--or)}.d{color:var(--dim)}
+.blink{animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:.25}}
+#modalBack{position:absolute;inset:0;background:rgba(0,4,20,.55);display:none;z-index:50}
+#modal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:600px;max-height:600px;overflow:auto;z-index:51;display:none}
+#modal .body{padding:12px 16px;font-size:21px;line-height:1.15}
+#modal .body p{margin:0 0 10px}
+#modal .btns{display:flex;flex-wrap:wrap;gap:8px;padding:0 16px 14px;justify-content:flex-end}
+#modal canvas{margin:0 auto 10px;border:2px solid #000}
+input[type=text],select{font:inherit;font-size:21px;background:#000;color:var(--yl);border:2px solid;border-color:var(--lo) var(--hi) var(--hi) var(--lo);padding:2px 6px}
+input[type=range]{width:100%;accent-color:var(--or)}
+.scroll{overflow-y:auto}
+.scroll::-webkit-scrollbar{width:12px}.scroll::-webkit-scrollbar-thumb{background:var(--btn);border:2px solid;border-color:var(--btnhi) var(--btnlo) var(--btnlo) var(--btnhi)}.scroll::-webkit-scrollbar-track{background:#0a1028}
+.kv{display:flex;justify-content:space-between;padding:1px 0}
+.kv span:first-child{color:var(--dim)}
+.tabs{display:flex;gap:6px;padding:6px}
+#tip{position:absolute;pointer-events:none;background:#000;border:1px solid var(--or);color:var(--txt);padding:2px 6px;font-size:18px;display:none;z-index:40;white-space:nowrap}
+.bar{height:12px;background:#000;border:1px solid #445;position:relative;display:inline-block;width:80px;vertical-align:middle}
+.bar i{position:absolute;left:0;top:0;bottom:0}
+</style>
+</head>
+<body>
+<div id="wrap"><div id="screen">
+
+<!-- TITEL -->
+<div id="sTitle" class="scr">
+  <canvas id="cTitle" width="480" height="320" style="width:960px;height:640px"></canvas>
+  <div id="titleMenu" style="position:absolute;left:0;right:0;top:330px;display:flex;flex-direction:column;align-items:center;gap:10px">
+    <button class="btn or" style="width:280px;font-size:24px" onclick="UI.newGameScreen()">Nyt rederi</button>
+    <button class="btn" id="bLoad" style="width:280px;font-size:24px" onclick="UI.loadGame()">Fortsæt gemt spil</button>
+    <button class="btn" style="width:280px;font-size:24px" onclick="UI.howTo()">Sådan spiller du</button>
+    <button class="btn" id="bSnd" style="width:280px;font-size:24px" onclick="UI.toggleSound()">Lyd: til</button>
+  </div>
+</div>
+
+<!-- NYT SPIL -->
+<div id="sNew" class="scr">
+  <canvas id="cNew" width="480" height="320" style="width:960px;height:640px;position:absolute;inset:0"></canvas>
+  <div class="panel" style="position:absolute;left:180px;top:90px;width:600px">
+    <div class="ttl">Stift dit rederi</div>
+    <div style="padding:14px 18px;display:grid;grid-template-columns:170px 1fr;gap:10px 12px;align-items:center">
+      <span>Rederiets navn</span><input type="text" id="inFirma" maxlength="22" value="Remmer Shipping">
+      <span>Direktør</span><input type="text" id="inReder" maxlength="22" value="Lasse Remmer">
+      <span>Hjemhavn</span><select id="inHjem"></select>
+      <span>Rederiets farve</span><div id="inColors" style="display:flex;gap:6px"></div>
+      <span>Sværhed</span><select id="inDiff">
+        <option value="0">Let – 18 mio. kr. i startkapital</option>
+        <option value="1" selected>Normal – 12 mio. kr.</option>
+        <option value="2">Svær – 8 mio. kr. og dyrere lån</option>
+      </select>
+    </div>
+    <div style="padding:0 18px 12px;color:var(--dim);font-size:19px">Mål: Byg en nettoformue på 250 mio. kr. før 1. januar 2042. Går kassen i minus tre måneder i træk, er det konkurs.</div>
+    <div style="display:flex;justify-content:space-between;padding:0 18px 16px">
+      <button class="btn" onclick="UI.show('sTitle')">Tilbage</button>
+      <button class="btn or" onclick="UI.startGame()">Åbn kontoret</button>
+    </div>
+  </div>
+</div>
+
+<!-- KONTOR -->
+<div id="sOffice" class="scr">
+  <div class="topbar"><span>REMMER CALLING</span><span id="tbFirma"></span><span class="sp"></span><span id="tbDate"></span><span>Kasse: <b id="tbCash"></b></span></div>
+  <canvas id="cMap" width="480" height="192" style="width:960px;height:384px;cursor:crosshair"></canvas>
+  <div style="position:absolute;left:0;top:412px;width:640px;height:228px" class="panel">
+    <div class="ttl bl" style="display:flex;justify-content:space-between"><span>Flåden</span><span id="fleetSum" style="font-size:19px"></span></div>
+    <div class="scroll" style="height:196px"><table id="fleetTab"></table></div>
+  </div>
+  <div style="position:absolute;left:640px;top:412px;width:320px;height:228px" class="panel">
+    <div style="padding:4px 10px 0;font-size:18px;line-height:.98" id="stats"></div>
+    <div style="display:flex;gap:5px;padding:4px 10px;flex-wrap:wrap">
+      <button class="btn or" id="bRun" style="width:136px" onclick="UI.toggleRun()">▶ Sejl</button>
+      <button class="btn" id="bSpd" style="width:70px" onclick="UI.cycleSpeed()">x1</button>
+      <button class="btn" style="width:76px" onclick="UI.menu()">Menu</button>
+      <button class="btn" style="width:144px" onclick="UI.broker()">Skibsmægler</button>
+      <button class="btn" style="width:144px" onclick="UI.bank()">Bank</button>
+      <button class="btn" style="width:144px" onclick="UI.accounts()">Regnskab</button>
+      <button class="btn" style="width:144px" onclick="UI.saveGame(true)">Gem spil</button>
+    </div>
+  </div>
+</div>
+
+<!-- HAVN -->
+<div id="sPort" class="scr">
+  <div class="topbar"><span id="ptTitle"></span><span class="sp"></span><span id="ptDate"></span><span>Kasse: <b id="ptCash"></b></span></div>
+  <canvas id="cPort" width="480" height="132" style="width:960px;height:264px"></canvas>
+  <div class="panel" style="position:absolute;left:0;top:292px;width:300px;height:348px">
+    <div class="ttl bl" id="psName"></div>
+    <div id="psInfo" style="padding:6px 10px;font-size:19px"></div>
+  </div>
+  <div class="panel" style="position:absolute;left:300px;top:292px;width:660px;height:348px">
+    <div class="tabs" id="psTabs"></div>
+    <div id="psBody" class="scroll" style="height:290px;padding:0 10px 10px"></div>
+  </div>
+</div>
+
+<!-- KAJMANØVRE -->
+<div id="sDock" class="scr">
+  <canvas id="cDock" width="480" height="300" style="width:960px;height:600px"></canvas>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:40px;display:flex;gap:6px;align-items:center;justify-content:center;background:#000">
+    <button class="btn sm" data-k="ArrowLeft">◄ Ror</button>
+    <button class="btn sm" data-k="ArrowRight">Ror ►</button>
+    <button class="btn sm" data-k="ArrowUp">▲ Fart</button>
+    <button class="btn sm" data-k="ArrowDown">▼ Fart</button>
+    <button class="btn sm" data-k="KeyA">◄ Bovpropel</button>
+    <button class="btn sm" data-k="KeyD">Bovpropel ►</button>
+    <button class="btn sm rd" onclick="DOCK.giveUp()">Kald slæbebåd</button>
+  </div>
+</div>
+
+<!-- SLUT -->
+<div id="sEnd" class="scr">
+  <canvas id="cEnd" width="480" height="320" style="width:960px;height:640px;position:absolute;inset:0"></canvas>
+  <div class="panel" style="position:absolute;left:200px;top:120px;width:560px">
+    <div class="ttl" id="endTitle"></div>
+    <div id="endBody" style="padding:14px 18px;font-size:21px"></div>
+    <div style="padding:0 18px 16px;text-align:right"><button class="btn or" onclick="UI.toTitle()">Til hovedmenuen</button></div>
+  </div>
+</div>
+
+<div id="modalBack"></div>
+<div id="modal" class="panel"><div class="ttl" id="mTitle"></div><div class="body" id="mBody"></div><div class="btns" id="mBtns"></div></div>
+<div id="tip"></div>
+</div></div>
+
+<script>
+'use strict';
+/* ================================================================
+   REMMER CALLING – et originalt rederispil i retro Amiga-stil
+   ================================================================ */
+const $=s=>document.querySelector(s);
+const R=Math.random;
+const rnd=(a,b)=>a+R()*(b-a);
+const rint=(a,b)=>Math.floor(rnd(a,b+1));
+const pick=a=>a[Math.floor(R()*a.length)];
+const clamp=(v,a,b)=>v<a?a:v>b?b:v;
+function mulberry(seed){return function(){seed|=0;seed=seed+0x6D2B79F5|0;let t=Math.imul(seed^seed>>>15,1|seed);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function hs(s){let h=2166136261;for(const c of String(s)){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
+const NF=new Intl.NumberFormat('da-DK',{maximumFractionDigits:0});
+const kr=n=>NF.format(Math.round(n))+' kr';
+const mio=n=>(n/1e6).toLocaleString('da-DK',{minimumFractionDigits:1,maximumFractionDigits:1})+' mio';
+const MDR=['jan','feb','mar','apr','maj','jun','jul','aug','sep','okt','nov','dec'];
+const START=Date.UTC(2027,0,1), END_DAY=Math.round((Date.UTC(2042,0,1)-START)/864e5);
+const dateOf=d=>new Date(START+Math.floor(d)*864e5);
+const dstr=d=>{const x=dateOf(d);return x.getUTCDate()+'. '+MDR[x.getUTCMonth()]+' '+x.getUTCFullYear()};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+/* ---------------- DATA: havne ---------------- */
+const PORTS=[
+ {id:'esb',navn:'Esbjerg',land:'Danmark',lon:8.45,lat:55.47,kl:'nord',str:1,fu:1.08,yd:1.05,ex:{styk:3,koel:2,bulk:1}},
+ {id:'cph',navn:'København',land:'Danmark',lon:12.62,lat:55.69,kl:'nord',str:2,fu:1.1,yd:1.1,ex:{styk:3,cont:2,koel:1}},
+ {id:'rtm',navn:'Rotterdam',land:'Holland',lon:4.05,lat:51.95,kl:'nord',str:3,fu:.95,yd:1,ex:{cont:4,olie:3,styk:2,bulk:1}},
+ {id:'rkv',navn:'Reykjavik',land:'Island',lon:-21.95,lat:64.15,kl:'kold',str:1,fu:1.25,yd:1.3,ex:{koel:4,styk:1}},
+ {id:'lis',navn:'Lissabon',land:'Portugal',lon:-9.2,lat:38.7,kl:'mild',str:2,fu:1,yd:.95,ex:{styk:2,koel:1,cont:1,bulk:1}},
+ {id:'mrs',navn:'Marseille',land:'Frankrig',lon:5.33,lat:43.3,kl:'mild',str:2,fu:1,yd:1.05,ex:{styk:2,olie:2,cont:1}},
+ {id:'pir',navn:'Piræus',land:'Grækenland',lon:23.62,lat:37.94,kl:'mild',str:2,fu:.98,yd:.85,ex:{cont:2,styk:2,koel:1}},
+ {id:'los',navn:'Lagos',land:'Nigeria',lon:3.4,lat:6.43,kl:'trop',str:2,fu:.85,yd:1.4,ex:{olie:4,koel:1,styk:1}},
+ {id:'cpt',navn:'Kapstaden',land:'Sydafrika',lon:18.42,lat:-33.9,kl:'mild',str:2,fu:1,yd:1,ex:{bulk:3,koel:2,styk:1},bjerg:'taffel'},
+ {id:'dxb',navn:'Dubai',land:'Emiraterne',lon:55.28,lat:25.27,kl:'orken',str:3,fu:.75,yd:.9,ex:{olie:5,cont:2,styk:1}},
+ {id:'bom',navn:'Mumbai',land:'Indien',lon:72.84,lat:18.94,kl:'trop',str:3,fu:.95,yd:.8,ex:{styk:3,cont:2,bulk:2}},
+ {id:'sin',navn:'Singapore',land:'Singapore',lon:103.82,lat:1.26,kl:'trop',str:3,fu:.85,yd:.9,ex:{cont:4,olie:2,styk:2}},
+ {id:'sha',navn:'Shanghai',land:'Kina',lon:121.8,lat:31.25,kl:'mild',str:3,fu:.95,yd:.7,ex:{cont:5,styk:3,bulk:1}},
+ {id:'tyo',navn:'Tokyo',land:'Japan',lon:139.75,lat:35.45,kl:'mild',str:3,fu:1.1,yd:1,ex:{cont:3,styk:3},bjerg:'kegle'},
+ {id:'syd',navn:'Sydney',land:'Australien',lon:151.2,lat:-33.86,kl:'mild',str:2,fu:1.05,yd:1.15,ex:{bulk:4,koel:2,styk:1}},
+ {id:'lax',navn:'Los Angeles',land:'USA',lon:-118.25,lat:33.73,kl:'orken',str:3,fu:1.05,yd:1.15,ex:{cont:3,styk:2,olie:1}},
+ {id:'van',navn:'Vancouver',land:'Canada',lon:-123.1,lat:49.29,kl:'kold',str:2,fu:1,yd:1.1,ex:{bulk:4,styk:1,cont:1},bjerg:'tind'},
+ {id:'vap',navn:'Valparaíso',land:'Chile',lon:-71.7,lat:-33.03,kl:'mild',str:1,fu:1.05,yd:1.05,ex:{bulk:3,koel:3},bjerg:'tind'},
+ {id:'bue',navn:'Buenos Aires',land:'Argentina',lon:-58.37,lat:-34.6,kl:'mild',str:2,fu:.95,yd:1,ex:{bulk:4,koel:3}},
+ {id:'sts',navn:'Santos',land:'Brasilien',lon:-46.3,lat:-23.96,kl:'trop',str:2,fu:.95,yd:.95,ex:{bulk:4,koel:2,styk:1}},
+ {id:'nyc',navn:'New York',land:'USA',lon:-74.02,lat:40.62,kl:'nord',str:3,fu:1.05,yd:1.2,ex:{cont:3,styk:3,olie:1}},
+ {id:'hou',navn:'Houston',land:'USA',lon:-94.9,lat:29.3,kl:'orken',str:2,fu:.8,yd:1.05,ex:{olie:5,bulk:2}},
+ {id:'nuk',navn:'Nuuk',land:'Grønland',lon:-51.75,lat:64.17,kl:'kold',str:1,fu:1.4,yd:1.5,ex:{koel:4,styk:1},bjerg:'tind'},
+];
+const NP=PORTS.length;
+/* sø-knudepunkter for ruteberegning */
+const WP={nsea:[4,55.6],skag2:[7.5,57.7],skag:[10.7,58],katt:[11.4,57],ores:[12.7,56.1],dover:[1.6,51],chan:[-1.5,50.1],ushant:[-5.8,48.7],finis:[-10,43.3],roca:[-10,38.6],vinc:[-9.4,36.7],gib:[-5.6,35.95],medw:[5,38],sicil:[12,37.2],kyth:[23.2,36],male:[23.5,36.4],mede:[26,34.3],psaid:[32.3,31.6],suez:[32.6,29.7],reds:[38,21],bab:[43.4,12.6],aden:[50,12.5],arab:[60,15],horm:[56.5,26.5],lacc:[74,10],ceyl:[80.5,5],malN:[96,6.5],malS:[101,2.8],sstr:[104.4,1.15],scs:[109,8],luzon:[120.8,20.5],tws:[119.5,24],ecs:[123,29],japS:[131.5,30.5],japE:[140,34.3],pacN:[180,44],pacNE:[-135,42],jdf:[-124.8,48.45],haro:[-123.25,48.75],mari:[145,12],png:[162,-8],coral:[158,-24],pacC:[-160,8],tasm:[165,-32],kerm:[-178,-30],pacS:[-140,-28],bang:[107,-2.9],sunda:[105.8,-6],javaS:[105,-12],leeu:[114,-36],bight:[141,-39.5],bass:[146,-39.6],howe:[150.5,-38],agul:[20,-36.5],durb:[33,-31],moz:[40.5,-18],som:[52,3],angola:[8,-15],gulfg:[5,0],guin:[-12,3],dakar:[-19,14],canar:[-11.5,30],azor:[-28,38],bermu:[-64,32],hatt:[-74,35],nant:[-69.5,40.3],newf:[-50,45.5],atlN:[-35,47],fair:[-1.6,59.55],faroe:[-7,61],icel:[-20,63.1],farew:[-44,59],nukW:[-53,63.8],antil:[-61,14.1],carib:[-75,15],wind:[-73.5,20.2],flor:[-80,24.2],fla2:[-79.5,27.5],yuc:[-85.8,21.6],gulf:[-88,25.5],panC:[-79.9,9.6],panP:[-79.5,8.7],cam:[-90,11],cabo:[-110,21],baja:[-117,27],conc:[-121,33.5],galap:[-84,0],peru:[-79,-16],hornW:[-78,-48],horn:[-67,-57],hornE:[-62,-45],plata:[-55,-35.5],abrol:[-37,-18],natal:[-33,-6]};
+const EDGES=`esb-nsea cph-ores rtm-nsea rtm-dover rkv-icel lis-roca lis-vinc mrs-medw pir-male los-gulfg los-guin cpt-agul cpt-angola dxb-horm bom-arab bom-lacc sin-sstr sha-ecs sha-tws tyo-japE syd-howe syd-coral syd-tasm lax-conc lax-pacC lax-baja van-haro vap-peru vap-hornW bue-plata sts-abrol sts-plata nyc-hatt nyc-nant hou-gulf nuk-nukW
+nsea-skag2 skag2-skag skag-katt katt-ores nsea-fair nsea-dover dover-chan chan-ushant ushant-finis ushant-atlN finis-roca roca-vinc vinc-gib finis-azor vinc-canar roca-azor gib-medw medw-sicil sicil-kyth kyth-male kyth-mede mede-psaid psaid-suez suez-reds reds-bab bab-aden aden-arab aden-som arab-horm arab-lacc lacc-ceyl arab-ceyl ceyl-malN ceyl-javaS malN-malS malS-sstr sstr-scs sstr-bang agul-angola howe-coral coral-tasm conc-pacC scs-luzon scs-tws luzon-japS tws-ecs ecs-japS japS-japE japE-pacN japE-mari mari-png mari-luzon png-coral png-pacC tasm-kerm kerm-pacS pacS-peru pacN-pacNE pacNE-jdf jdf-haro pacNE-conc pacC-cam cam-panP cam-cabo cabo-baja baja-conc panP-galap galap-peru peru-hornW hornW-horn horn-hornE hornE-plata plata-abrol abrol-natal natal-antil natal-dakar natal-gulfg natal-agul abrol-agul bang-sunda sunda-javaS javaS-leeu leeu-bight leeu-agul bight-bass bass-howe agul-durb durb-moz moz-som som-arab angola-gulfg gulfg-guin guin-dakar dakar-canar dakar-antil canar-azor azor-bermu bermu-hatt bermu-antil hatt-nant hatt-fla2 fla2-flor flor-gulf gulf-yuc yuc-carib carib-panC carib-wind wind-bermu carib-antil panC-panP nant-newf newf-atlN newf-farew atlN-azor fair-faroe faroe-icel icel-farew farew-nukW faroe-atlN`;
+const CANAL={'psaid-suez':'Suezkanalen','panC-panP':'Panamakanalen'};
+
+/* ---------------- DATA: skibe og last ---------------- */
+const TYPES={
+ kyst:{navn:'Kystjager',kl:'Kystskib',cap:3500,kn:12,fuel:6,tank:300,pris:7e6,drift:5000,kinds:['styk','bulk'],L:26,turn:1.5,acc:.9,desc:'Lille og billig. Klarer stykgods og løs last på korte ture.'},
+ koel:{navn:'Isfugl',kl:'Køleskib',cap:9000,kn:19,fuel:34,tank:1000,pris:26e6,drift:18000,kinds:['koel','styk'],L:34,turn:1.2,acc:.7,desc:'Hurtig og med kølerum. Frugt, fisk og kød betaler godt.'},
+ bulk:{navn:'Malmbjørn',kl:'Bulkskib',cap:32000,kn:13.5,fuel:32,tank:1400,pris:30e6,drift:22000,kinds:['bulk','styk'],L:42,turn:.85,acc:.45,desc:'Langsom slider til korn, kul og malm.'},
+ tank:{navn:'Tankhval',kl:'Tankskib',cap:60000,kn:14,fuel:45,tank:2200,pris:50e6,drift:26000,kinds:['olie'],L:46,turn:.75,acc:.4,desc:'Kæmpe lastrum, men kun til olie og brændstof.'},
+ cont:{navn:'Kassedrage',kl:'Containerskib',cap:24000,kn:20,fuel:75,tank:2600,pris:58e6,drift:30000,kinds:['cont','styk'],L:44,turn:1,acc:.55,desc:'Hurtigt og tørstigt. Containerfragt er rigtig god forretning.'},
+};
+const KINDS={
+ styk:{navn:'Stykgods',lot:8000,rate:.047,goods:['maskindele','møbler','papirruller','stålbjælker','biler','landbrugsmaskiner','vindmøllevinger','byggematerialer']},
+ cont:{navn:'Containere',rate:.033,goods:['elektronik','tøj og sko','legetøj','husholdningsvarer','computerdele','sportsudstyr']},
+ bulk:{navn:'Løs last',rate:.017,goods:['hvede','kul','jernmalm','sojabønner','gødning','cement','majs','træflis']},
+ olie:{navn:'Olie',rate:.0135,goods:['råolie','diesel','jetbrændstof','fyringsolie','naftalen']},
+ koel:{navn:'Kølevarer',lot:10000,rate:.041,goods:['bananer','frossen fisk','oksekød','æbler','rejer','mejerivarer','citrusfrugt']},
+};
+const SPEEDS=[{id:'oko',navn:'Økonomi',v:.75,f:.42},{id:'norm',navn:'Normal',v:1,f:1},{id:'fuld',navn:'Fuld kraft',v:1.15,f:1.52}];
+const SHIPNAMES=['Havfruen','Nordlys','Stormsvalen','Jydepotten','Blå Ørn','Søulken','Fyrtårnet','Hvide Måge','Bølgebryderen','Remmer Star','Skumsprøjt','Polarstjernen','Gyldne Gås','Tordenskjold','Mågeskrig','Vestenvind','Ankerkæden','Lille Lasse','Tidevandet','Kompasrosen','Søløven','Morgenrøde'];
+
+/* ---------------- DATA: verdenskort (forenklede kyster) ---------------- */
+const LAND=[
+ // Nordamerika
+ [[-168,66],[-162,70],[-156,71.3],[-141,69.6],[-128,70],[-115,68.5],[-95,68],[-90,69],[-82,68.5],[-81,64],[-88,64],[-94,60],[-93,57],[-85,55.3],[-82,52.5],[-79.5,51.5],[-78.5,55],[-77,60],[-78,62.5],[-72,61.8],[-69.5,59],[-64.5,60.3],[-61.5,56],[-56,52.5],[-59,48],[-65,49.2],[-66,45],[-70,43.8],[-70.5,41.7],[-74,40.6],[-75.5,37],[-76,35],[-81,31.8],[-80.1,26.5],[-80.5,25.2],[-81.8,26.3],[-82.8,28],[-84.3,30],[-88,30.4],[-89.5,29],[-91,29.4],[-94.5,29.5],[-97.3,27.5],[-97.5,25.5],[-97.7,22],[-96.5,19.3],[-94.5,18.2],[-91,18.8],[-90.4,21],[-87,21.5],[-87.5,18.5],[-88.3,16],[-84,15.8],[-83.5,12],[-83.8,11],[-81.5,9],[-79.5,9.6],[-77.5,8.6],[-77.4,7.9],[-78.2,8.3],[-79.7,8.8],[-80.4,7.3],[-82,8.2],[-85.8,10],[-85.7,11.2],[-87.6,13.2],[-91.5,14],[-94,16],[-96.5,15.7],[-101,17.3],[-105.5,20.5],[-105.3,22.8],[-108,25.5],[-112,29.5],[-114.7,31.7],[-113,29],[-112.1,27],[-110,24],[-109.5,23.1],[-110.3,23.3],[-112.1,24.8],[-114.2,27.7],[-115.2,28],[-114.4,28.7],[-116.6,31.8],[-117.2,32.7],[-118.5,34],[-120.6,34.5],[-122.4,37.5],[-124,40.4],[-124.2,43.6],[-124,46.3],[-124.7,48.4],[-123.2,48.2],[-122.8,49],[-123.3,49.4],[-125,50.5],[-127.5,51],[-127.8,52.5],[-130,54.5],[-131,56],[-134.5,58],[-137,59],[-140.5,59.8],[-146,61],[-151.5,59.2],[-154,57.5],[-158,56.5],[-163,54.8],[-158,58.5],[-162,59.8],[-165,61],[-166,64.5]],
+ [[-123.4,48.3],[-124.6,48.6],[-128.3,50.7],[-127.5,50.9],[-125,50],[-123.9,49.3]],
+ [[-73,78],[-60,82],[-35,83.5],[-20,82],[-17,80],[-19,76],[-22,72],[-24,70],[-32,68],[-40,65.5],[-43,60],[-44.5,60],[-48,61],[-51,64],[-53.5,67],[-54,70],[-55,72.5],[-58,75.5],[-66,76.5]],
+ [[-22.7,63.8],[-18.8,63.4],[-15,64.3],[-13.5,65.2],[-14.8,66.3],[-17,66.2],[-20,66.1],[-22.5,66.4],[-24.4,65.6],[-22,65],[-24,64.6],[-22,64.3]],
+ [[-62,66.5],[-68,62],[-72,62.5],[-78,64.5],[-73,68],[-80,69.5],[-90,71.5],[-80,73.7],[-70,70.5]],
+ [[-80,76],[-90,77],[-95,80],[-80,83],[-62,82],[-75,79]],
+ [[-118,69],[-102,68],[-100,73],[-117,73]],
+ [[-84.9,21.9],[-82,23.1],[-77.5,21.8],[-74.2,20.2],[-77.7,19.9],[-78,20.7],[-82,22.3]],
+ [[-74.4,18.4],[-72.8,19.9],[-69.9,19.6],[-68.4,18.6],[-71.4,17.6],[-73.4,18.2]],
+ [[-78.3,18.4],[-76.2,18],[-77,17.8]],
+ // Sydamerika
+ [[-77.4,7.9],[-75.5,10.5],[-71.5,12.4],[-70,11.5],[-68,10.5],[-63,10.7],[-61,10.2],[-60,8.5],[-57,6],[-52,5],[-50,1.8],[-48.5,-1],[-44,-2.5],[-39,-3.5],[-35.2,-5.5],[-34.8,-7.5],[-35.3,-9.5],[-37.3,-12],[-39,-13.5],[-39.2,-17.5],[-40.5,-20.5],[-42,-23],[-44.5,-23.3],[-46.3,-24],[-48.5,-26],[-48.8,-28.5],[-50.5,-30.5],[-53,-33.5],[-55,-34.9],[-58.4,-34.5],[-57.2,-36.3],[-57.5,-38.2],[-62,-39],[-62.3,-40.6],[-65,-41],[-64.5,-42.5],[-65.5,-45],[-67.5,-46.5],[-65.8,-47.8],[-69,-51],[-68.5,-52.5],[-68.6,-54.8],[-66.5,-55],[-67.3,-55.9],[-70,-55.2],[-73,-53.5],[-74.5,-51],[-75.5,-48],[-74,-44],[-73.8,-41.5],[-73.5,-38],[-71.6,-33],[-71.5,-28.5],[-70.5,-23.5],[-70.3,-18.4],[-71.4,-17.5],[-76.2,-14],[-79.3,-7.5],[-81.3,-5.2],[-80.1,-2.5],[-80.1,.2],[-79,1.3],[-77.5,4],[-77.3,6.5]],
+ // Afrika
+ [[-5.9,35.8],[-2,35.1],[1,36.5],[5,36.8],[9.8,37.3],[11,37.1],[10.3,36.4],[11.1,35.2],[10.2,34.2],[11.5,33.1],[15.2,32.4],[19.5,30.4],[20.1,32.2],[23,32.6],[25,31.7],[29,30.9],[32.3,31.3],[32.5,29.9],[33.5,27.5],[35.5,24],[37.2,21],[38.5,18],[39.7,15.5],[41.5,13.5],[43.2,11.5],[44.5,10.4],[48,11.2],[51.2,11.8],[51,10.4],[49.5,6.5],[47.8,4.5],[45,1.6],[42,-1],[40.2,-2.8],[39.2,-4.7],[39.2,-8],[40.5,-10.5],[40.5,-15],[37,-17.5],[35.2,-21],[35.5,-24],[32.8,-26],[32.4,-28.8],[30.9,-30.7],[28,-33],[25.6,-34],[22,-34.2],[20,-34.8],[18.4,-34.2],[18.3,-33.3],[17.8,-31],[16.5,-28.6],[15.2,-26.5],[14.5,-22.5],[12,-18],[11.8,-16],[13.4,-12],[13.2,-9],[12.2,-6],[11.8,-4.2],[9.6,-1],[9.4,1],[9.8,3.5],[8.6,4.5],[6,4.3],[4.5,6.3],[3.4,6.4],[1,5.9],[-2,4.8],[-4.5,5.2],[-7.5,4.4],[-9.5,5.6],[-11.5,7],[-13.2,8.8],[-15,11],[-16.7,12.5],[-17.5,14.7],[-16.5,16.5],[-16.1,19],[-17,21],[-15.5,24],[-13.3,27.5],[-11.3,28.2],[-9.8,30],[-9.6,32.5],[-8.5,33.5],[-6.8,34.1]],
+ [[49.3,-12],[50.5,-15.5],[49.5,-17.5],[47.2,-25],[45.2,-25.5],[43.7,-23.5],[43.3,-21],[44.4,-19],[44,-17],[46.3,-15.8],[48,-13.5]],
+ // Eurasien
+ [[-5.6,36],[-6.3,36.6],[-7.4,37.2],[-8.9,37],[-8.8,38.5],[-9.5,38.8],[-8.8,40.5],[-8.9,42],[-9.3,43],[-8,43.7],[-4.5,43.4],[-1.8,43.4],[-1.2,45],[-1.2,46.2],[-2.2,47.2],[-4.5,47.8],[-4.7,48.4],[-3,48.8],[-1.6,48.7],[-1.9,49.7],[-.2,49.3],[1.6,50.2],[1.6,51],[3.2,51.4],[4.2,52],[4.7,53],[7,53.5],[8.6,53.9],[8.6,55.4],[8.1,56.5],[8.6,57.1],[10.6,57.75],[10.4,56.6],[10.9,56.4],[9.8,55],[10,54.5],[11,54],[13,54.5],[14.3,53.9],[16,54.3],[18.6,54.6],[19.9,54.4],[21,55.3],[21,56.8],[21.6,57.5],[23.5,57],[24.2,57.5],[23.5,59.3],[28,59.5],[30,60],[26,60.4],[22.8,59.9],[21.4,60.8],[21.5,62.5],[25.3,65],[23.5,65.8],[21.3,64.3],[19,63],[17.3,61],[18.9,59.8],[16.6,57.8],[16.4,56.6],[14.5,56.1],[12.9,55.4],[12.5,56.3],[11.9,57.6],[11.2,58.9],[10.5,59.2],[9.6,59],[8,58],[6.5,58.1],[5.5,59],[5,60.5],[5,62],[7,63],[10,64],[12,66],[14,67.5],[16,69],[19,70],[23.5,71],[28,71],[31,70],[33,69.3],[41,67.5],[44,68.5],[54,68.5],[60,69.8],[68,69.5],[73,72],[80,73],[88,75.5],[100,77.5],[106,77],[113,73.5],[128,72.5],[140,72.5],[150,71.5],[160,69.6],[170,70],[180,68.9],[180,65],[178,64.5],[176,62.5],[172,60.5],[166,60],[163,58],[162,56],[160,53],[156.7,51],[156,57],[160,61.5],[155,59.5],[148,59.3],[142,59],[137,54.5],[141,53],[140.5,48.5],[135.5,43.5],[132,43],[129.5,41],[128.3,38.5],[129.4,36],[129.3,35.2],[126.5,34.4],[126.2,36.7],[126.5,37.7],[124.8,39.6],[121.5,39],[121.4,40.8],[118,39],[117.7,38.4],[119.2,37.2],[122.5,37.3],[120.3,36],[119.2,34.8],[120.8,32.3],[121.8,31.2],[122,30],[121.5,28.5],[119.7,25.6],[118,24.5],[116,22.8],[113.5,22.2],[111,21.5],[110,20.5],[109.7,21.5],[108,21.6],[106.6,20.4],[105.6,18.8],[106.5,17.4],[108.8,15.3],[109.3,12],[107.5,10.5],[105,8.6],[104.8,10],[103,11],[102.3,12.2],[100.9,13.4],[100,12.5],[99.2,10],[100.3,8.5],[101.3,6.9],[102.5,6],[103.4,4.2],[103.5,1.5],[104.2,1.4],[103.3,1.4],[101.2,2.8],[100.4,4.5],[100.1,6.5],[98.5,8],[98.3,10],[98.6,12.5],[97.7,16],[95.4,15.8],[94.3,16.2],[94.5,19],[92.3,21],[91.8,22.5],[90.5,22],[88.5,21.6],[86.9,20.5],[85,19.3],[82.3,16.6],[80.2,15.3],[80.3,13],[79.8,11],[79,10.3],[77.5,8.1],[76.5,9],[75.5,11.8],[74.6,14],[73.4,16.5],[72.8,19],[72.6,21.2],[72.2,22],[70.2,20.9],[68.9,22.5],[68.2,23.7],[67,24.8],[64,25.3],[61.5,25.2],[57.5,25.7],[57,27],[56.3,27.1],[54,26.6],[51.5,27.9],[50.2,30],[48.5,30],[48,29.5],[49.5,27.2],[50.2,26],[51.6,24.2],[52.5,24.2],[54.3,24.3],[55.3,25.3],[56.3,26.2],[56.4,24.8],[58.7,23.6],[59.8,22.4],[58.5,20.5],[57.8,19],[55,17.2],[52.2,15.6],[49,14],[45,12.8],[43.5,12.7],[42.8,15],[42.5,16.8],[40.8,19.5],[39,21.5],[38.5,23.8],[37.2,25],[35.2,28],[34.6,28.1],[34.3,27.8],[33.4,28.3],[32.6,29.9],[32.4,31.2],[34.2,31.3],[34.9,32.8],[35.8,34.8],[36,36.2],[34.6,36.8],[32.5,36.1],[30.5,36.4],[28.2,36.7],[27.3,37.8],[26.5,39.5],[26.2,40.6],[24,40.8],[22.6,40.5],[23.3,39.3],[22.9,38.4],[24,38.2],[23.6,37.9],[23.1,37.6],[23.2,36.5],[22.5,36.4],[21.7,36.8],[21.3,37.6],[21.1,38.4],[20.2,39.6],[19.4,41],[19.4,42],[16,43.5],[13.6,45.5],[12.3,45.3],[12.4,44.2],[13.6,43.5],[16,41.4],[18.5,40.1],[17.1,39],[16.6,38.4],[15.7,37.9],[16.2,38.9],[15.7,40],[14.3,40.8],[12,41.9],[10.5,43],[9.8,44.1],[8.5,44.4],[7,43.6],[5.3,43.3],[4,43.5],[3,43],[3.2,41.9],[.9,41],[-.3,39.4],[.2,38.7],[-.7,37.6],[-2.1,36.7],[-4.4,36.7]],
+ [[11,55.2],[12.1,55],[12.6,55.6],[12.5,56.1],[11.8,56],[11,55.8],[10.9,55.5]],
+ [[9.7,55.5],[10.5,55.5],[10.8,55.1],[10.2,55],[9.7,55.2]],
+ [[-5.7,50.05],[-3,50.6],[1.3,51.1],[1.4,51.4],[.9,51.8],[1.7,52.6],[.4,53],[-.1,53.6],[-1.6,55.6],[-2.5,56.2],[-1.8,57.6],[-3.3,58.7],[-5,58.6],[-6.2,57.5],[-5.6,56.3],[-6.2,55.6],[-4.8,54.8],[-3.1,54.9],[-3,53.4],[-4.6,53.3],[-4.5,52.2],[-5.2,51.8],[-3.2,51.4],[-4.5,51.2]],
+ [[-6,52.2],[-6.2,53.5],[-5.9,54.6],[-7.3,55.4],[-8.5,54.8],[-10,54.1],[-9.8,53.3],[-10.4,52.1],[-9.5,51.5],[-8,51.8]],
+ [[129.8,33.2],[130.3,31.3],[131.1,31.4],[131.6,33.2],[133,33.4],[134.7,33.8],[135.8,33.5],[137,34.6],[138.9,34.6],[139.6,35.2],[139.8,35.6],[140.1,35.1],[140.9,35.7],[141,38],[142,39.5],[141.4,41.4],[140,40.8],[139.8,38.5],[138.5,37.5],[136.8,37.3],[136,35.8],[133,35.5],[131,34.3]],
+ [[140,41.5],[141.2,41.8],[143.2,42],[145.5,43.3],[144,44.1],[141.6,45.4],[141.3,43.3],[140,42.6]],
+ [[120.1,23],[121,21.9],[121.9,24.8],[121.5,25.3],[120.7,24.6]],
+ [[108.6,19.2],[110,18.2],[111,19.6],[110,20.1]],
+ [[120.6,18.5],[122.2,18.5],[121.6,15.8],[124.1,13.9],[124.4,12.5],[125.3,11],[125.6,9.5],[126.3,8.5],[126.1,6.3],[125.4,5.6],[124,6.6],[122,7],[123.5,8.6],[122.8,10.5],[121.9,11.8],[120.8,13.9],[119.8,16.4]],
+ [[109,1.8],[110,-1.5],[110.5,-3],[114.5,-4],[116.4,-3.5],[116,-1],[117.8,.8],[119,5],[117,7],[115,5],[113,3.2],[111,1.6]],
+ [[95.3,5.6],[97.5,5.2],[100.3,2.2],[103.7,-.8],[106,-3.2],[105.8,-5.9],[104.6,-5.9],[102.3,-4],[100.4,-1],[98.6,1.8]],
+ [[105.2,-6.8],[106.1,-5.9],[108.3,-6.3],[110.4,-6.9],[112.6,-6.9],[114.5,-7.7],[114.4,-8.7],[111,-8.2],[108.2,-7.8],[106.4,-7.4]],
+ [[119.5,-5.5],[120.4,-5.5],[121,-2.8],[123.3,-.9],[121.5,.8],[124.9,1.5],[123,.4],[120.4,.6],[119.8,-.2],[119.3,-3.4]],
+ [[131,-1],[134,-.8],[137.5,-1.5],[141,-2.6],[145.8,-5],[147.5,-6.2],[147.9,-8],[150.2,-10.5],[147,-10],[146,-8.5],[143.6,-9],[142.5,-9.4],[140,-8.1],[138.5,-8.4],[137.8,-5.3],[135,-4.4],[133,-4],[132,-2.8]],
+ [[79.8,6.2],[79.9,8.5],[80.2,9.8],[81.2,8.5],[81.8,7.2],[81.3,6.2],[80.6,5.9]],
+ // Australien og New Zealand
+ [[113.5,-22],[114.2,-26.2],[115,-29.5],[115.6,-33.5],[115,-34.3],[117.8,-35.1],[121.5,-33.8],[124,-33],[126,-32.3],[129,-31.6],[131.2,-31.5],[133.8,-32.1],[135.6,-34.8],[137.5,-34],[138,-35.5],[139.5,-35.8],[140.6,-38],[143.5,-38.8],[145,-38.4],[146.4,-39.1],[148,-37.8],[150,-37.5],[150.8,-35],[151.3,-33.8],[152.5,-32],[153.6,-28.5],[153.2,-25.5],[151,-23.5],[149,-21],[146,-18.5],[145.4,-15],[143.5,-14],[142.5,-10.7],[141.6,-13],[141.5,-16],[140.5,-17.6],[139,-17.3],[135.9,-15],[136.8,-12.2],[133,-11.3],[130.3,-12.3],[129.5,-14.9],[127,-13.9],[125.2,-15.5],[122.8,-16.9],[122.2,-18.3],[119.5,-20],[116.5,-20.7],[114.2,-21.8]],
+ [[144.6,-40.7],[148.3,-40.9],[148.2,-42.2],[147,-43.6],[145.2,-42.2]],
+ [[172.7,-34.4],[174.6,-36.3],[178.5,-37.7],[177.9,-39.3],[176.9,-39.6],[175.2,-41.6],[174.6,-41.2],[174.8,-39.8],[173.8,-39.2],[174.6,-37.5]],
+ [[172.7,-40.5],[174.3,-41.7],[173,-43.8],[171.2,-44.5],[170.6,-45.9],[169,-46.7],[166.5,-46],[168,-44.1],[170.8,-42.8],[172.1,-40.9]],
+ [[11,78.5],[17,76.5],[22,78],[27,79.8],[18,80.5],[11,79.8]],
+ [[52,71],[57,70.5],[56,73],[68,76.8],[60,76.5],[53,73.5]],
+];
+const LAKES=[
+ [[28,41.2],[29.5,41.2],[33,42],[36,41.7],[38.5,40.9],[41.5,41.5],[41.7,42.6],[38.5,44.4],[37,45.2],[35,45],[33.5,44.5],[32.5,45.4],[30.5,46.5],[29.6,45.2],[28.6,44],[28,42.5]],
+ [[47,45],[49,46.5],[51,46.8],[53,45.3],[51,44],[52.8,41.5],[54,40],[53,37.3],[50,37.4],[49,38.5],[49.5,40.2],[47.5,42],[47.5,43.5]],
+];
+
+/* ---------------- GEO & RUTER ---------------- */
+const RAD=Math.PI/180;
+function nm(a,b){const dLat=(b[1]-a[1])*RAD,dLon=(b[0]-a[0])*RAD;const s=Math.sin(dLat/2)**2+Math.cos(a[1]*RAD)*Math.cos(b[1]*RAD)*Math.sin(dLon/2)**2;return 3440.1*2*Math.asin(Math.min(1,Math.sqrt(s)))}
+const NODES=[],NIDX={};
+PORTS.forEach((p,i)=>{NODES.push([p.lon,p.lat]);NIDX[p.id]=i});
+for(const k in WP){NIDX[k]=NODES.length;NODES.push(WP[k])}
+const ADJ=NODES.map(()=>[]);
+EDGES.split(/\s+/).filter(Boolean).forEach(e=>{const [a,b]=e.split('-');const i=NIDX[a],j=NIDX[b];if(i==null||j==null){console.warn('kant?',e);return}
+ const d=nm(NODES[i],NODES[j])*(CANAL[e]?1:1.04);const c=CANAL[e]||null;ADJ[i].push({j,d,c});ADJ[j].push({j:i,d,c})});
+function dijkstra(s,t){const n=NODES.length,dist=new Array(n).fill(Infinity),prev=new Array(n).fill(-1),done=new Array(n).fill(false);dist[s]=0;
+ for(;;){let u=-1,best=Infinity;for(let i=0;i<n;i++)if(!done[i]&&dist[i]<best){best=dist[i];u=i}if(u<0||u===t)break;done[u]=true;
+  for(const e of ADJ[u]){if(e.j<NP&&e.j!==t)continue;const nd=dist[u]+e.d;if(nd<dist[e.j]){dist[e.j]=nd;prev[e.j]=u}}}
+ const path=[];for(let u=t;u>=0;u=prev[u])path.unshift(u);
+ const canals=[];for(let i=1;i<path.length;i++){const e=ADJ[path[i-1]].find(x=>x.j===path[i]);if(e&&e.c)canals.push(e.c)}
+ let pts=path.map(i=>NODES[i].slice());for(let i=1;i<pts.length;i++){while(pts[i][0]-pts[i-1][0]>180)pts[i][0]-=360;while(pts[i][0]-pts[i-1][0]<-180)pts[i][0]+=360}
+ const cum=[0];for(let i=1;i<pts.length;i++)cum.push(cum[i-1]+nm(pts[i-1],pts[i]));
+ return {pts,cum,dist:Math.round(cum[cum.length-1]),canals}}
+const ROUTES=[];for(let i=0;i<NP;i++){ROUTES.push([]);for(let j=0;j<NP;j++)ROUTES[i].push(i===j?null:dijkstra(i,j))}
+function posOn(r,d){d=clamp(d,0,r.dist);let i=1;while(i<r.cum.length-1&&r.cum[i]<d)i++;const a=r.pts[i-1],b=r.pts[i];const seg=r.cum[i]-r.cum[i-1]||1;const f=clamp((d-r.cum[i-1])/seg,0,1);let lon=a[0]+(b[0]-a[0])*f;const lat=a[1]+(b[1]-a[1])*f;while(lon>180)lon-=360;while(lon<-180)lon+=360;return [lon,lat,Math.atan2(-(b[1]-a[1]),b[0]-a[0])]}
+const MX=lon=>(lon+180)/.75, MY=lat=>(80-lat)/.75;
+
+/* ---------------- LYD (WebAudio) ---------------- */
+const SND={ctx:null,on:true,master:null,
+ init(){if(!this.ctx){try{this.ctx=new(window.AudioContext||window.webkitAudioContext)();this.master=this.ctx.createGain();this.master.gain.value=.5;this.master.connect(this.ctx.destination)}catch(e){}}if(this.ctx&&this.ctx.state==='suspended')this.ctx.resume()},
+ tone(f,d,type='square',v=.12,when=0,slide=0){if(!this.on||!this.ctx)return;const c=this.ctx,t=c.currentTime+when;const o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.setValueAtTime(f,t);if(slide)o.frequency.exponentialRampToValueAtTime(Math.max(20,f*slide),t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(g);g.connect(this.master);o.start(t);o.stop(t+d+.02)},
+ noise(d,v=.3,when=0,hp=0){if(!this.on||!this.ctx)return;const c=this.ctx,t=c.currentTime+when;const b=c.createBuffer(1,Math.ceil(c.sampleRate*d),c.sampleRate),a=b.getChannelData(0);for(let i=0;i<a.length;i++)a[i]=(R()*2-1)*(1-i/a.length);const s=c.createBufferSource();s.buffer=b;const g=c.createGain();g.gain.value=v;let n=s;if(hp){const f=c.createBiquadFilter();f.type='highpass';f.frequency.value=hp;s.connect(f);n=f}n.connect(g);g.connect(this.master);s.start(t)},
+ click(){this.tone(880,.04,'square',.05)},
+ coin(){this.tone(988,.07,'square',.09);this.tone(1319,.22,'square',.09,.07)},
+ horn(){this.tone(98,1.1,'sawtooth',.11);this.tone(123,1.1,'sawtooth',.08)},
+ crash(){this.noise(.45,.5);this.tone(70,.4,'square',.15,0,.4)},
+ alarm(){for(let i=0;i<3;i++){this.tone(740,.12,'square',.08,i*.25);this.tone(554,.12,'square',.08,i*.25+.12)}},
+ win(){[523,659,784,1047].forEach((f,i)=>this.tone(f,.18,'square',.09,i*.11))},
+ bad(){[392,330,262].forEach((f,i)=>this.tone(f,.25,'triangle',.14,i*.18))},
+};
+/* titelmelodi – original komposition, 4 spor */
+const MUS={timer:null,step:0,next:0,
+ n2f(n){const m=/^([A-G])(#?)(\d)$/.exec(n);if(!m)return 0;const b={C:-9,D:-7,E:-5,F:-4,G:-2,A:0,B:2}[m[1]]+(m[2]?1:0)+(+m[3]-4)*12;return 440*2**(b/12)},
+ mel:('A4 - - - C5 - E5 - - - D5 - C5 - B4 - A4 - - - - - F4 - A4 - C5 - - - A4 - G4 - - - C5 - - - E5 - G5 - E5 - D5 - D5 - - - - - B4 - - - G4 - - - - - '+
+      'E5 - - - A5 - - - G5 - E5 - D5 - C5 - C5 - - - A4 - - - F5 - - - E5 - C5 - D5 - - - B4 - - - G4 - B4 - D5 - G5 - E5 - - - - - - - G#4 - B4 - E5 - - - ').trim().split(/\s+/),
+ ch:[['A2','C3','E3','A3'],['F2','A2','C3','F3'],['C3','E3','G3','C4'],['G2','B2','D3','G3'],['A2','C3','E3','A3'],['F2','A2','C3','F3'],['G2','B2','D3','G3'],['E2','G#2','B2','E3']],
+ start(){if(this.timer||!SND.ctx||!SND.on)return;this.step=0;this.next=SND.ctx.currentTime+.1;this.timer=setInterval(()=>this.tick(),50)},
+ stop(){clearInterval(this.timer);this.timer=null},
+ tick(){const c=SND.ctx,sp=60/124/4;while(this.next<c.currentTime+.2){const s=this.step%128,bar=s>>4,b=s&15,w=this.next-c.currentTime;const ch=this.ch[bar];
+  if([0,3,6,8,11,14].includes(b))SND.tone(this.n2f(ch[b===8||b===11?3:0])/2,sp*2.4,'triangle',.22,w);
+  SND.tone(this.n2f(ch[b%4]),sp*.9,'square',.025,w);
+  const m=this.mel[s];if(m&&m!=='-'){let l=1;while(this.mel[s+l]==='-'&&l<8)l++;SND.tone(this.n2f(m),sp*l*.95,'square',.06,w);SND.tone(this.n2f(m)*1.006,sp*l*.95,'sawtooth',.02,w)}
+  if(b%4===0)SND.tone(150,.12,'sine',.3,w,.3);if(b%4===2)SND.noise(.04,.06,w,6000);if(b===4||b===12)SND.noise(.12,.14,w,1500);
+  this.step++;this.next+=sp}}};
+
+/* ---------------- SPILTILSTAND ---------------- */
+let G=null;
+const COLORS=['#e8402a','#2a7ae8','#2ab84a','#f0c020','#b040e0','#f07830'];
+function newGame(o){
+ const cash=[18e6,12e6,8e6][o.diff];
+ G={v:1,firma:o.firma,reder:o.reder,hjem:o.hjem,diff:o.diff,color:o.color,t:0,day:0,cash,loan:0,ships:[],nextId:1,
+  idx:{styk:1,cont:1,bulk:1,olie:1,koel:1},fuelIdx:1,market:[],news:[],led:emptyLed(),months:[],bad:0,tug:false,over:false,best:cash};
+ genMarket();addNews('Velkommen til '+o.firma+'! Køb dit første skib hos skibsmægleren.');
+}
+function emptyLed(){return {fragt:0,salg:0,drift:0,bunker:0,havn:0,vaerft:0,renter:0,forsikring:0,kanal:0,uheld:0,skibe:0,bonus:0}}
+function book(k,v){G.led[k]=(G.led[k]||0)+v;G.cash+=(['fragt','salg','bonus'].includes(k)?v:-v)}
+function addNews(s){G.news.unshift({d:G.day,s});if(G.news.length>30)G.news.pop()}
+function shipValue(s){const T=TYPES[s.type];return T.pris*Math.max(.12,1-s.age*.035)*(.5+s.cond/200)}
+function fleetValue(){return G.ships.reduce((a,s)=>a+shipValue(s),0)}
+function netWorth(){return G.cash-G.loan+fleetValue()}
+function loanLimit(extra=0){return Math.max(0,4e6+(fleetValue()+extra)*.6)}
+function canAfford(p){return G.cash+Math.max(0,loanLimit(p)-G.loan)>=p}
+function payShip(p){const short=p-G.cash;if(short>0){const room=Math.max(0,loanLimit(p)-G.loan);const l=Math.min(room,Math.ceil((short+1.5e6)/1e5)*1e5);G.loan+=l;G.cash+=l}book('skibe',p)}
+function loanRate(){return [.06,.07,.09][G.diff]}
+function fuelPrice(pi){return Math.round(3600*PORTS[pi].fu*G.fuelIdx)}
+function repairPer(s,pi){return TYPES[s.type].pris*.0016*PORTS[pi].yd}
+function harbourFee(s){return 6000+TYPES[s.type].cap*.8}
+function tugFee(s){return 8000+TYPES[s.type].cap*1}
+function canalFee(s,c){return Math.round((c==='Suezkanalen'?220000:260000)+TYPES[s.type].cap*11)}
+function genMarket(){
+ G.market=[];const ks=Object.keys(TYPES);
+ for(let i=0;i<5;i++){const type=pick(ks),age=rint(4,24),cond=rint(38,92);const s={type,age,cond,port:rint(0,NP-1)};
+  s.price=Math.round(shipValue(s)*rnd(.85,1.05)/1e4)*1e4;G.market.push(s)}
+}
+function makeShip(type,navn,port,age=0,cond=100){const T=TYPES[type];return {id:G.nextId++,navn,type,age,cond,fuel:Math.round(T.tank*.5),status:'havn',port,v:null,offers:null,offDay:-99,busy:0,delay:0,dry:false}}
+
+/* fragtaftaler */
+function genOffers(s){
+ const pi=s.port,P=PORTS[pi],T=TYPES[s.type];const out=[];
+ const exK=[];for(const k in P.ex)for(let i=0;i<P.ex[k];i++)exK.push(k);
+ for(const k of T.kinds)exK.push(k,k);
+ const n=6;let nf=0;
+ for(let i=0;i<n;i++){
+  let kind=pick(exK);if(i>=n-3+nf&&!T.kinds.includes(kind))kind=pick(T.kinds);if(T.kinds.includes(kind))nf++;const fit=T.kinds.includes(kind);
+  let to;do{to=rint(0,NP-1)}while(to===pi);
+  const r=ROUTES[pi][to];const K=KINDS[kind];
+  const lot=K.lot||T.cap;const ton=fit?Math.round(Math.min(T.cap,lot)*rnd(.55,1)/50)*50:Math.round(rnd(4000,40000)/100)*100;
+  const pay=Math.round((ton*r.dist*K.rate*G.idx[kind]*rnd(.8,1.3)+25000)/1000)*1000;
+  const days=r.dist/(T.kn*24);
+  const dl=Math.ceil(days*rnd(1.25,1.8))+2;
+  out.push({kind,gods:pick(K.goods),ton,to,pay,dlDays:dl,fit});
+ }
+ out.sort((a,b)=>(b.fit-a.fit)||b.pay-a.pay);
+ s.offers=out;s.offDay=G.day;
+}
+function planTrip(s,to,mode){
+ const T=TYPES[s.type],r=ROUTES[s.port][to],sp=SPEEDS[mode];
+ const days=r.dist/(T.kn*sp.v*24);const fuel=days*T.fuel*sp.f;
+ const canals=r.canals.reduce((a,c)=>a+canalFee(s,c),0);
+ return {r,days,fuel,canals,drift:days*T.drift,fuelCost:fuel*fuelPrice(s.port)}
+}
+function depart(s,to,mode,charter){
+ const p=planTrip(s,to,mode);
+ for(const c of p.r.canals)book('kanal',canalFee(s,c));
+ s.status='sø';s.v={from:s.port,to,mode,pos:0,r:p.r,charter:charter?Object.assign({},charter,{dl:G.day+charter.dlDays,dmg:0}):null};
+ s.port=null;s.offers=null;s.delay=0;
+ SND.horn();
+ addNews(s.navn+' afgår fra '+PORTS[s.v.from].navn+' mod '+PORTS[to].navn+(charter?' med '+charter.gods:' i ballast')+'.');
+}
+
+/* ---------------- TID ---------------- */
+let running=false,speedMul=1;const IRQ=[];
+function advance(dd){
+ while(dd>0&&!IRQ.length){
+  const step=Math.min(dd,.05);dd-=step;
+  for(const s of G.ships){if(s.status!=='sø')continue;const T=TYPES[s.type],sp=SPEEDS[s.v.mode];
+   if(s.dry)continue;
+   if(s.delay>0){s.delay-=step;s.fuel-=T.fuel*.15*step}
+   else{s.v.pos+=T.kn*sp.v*24*step;s.fuel-=T.fuel*sp.f*step}
+   if(s.fuel<=0){s.fuel=0;s.dry=true;IRQ.push(()=>EV.dry(s))}
+   else if(s.v.pos>=s.v.r.dist){arrive(s)}
+  }
+  const before=G.day;G.t+=step;const nd=Math.floor(G.t);
+  if(nd>before){G.day=nd;newDay()}
+  if(G.over)return;
+ }
+}
+function arrive(s){s.v.pos=s.v.r.dist;s.status='havn';s.port=s.v.to;IRQ.push(()=>UI.arrival(s))}
+function newDay(){
+ const d=dateOf(G.day),dp=dateOf(G.day-1);
+ for(const s of G.ships){const T=TYPES[s.type];
+  book('drift',s.status==='oplagt'?T.drift*.25:T.drift);
+  if(s.status==='sø'){s.cond-=(.18+s.age*.012)*(s.v.mode===2?1.3:1);
+   if(s.cond<=0){s.cond=0;IRQ.push(()=>EV.sink(s));continue}
+   const pos=posOn(s.v.r,s.v.pos);
+   if(!s.dry&&R()<.022+(s.cond<30?.03:0))IRQ.push(()=>EV.random(s,pos));
+  }
+ }
+ if(d.getUTCMonth()!==dp.getUTCMonth())newMonth(dp);
+ if(G.day>=END_DAY&&!G.over){G.over=true;IRQ.length=0;setTimeout(()=>UI.end('tid'),50)}
+}
+function newMonth(prev){
+ const intr=G.loan*loanRate()/12;if(intr>0)book('renter',intr);
+ const ins=fleetValue()*.0018;if(ins>0)book('forsikring',ins);
+ if(dateOf(G.day).getUTCMonth()===0)G.ships.forEach(s=>s.age++);
+ // markedet
+ for(const k in G.idx)G.idx[k]=clamp(G.idx[k]*rnd(.9,1.1)+(1-G.idx[k])*.08,.65,1.4);
+ G.fuelIdx=clamp(G.fuelIdx*rnd(.92,1.08)+(1-G.fuelIdx)*.06,.6,1.7);
+ if(R()<.45)marketNews();
+ genMarket();
+ const nw=netWorth();G.months.push({m:prev.getUTCMonth(),y:prev.getUTCFullYear(),led:G.led,cash:G.cash,nw});if(G.months.length>240)G.months.shift();
+ G.led=emptyLed();G.best=Math.max(G.best,nw);
+ if(G.cash<0){const room=Math.max(0,loanLimit()-G.loan);if(room>0){const l=Math.min(room,Math.ceil(-G.cash/1e5)*1e5+5e5);G.loan+=l;G.cash+=l;addNews('Banken dækker overtrækket med et lån på '+mio(l)+' kr.')}}
+ if(G.cash<0){G.bad++;
+  if(G.bad>=3){G.over=true;IRQ.length=0;setTimeout(()=>UI.end('konkurs'),50);return}
+  IRQ.push(()=>UI.msg('Banken ringer','<p>Kassen er i minus ('+kr(G.cash)+'). Det er '+G.bad+'. måned i træk. Ved tre måneder i træk lukker banken rederiet!</p><p>Optag lån, sælg et skib eller læg skibe op.</p>',null,'bad'))}
+ else G.bad=0;
+ if(nw>=250e6&&!G.over){G.over=true;IRQ.length=0;setTimeout(()=>UI.end('mål'),50);return}
+ saveGame();
+}
+function marketNews(){
+ const ks=Object.keys(KINDS),k=pick(ks),up=R()<.5,f=up?rnd(1.12,1.3):rnd(.75,.9);
+ const T={styk:['Byggeboom i Asien – stykgodsfragten stiger','Industrien bremser op – færre stykgodsordrer'],cont:['Julehandlen koger – containerrater i vejret','For mange nye containerskibe presser raterne'],bulk:['Rekordhøst giver travlhed for bulkskibe','Stålværker lukker – bulkfragten falder'],olie:['Kold vinter: efterspørgsel på olie stiger','Mild vinter – tankrederier mangler last'],koel:['Hedebølge i Europa: frugt og is sælger som aldrig før','Fiskekvoter skåret ned – færre kølelaster']}[k];
+ G.idx[k]=clamp(G.idx[k]*f,.65,1.4);addNews((up?T[0]:T[1])+'.');
+ if(R()<.35){const u=R()<.5;G.fuelIdx=clamp(G.fuelIdx*(u?1.15:.87),.6,1.7);addNews(u?'Oliepriserne stiger – bunkers bliver dyrere.':'Billig olie: bunkerpriserne falder.')}
+}
+
+/* ---------------- HÆNDELSER ---------------- */
+const inZone=(p,a,b,c,d)=>p[0]>=a&&p[0]<=b&&p[1]>=c&&p[1]<=d;
+const EV={
+ random(s,pos){if(s.status!=='sø')return UI.next();
+  const pir=inZone(pos,41,62,4,17)||inZone(pos,94,106,-2,8)||inZone(pos,-6,10,-3,7);
+  const ice=Math.abs(pos[1])>52;
+  const L=[['storm',Math.abs(pos[1])>35?4:2],['motor',s.cond<40?4:1.5],['rescue',1],['stow',.8],['leak',s.v.charter?1.5:0],['luck',1.5],['whale',1],['sick',1],['fog',1],['pirat',pir?7:0],['ice',ice?5:0],['dolphin',.8]];
+  let tot=L.reduce((a,x)=>a+x[1],0),r=R()*tot,id='storm';for(const [k,w] of L){if((r-=w)<0){id=k;break}}
+  this[id](s,pos);
+ },
+ head(s){return '<b class="y">'+esc(s.navn)+'</b> ('+TYPES[s.type].kl.toLowerCase()+') på vej mod '+PORTS[s.v.to].navn+'. '},
+ storm(s){SND.alarm();UI.ev('Storm i farvandet','storm',this.head(s)+'Barometret styrtdykker, og bølgerne tårner sig op. Hvad gør kaptajnen?',[
+  ['Hold kursen',()=>{if(R()<.6){const d=rint(2,7);s.cond-=d;return 'Skibet ryster, men holder. Skade: '+d+'%.'}const d=rint(10,20);s.cond-=d;let t='En kæmpebølge rammer! Skade: '+d+'%.';if(s.v.charter){const c=rint(5,15);s.v.charter.dmg+=c;t+=' '+c+'% af lasten er ødelagt.'}SND.crash();return t}],
+  ['Søg læ og vent det ud',()=>{const dl=rnd(1,2.5);s.delay+=dl;const d=rint(0,3);s.cond-=d;return 'I ligger i læ i '+dl.toFixed(1).replace('.',',')+' døgn. Skade: '+d+'%.'}]])},
+ motor(s){SND.alarm();const tow=Math.round(rnd(150e3,450e3)/1e3)*1e3;UI.ev('Motorstop!','motor',this.head(s)+'Maskinchefen melder: hovedmotoren er gået i stå. Skibet driver for vinden.',[
+  ['Maskinfolkene reparerer selv',()=>{if(R()<.7){const dl=rnd(1.5,4);s.delay+=dl;return 'Efter '+dl.toFixed(1).replace('.',',')+' døgns slid kører motoren igen.'}s.delay+=5;book('uheld',tow*1.3);return 'Reparationen mislykkes. Efter fem døgn må I alligevel tilkalde bugsering: '+kr(tow*1.3)+'.'}],
+  ['Tilkald bugserbåd ('+kr(tow)+')',()=>{book('uheld',tow);s.delay+=1;s.cond=Math.min(100,s.cond+3);return 'Bugserbåden slæber jer i gang, og et værkstedsteam ordner motoren undervejs.'}]])},
+ rescue(s){UI.ev('Nødraketter i horisonten','rescue',this.head(s)+'Udkiggen ser en redningsflåde med fem skibbrudne sømænd.',[
+  ['Saml dem op',()=>{s.delay+=.8;if(R()<.75){const b=Math.round(rnd(60e3,250e3)/1e3)*1e3;book('bonus',b);return 'Alle fem reddes! Deres rederi sender en tak på '+kr(b)+'.'}return 'Alle fem reddes. Ingen belønning, men kokken får nye venner.'}],
+  ['Sejl videre og meld positionen',()=>'Kystvagten overtager. Besætningen er tavs resten af dagen.']])},
+ stow(s){const fee=Math.round(rnd(20e3,60e3)/1e3)*1e3;UI.ev('Blind passager','stow',this.head(s)+'Bag nogle tønder i lastrummet finder bådsmanden en sulten ung mand.',[
+  ['Overgiv ham til myndighederne ('+kr(fee)+')',()=>{book('uheld',fee);return 'Han bliver sat i land i næste havn. Papirarbejdet koster '+kr(fee)+'.'}],
+  ['Ansæt ham som kokkedreng',()=>{if(R()<.65){s.cond=Math.min(100,s.cond+2);return 'Han viser sig at være flittig og hjælper med vedligeholdet. Tilstand +2%.'}const t=Math.round(rnd(30e3,90e3)/1e3)*1e3;book('uheld',t);return 'I næste havn forsvinder han – sammen med skibskassen: '+kr(t)+'.'}]])},
+ leak(s){SND.alarm();UI.ev('Vand i lastrummet','leak',this.head(s)+'En lænsepumpe har sat ud, og der står vand i lastrum 2.',[
+  ['Pump og sejl videre',()=>{const c=rint(6,18);s.v.charter.dmg+=c;return c+'% af lasten er vandskadet.'}],
+  ['Sagtne farten og tæt lækagen',()=>{s.delay+=1;const c=rint(0,5);s.v.charter.dmg+=c;return 'Lækagen er tætnet efter et døgn. Skadet last: '+c+'%.'}]])},
+ luck(s){const g=rnd(.8,1.8);s.v.pos=Math.min(s.v.r.dist-1,s.v.pos+TYPES[s.type].kn*24*g);UI.ev('Medvind og medstrøm','luck',this.head(s)+'Strålende vejr og en kraftig havstrøm i ryggen. I vinder ca. '+g.toFixed(1).replace('.',',')+' døgn!',[['Fint',()=>null]])},
+ whale(s){UI.ev('Fiskerflåde forude','whale',this.head(s)+'En stor flåde af fiskerbåde ligger tværs over ruten med net ude.',[
+  ['Gå uden om',()=>{s.delay+=.5;return 'Omvejen koster en halv dag.'}],
+  ['Hold kursen – de må flytte sig',()=>{if(R()<.3){const f=Math.round(rnd(80e3,200e3)/1e3)*1e3;book('uheld',f);s.cond-=3;return 'I sejler gennem et net. Erstatning: '+kr(f)+'. Skade: 3%.'}return 'Bådene flytter sig i sidste øjeblik. Puha.'}]])},
+ sick(s){const hc=Math.round(rnd(90e3,160e3)/1e3)*1e3;UI.ev('Syg sømand','sick',this.head(s)+'Andenstyrmanden har voldsomme mavesmerter. Måske blindtarmen.',[
+  ['Helikopterevakuering ('+kr(hc)+')',()=>{book('uheld',hc);return 'Helikopteren henter ham. Han bliver opereret og har det godt.'}],
+  ['Sejl til nærmeste havn',()=>{s.delay+=2;return 'Omvejen koster to døgn, men styrmanden kommer under behandling.'}],
+  ['Skibskokken har et husråd',()=>{if(R()<.5)return 'Kamillete og hvile. Næste morgen er han frisk igen!';s.delay+=2.5;book('uheld',hc);return 'Husrådet virker ikke. Det ender med både omvej og helikopter.'}]])},
+ fog(s){UI.ev('Tæt tåge','fog',this.head(s)+'Tågen er så tæt, at man ikke kan se baugen fra broen.',[
+  ['Sænk farten og stol på radaren',()=>{s.delay+=.4;return 'I lister jer gennem tågen uden problemer.'}],
+  ['Fuld fart – vi har travlt',()=>{if(R()<.25){const d=rint(6,14);s.cond-=d;SND.crash();return 'Kollision med en drivende container! Skade: '+d+'%.'}return 'Det gik. Denne gang.'}]])},
+ dolphin(s){UI.ev('Delfiner ved stævnen','dolphin',this.head(s)+'En flok delfiner leger i bovbølgen. Besætningen er i strålende humør, og arbejdet går som en leg.',[['Dejligt',()=>{s.cond=Math.min(100,s.cond+1);return null}]])},
+ pirat(s){SND.alarm();const ran=Math.round((TYPES[s.type].pris*.012+rnd(100e3,400e3))/1e4)*1e4;const esc_=clamp(.3+(TYPES[s.type].kn-12)*.06,.25,.85);
+  UI.ev('PIRATER!','pirat',this.head(s)+'To hurtige speedbåde nærmer sig med bevæbnede mænd. Radioen knitrer: de vil have penge.',[
+  ['Betal dem ('+kr(ran)+')',()=>{book('uheld',ran);return 'Pengene bliver hejst ned i en taske. Piraterne forsvinder.'}],
+  ['Fuld kraft frem! ('+Math.round(esc_*100)+'% chance)',()=>{s.fuel=Math.max(0,s.fuel-TYPES[s.type].fuel*.6);if(R()<esc_)return 'Skibet stikker af! Piraterne giver op i kølvandet.';const d=rint(4,10);s.cond-=d;book('uheld',ran*1.6);s.delay+=2;return 'De når at entre skibet. Løsesummen bliver '+kr(ran*1.6)+', og I mister to døgn. Skade: '+d+'%.'}],
+  ['Kald på flådefartøj',()=>{if(R()<.55){s.delay+=.7;return 'En fregat dukker op, og piraterne flygter. Kun lidt forsinkelse.'}book('uheld',ran*1.2);s.delay+=1;return 'Flåden er for langt væk. I må betale '+kr(ran*1.2)+'.'}]])},
+ ice(s){UI.ev('Isbjerg forude','ice',this.head(s)+'Radaren viser drivis og et stort isbjerg tæt på ruten.',[
+  ['Sænk farten og gå uden om',()=>{s.delay+=.8;return 'I sniger jer forbi isen. Et lille døgns forsinkelse.'}],
+  ['Hold farten',()=>{if(R()<.3){const d=rint(12,28);s.cond-=d;SND.crash();return 'Skroget skraber mod isen! Skade: '+d+'%.'}return 'Isbjerget glider forbi på sikker afstand.'}]])},
+ dry(s){SND.alarm();const price=fuelPrice(s.v.to)*3,amt=Math.round(TYPES[s.type].tank*.3),cost=price*amt;
+  UI.ev('Tomme tanke!','dry','<b class="y">'+esc(s.navn)+'</b> er løbet tør for brændstof midt på havet. Et tankskib kan levere '+amt+' t til tre gange normalprisen.',[
+  ['Køb nødbrændstof ('+kr(cost)+')',()=>{book('bunker',cost);s.fuel=amt;s.dry=false;s.delay+=1.5;return 'Efter halvandet døgn er I i gang igen. Husk at bunkre nok næste gang!'}]])},
+ sink(s){SND.bad();const ins=Math.round(shipValue(Object.assign({},s,{cond:40}))*.5);G.cash+=ins;G.led.salg+=ins;G.ships=G.ships.filter(x=>x!==s);addNews(s.navn+' er forlist! Besætningen er reddet.');
+  UI.ev('Skibet synker!','sink','<b class="y">'+esc(s.navn)+'</b> var så nedslidt, at skroget gav efter. Besætningen er reddet i redningsbådene, men skibet og lasten er tabt. Forsikringen udbetaler '+kr(ins)+'.',[['Øv',()=>null]])},
+ port(s,done){const r=R();
+  if(r<.07){const f=Math.round(rnd(40e3,220e3)/1e3)*1e3;UI.ev('Toldkontrol','told','Tolderne i '+PORTS[s.port].navn+' gennemgår papirerne på <b class="y">'+esc(s.navn)+'</b> og finder "uregelmæssigheder". Bøde: '+kr(f)+'.',[
+   ['Betal bøden',()=>{book('uheld',f);return null}],['Klag over afgørelsen',()=>{if(R()<.5)return 'Klagen giver jer medhold. Ingen bøde!';book('uheld',f*1.5);s.busy=G.day+2;return 'Klagen afvises. Bøden stiger til '+kr(f*1.5)+', og skibet holdes tilbage i to dage.'}]],done);return true}
+  if(r<.13){const c=Math.round(rnd(50e3,150e3)/1e3)*1e3,d=rint(2,5);UI.ev('Havnestrejke','strejke','Havnearbejderne i '+PORTS[s.port].navn+' strejker. Ingen last bliver rørt i '+d+' dage.',[
+   ['Vent strejken ud',()=>{s.busy=G.day+d;return 'Skibet ligger stille til '+dstr(s.busy)+'.'}],['Betal ekstra til et privat lossehold ('+kr(c)+')',()=>{book('havn',c);return null}]],done);return true}
+  return false},
+};
+
+/* ---------------- UI ---------------- */
+const UI={
+ cur:null,sel:null,mq:[],
+ show(id){document.querySelectorAll('.scr').forEach(e=>e.classList.toggle('on',e.id===id));this.cur=id;
+  if(id==='sTitle'){MUS.start();$('#bLoad').disabled=!localStorage.getItem('remmercalling.save')}else MUS.stop();
+  if(id==='sOffice')this.refreshOffice()},
+ toTitle(){this.closeModal(true);running=false;IRQ.length=0;this.show('sTitle')},
+ toggleSound(){SND.init();SND.on=!SND.on;$('#bSnd').textContent='Lyd: '+(SND.on?'til':'fra');if(SND.on){if(this.cur==='sTitle')MUS.start()}else MUS.stop();try{localStorage.setItem('remmercalling.snd',SND.on?'1':'0')}catch(e){}},
+ newGameScreen(){SND.init();SND.click();const sel=$('#inHjem');sel.innerHTML=PORTS.map((p,i)=>'<option value="'+i+'"'+(p.id==='esb'?' selected':'')+'>'+p.navn+' ('+p.land+')</option>').join('');
+  const cc=$('#inColors');cc.innerHTML=COLORS.map((c,i)=>'<div data-c="'+c+'" style="width:30px;height:24px;background:'+c+';border:3px solid '+(i?'#000':'#fff')+';cursor:pointer"></div>').join('');this.newColor=COLORS[0];
+  cc.onclick=e=>{const c=e.target.dataset.c;if(!c)return;this.newColor=c;[...cc.children].forEach(x=>x.style.borderColor=x.dataset.c===c?'#fff':'#000')};this.show('sNew')},
+ startGame(){SND.init();newGame({firma:$('#inFirma').value.trim()||'Remmer Shipping',reder:$('#inReder').value.trim()||'Direktøren',hjem:+$('#inHjem').value,diff:+$('#inDiff').value,color:this.newColor||COLORS[0]});running=false;this.sel=null;this.show('sOffice');SND.horn();
+  this.msg('Velkommen, '+esc(G.reder)+'!','<p>Du har stiftet <b class="y">'+esc(G.firma)+'</b> med '+kr(G.cash)+' i kassen og kontor i '+PORTS[G.hjem].navn+'.</p><p>1. Køb et skib hos <b class="o">skibsmægleren</b>.<br>2. Klik på <b class="o">Ordrer</b> ud for skibet og vælg en fragtaftale.<br>3. Tryk <b class="o">▶ Sejl</b> (eller mellemrum) for at lade tiden gå.</p><p>Når et skib når frem, kan du selv styre det ind til kajen – eller betale for en slæbebåd.</p>')},
+ howTo(){SND.init();SND.click();this.msg('Sådan spiller du','<p>Du er direktør for et nyt rederi. Køb skibe, tag fragtaftaler mellem 23 havne verden over, og tjen penge nok til at nå en nettoformue på <b class="y">250 mio. kr.</b> før år 2042.</p><p><b class="o">Skibstyper:</b> Hver type kan kun tage bestemte laster. Olie kræver tankskib, kølevarer kræver køleskib, containere kræver containerskib.</p><p><b class="o">Udgifter:</b> Besætning og drift hver dag, brændstof på havet, havnepenge, kanalafgifter, renter og forsikring. Læg skibe uden arbejde op for at spare.</p><p><b class="o">Til kaj:</b> Piletaster styrer ror og maskintelegraf, A/D giver bovpropel. Sejl langsomt ind på den gule plads parallelt med kajen og stop.</p><p><b class="o">Taster på kontoret:</b> Mellemrum = start/stop tiden.</p>')},
+ loadGame(){SND.init();try{const s=JSON.parse(localStorage.getItem('remmercalling.save'));if(!s)return;G=s;if(!G.led)G.led=emptyLed();for(const sh of G.ships){if(sh.v)sh.v.r=ROUTES[sh.v.from][sh.v.to]}running=false;this.sel=null;this.show('sOffice');SND.horn()}catch(e){this.msg('Fejl','<p>Det gemte spil kunne ikke indlæses.</p>')}},
+ saveGame(loud){saveGame();if(loud){SND.coin();this.msg('Gemt','<p>Spillet er gemt i denne browser ('+dstr(G.day)+').</p>')}},
+ toggleRun(){SND.init();running=!running;SND.click();this.refreshOffice()},
+ cycleSpeed(){speedMul=speedMul===1?2:speedMul===2?4:1;SND.click();this.refreshOffice()},
+ menu(){running=false;this.refreshOffice();this.modal('Menu','<p>'+esc(G.firma)+' · '+dstr(G.day)+'</p><label style="display:flex;gap:8px;align-items:center;cursor:pointer"><input type="checkbox" id="chkTug" '+(G.tug?'checked':'')+'> Brug altid slæbebåd ved anløb (spring kajmanøvren over)</label><p style="margin-top:10px"><button class="btn" onclick="UI.toggleSound();this.textContent=\'Lyd: \'+(SND.on?\'til\':\'fra\')">Lyd: '+(SND.on?'til':'fra')+'</button></p>',[
+  ['Afslut til titelskærm',()=>{saveGame();this.toTitle()}],['Hjælp',()=>this.howTo()],['Luk',()=>{}]],{onClose:()=>{const c=$('#chkTug');if(c)G.tug=c.checked}})},
+
+ /* --- modal --- */
+ modal(title,html,buttons,opt={}){const m=$('#modal');$('#mTitle').textContent=title;$('#mTitle').className='ttl'+(opt.blue?' bl':'');$('#mBody').innerHTML=html;const bb=$('#mBtns');bb.innerHTML='';
+  (buttons||[['OK',()=>{}]]).forEach(([t,f,cls],i,arr)=>{const b=document.createElement('button');b.className='btn'+(cls?' '+cls:(i===arr.length-1?' or':''));b.innerHTML=t;b.onclick=()=>{SND.click();if(opt.onClose)opt.onClose();this.closeModal();if(f)f()};bb.appendChild(b)});
+  m.style.width=(opt.w||600)+'px';$('#modalBack').style.display='block';m.style.display='block';this.modalOpen=true;if(opt.after)opt.after()},
+ closeModal(silent){$('#modal').style.display='none';$('#modalBack').style.display='none';this.modalOpen=false;if(!silent)setTimeout(()=>{if(!this.modalOpen&&this.cur==='sOffice')this.refreshOffice()},0)},
+ msg(t,h,after,snd){if(snd==='bad')SND.bad();this.modal(t,h,[['OK',()=>{if(after)after()}]])},
+ ev(title,pic,text,choices,done){
+  this.modal(title,'<canvas id="evPic" width="240" height="90" style="width:480px;height:180px"></canvas><p>'+text+'</p>',choices.map(([t,f])=>[t,()=>{const res=f();if(res){setTimeout(()=>this.modal(title,'<p>'+res+'</p>',[['OK',()=>{if(done)done()}]]),0)}else if(done)setTimeout(done,0)}]),
+   {after:()=>drawEventPic($('#evPic'),pic)})},
+ next(){},
+
+ /* --- kontor --- */
+ refreshOffice(){if(!G)return;$('#tbFirma').textContent=G.firma;$('#tbDate').textContent=dstr(G.day);$('#tbCash').textContent=kr(G.cash);$('#tbCash').style.color=G.cash<0?'#d00':'';
+  $('#bRun').textContent=running?'❚❚ Pause':'▶ Sejl';$('#bRun').classList.toggle('on',running);$('#bSpd').textContent='x'+speedMul;
+  const fv=fleetValue(),nw=netWorth();
+  setHTML('#stats',[['Kasse',kr(G.cash),G.cash<0?'r':''],['Lån',kr(G.loan),''],['Flådens værdi',kr(fv),''],['Nettoformue',kr(nw),nw>=0?'g':'r'],['Mål','250 mio · '+Math.max(0,Math.round(nw/2.5e6))+'%','y'],['Bunkerindeks',Math.round(G.fuelIdx*100),'']].map(([a,b,c])=>'<div class="kv"><span>'+a+'</span><span class="'+c+'">'+b+'</span></div>').join(''));
+  const rows=G.ships.map(s=>{const T=TYPES[s.type];let st,act='';
+   if(s.status==='sø'){const rem=(s.v.r.dist-s.v.pos)/(T.kn*SPEEDS[s.v.mode].v*24)+Math.max(0,s.delay);st='→ '+PORTS[s.v.to].navn+' <span class="d">('+Math.ceil(rem)+' d)</span>'+(s.dry?' <span class="r blink">TØR</span>':'')}
+   else if(s.status==='oplagt'){st='<span class="d">Oplagt i '+PORTS[s.port].navn+'</span>';act='<button class="btn sm" onclick="event.stopPropagation();UI.openPort('+s.id+')">Ordrer</button>'}
+   else{st='I '+PORTS[s.port].navn+(s.busy>G.day?' <span class="r">(strejke)</span>':' <span class="o blink">venter</span>');act='<button class="btn sm or" onclick="event.stopPropagation();UI.openPort('+s.id+')">Ordrer</button>'}
+   const last=s.status==='sø'&&s.v.charter?s.v.charter.gods:'<span class="d">–</span>';
+   return '<tr class="hov'+(this.sel===s.id?' sel':'')+'" onclick="UI.select('+s.id+')"><td><span style="color:'+G.color+'">■</span> '+esc(s.navn)+'</td><td class="d">'+T.kl+'</td><td>'+st+'</td><td>'+last+'</td><td>'+barH(s.cond,100,s.cond<30?'#e8402a':s.cond<60?'#ffd040':'#5cd65c')+'</td><td>'+barH(s.fuel,T.tank,s.fuel<T.tank*.2?'#e8402a':'#6aa0ff')+'</td><td>'+act+'</td></tr>'});
+  setHTML('#fleetTab','<tr><th>Skib</th><th>Type</th><th>Status</th><th>Last</th><th>Tilstand</th><th>Brændstof</th><th></th></tr>'+(rows.join('')||'<tr><td colspan="7" class="d" style="padding:20px">Ingen skibe endnu. Gå til <span class="o">skibsmægleren</span> og køb dit første.</td></tr>'));
+  $('#fleetSum').textContent=G.ships.length+' skib'+(G.ships.length===1?'':'e')},
+ select(id){this.sel=this.sel===id?null:id;SND.click();this.refreshOffice()},
+
+ /* --- anløb --- */
+ arrival(s){running=running;const P=PORTS[s.port];SND.horn();
+  const go=()=>{if(G.tug)return this.settle(s,{tug:true});
+   this.modal('Anløb: '+P.navn,'<canvas id="evPic" width="240" height="90" style="width:480px;height:180px"></canvas><p><b class="y">'+esc(s.navn)+'</b> ligger ud for havnen i '+P.navn+'. Lodsen spørger, om kaptajnen selv vil lægge til.</p>',[
+    ['Lods og slæbebåd ('+kr(tugFee(s))+')',()=>this.settle(s,{tug:true})],
+    ['Styr selv ind til kaj',()=>{DOCK.start(s,res=>this.settle(s,res))}]],{after:()=>drawEventPic($('#evPic'),'havn',P)})};
+  go()},
+ settle(s,res){const P=PORTS[s.port];let h='';
+  if(res.tug){book('havn',tugFee(s));h+='<p>Slæbebåden bugserer skibet sikkert til kaj: '+kr(tugFee(s))+'.</p>'}
+  else{if(res.dmg>0)h+='<p>Kajmanøvren kostede '+res.dmg+'% skade på skroget.</p>';if(res.bonus){book('bonus',res.bonus);h+='<p class="g">Flot anløb! Havnekaptajnen giver et nik og '+kr(res.bonus)+' i rabat.</p>'}}
+  const hf=harbourFee(s);book('havn',hf);h+='<p>Havnepenge: '+kr(hf)+'.</p>';
+  const c=s.v&&s.v.charter;
+  if(c){const late=Math.max(0,Math.ceil(G.day-c.dl));let pay=c.pay*(1-Math.min(80,c.dmg)/100);let note='';if(late>0){const f=Math.min(.6,late*.08);pay*=1-f;note+=' <span class="r">'+late+' dage forsinket: −'+Math.round(f*100)+'%.</span>'}if(c.dmg>0)note+=' <span class="r">Skadet last: −'+Math.min(80,c.dmg)+'%.</span>';
+   pay=Math.round(pay);book('fragt',pay);SND.coin();h+='<p>Lasten ('+c.ton.toLocaleString('da-DK')+' t '+c.gods+') er losset. Fragtbetaling: <b class="g">'+kr(pay)+'</b>.'+note+'</p>';addNews(s.navn+' har leveret '+c.gods+' i '+P.navn+'.')}
+  s.v=null;s.cond=clamp(s.cond,0,100);
+  const after=()=>{this.modal('I havn: '+P.navn,h,[['Til kontoret',()=>{}],['Giv ordrer',()=>this.openPort(s.id)]])};
+  if(!EV.port(s,after))after();
+  if(this.cur!=='sOffice')this.show('sOffice')},
+
+ /* --- havn --- */
+ openPort(id){const s=G.ships.find(x=>x.id===id);if(!s||s.status==='sø')return;running=false;this.ps=s;this.ptab=s.status==='oplagt'?'skib':'fragt';
+  if(!s.offers||G.day-s.offDay>=7)genOffers(s);this.show('sPort');this.renderPort()},
+ renderPort(){const s=this.ps,P=PORTS[s.port],T=TYPES[s.type];
+  $('#ptTitle').textContent=P.navn.toUpperCase()+', '+P.land;$('#ptDate').textContent=dstr(G.day);$('#ptCash').textContent=kr(G.cash);
+  $('#psName').textContent=s.navn;
+  $('#psInfo').innerHTML=[['Type',T.kl+' "'+T.navn+'"'],['Lasteevne',T.cap.toLocaleString('da-DK')+' t'],['Fart',String(T.kn).replace('.',',')+' knob'],['Alder',s.age+' år'],['Tilstand',barH(s.cond,100,s.cond<30?'#e8402a':s.cond<60?'#ffd040':'#5cd65c')+' '+Math.round(s.cond)+'%'],['Brændstof',Math.round(s.fuel)+' / '+T.tank+' t'],['Forbrug',T.fuel+' t/døgn'],['Drift',kr(T.drift)+'/døgn'],['Værdi',kr(shipValue(s))],['Bunkerpris',kr(fuelPrice(s.port))+'/t'],['Status',s.status==='oplagt'?'<span class="d">Oplagt</span>':s.busy>G.day?'<span class="r">Strejke til '+dstr(s.busy)+'</span>':'<span class="g">Klar</span>']].map(([a,b])=>'<div class="kv"><span>'+a+'</span><span>'+b+'</span></div>').join('')+
+   '<div style="margin-top:10px;display:flex;gap:6px"><button class="btn" style="flex:1" onclick="UI.show(\'sOffice\')">Til kontoret</button></div>';
+  const tabs=[['fragt','Fragtaftaler'],['ballast','Sejl tom'],['bunker','Bunkring'],['vaerft','Værft'],['skib','Skibet']];
+  $('#psTabs').innerHTML=tabs.map(([k,t])=>'<button class="btn'+(this.ptab===k?' on':'')+'" onclick="UI.ptab=\''+k+'\';SND.click();UI.renderPort()">'+t+'</button>').join('');
+  const B=$('#psBody');const blocked=s.status==='oplagt'?'<p class="d">Skibet er lagt op. Aktivér det under fanen "Skibet" for at sejle.</p>':s.busy>G.day?'<p class="r">Havnen strejker. Skibet kan først sejle '+dstr(s.busy)+'.</p>':'';
+  if(this.ptab==='fragt'){
+   B.innerHTML=blocked+'<table><tr><th>Last</th><th class="num">Ton</th><th>Til</th><th class="num">Sømil</th><th class="num">Frist</th><th class="num">Betaling</th><th></th></tr>'+s.offers.map((o,i)=>{const r=ROUTES[s.port][o.to];
+    return '<tr class="'+(o.fit?'':'no')+'"><td>'+o.gods+' <span class="d">'+KINDS[o.kind].navn.toLowerCase()+'</span></td><td class="num">'+o.ton.toLocaleString('da-DK')+'</td><td>'+PORTS[o.to].navn+'</td><td class="num">'+r.dist.toLocaleString('da-DK')+'</td><td class="num">'+o.dlDays+' d</td><td class="num '+(o.fit?'g':'')+'">'+kr(o.pay)+'</td><td>'+(o.fit?'<button class="btn sm or" '+(blocked?'disabled':'')+' onclick="UI.plan('+i+')">Vælg</button>':'<span class="d">'+needType(o.kind)+'</span>')+'</td></tr>'}).join('')+'</table><p class="d" style="font-size:18px">Nye tilbud kommer hver uge. Fragtindeks: '+Object.keys(KINDS).map(k=>KINDS[k].navn+' '+Math.round(G.idx[k]*100)).join(' · ')+'</p>'}
+  else if(this.ptab==='ballast'){
+   B.innerHTML=blocked+'<p>Sejl uden last til en anden havn, fx hvor fragten er bedre.</p><p><select id="selBal">'+PORTS.map((p,i)=>i===s.port?'':'<option value="'+i+'">'+p.navn+' – '+ROUTES[s.port][i].dist.toLocaleString('da-DK')+' sm</option>').join('')+'</select> <button class="btn or" '+(blocked?'disabled':'')+' onclick="UI.plan(-1,+$(\'#selBal\').value)">Planlæg</button></p>'}
+  else if(this.ptab==='bunker'){const pr=fuelPrice(s.port),room=Math.max(0,T.tank-s.fuel);
+   B.innerHTML='<p>Tanken rummer '+T.tank+' t. Der er '+Math.round(s.fuel)+' t om bord. Pris her: <b class="y">'+kr(pr)+'</b> pr. ton.</p><input type="range" id="rgF" min="0" max="'+Math.floor(room)+'" value="'+Math.floor(room)+'" oninput="$(\'#fv\').textContent=this.value+\' t = \'+kr(this.value*'+pr+')"><p id="fv">'+Math.floor(room)+' t = '+kr(Math.floor(room)*pr)+'</p><button class="btn or" onclick="UI.bunker(+$(\'#rgF\').value)">Bunkr</button> <button class="btn" onclick="UI.bunker('+Math.floor(room)+')">Fyld helt op</button><p class="d" style="font-size:18px">Tip: Bunkr hvor det er billigt. Dubai, Houston og Lagos plejer at være billigst.</p>'}
+  else if(this.ptab==='vaerft'){const per=repairPer(s,s.port),miss=Math.max(0,100-Math.round(s.cond));
+   B.innerHTML='<p>Skibets tilstand er '+Math.round(s.cond)+'%. Værftet i '+P.navn+' tager <b class="y">'+kr(per)+'</b> pr. procentpoint.</p>'+(miss?'<input type="range" id="rgR" min="1" max="'+miss+'" value="'+miss+'" oninput="$(\'#rv\').textContent=\'+\'+this.value+\'% = \'+kr(this.value*'+per+')"><p id="rv">+'+miss+'% = '+kr(miss*per)+'</p><button class="btn or" onclick="UI.repair(+$(\'#rgR\').value)">Reparér</button>':'<p class="g">Skibet er i topform.</p>')+'<p class="d" style="font-size:18px">Under 30% stiger risikoen for motorstop. Ved 0% synker skibet.</p>'}
+  else if(this.ptab==='skib'){
+   B.innerHTML='<p>Omdøb skibet: <input type="text" id="inRen" maxlength="20" value="'+esc(s.navn)+'"> <button class="btn" onclick="UI.rename()">Gem navn</button></p>'+
+    (s.status==='oplagt'?'<p>Skibet er lagt op og koster kun 25% af den normale drift.</p><button class="btn or" onclick="UI.layup(false)">Aktivér skibet</button>':'<p>Læg skibet op, hvis det ikke har arbejde. Så koster det kun 25% i drift.</p><button class="btn" onclick="UI.layup(true)">Læg op</button>')+
+    '<p style="margin-top:16px">Sælg skibet for <b class="y">'+kr(shipValue(s)*.9)+'</b>.</p><button class="btn rd" onclick="UI.sell('+s.id+')">Sælg skibet</button>'}
+  drawPortScene(this.ps,0)},
+ plan(i,toB){const s=this.ps,o=i>=0?s.offers[i]:null,to=o?o.to:toB;const T=TYPES[s.type];
+  const rows=SPEEDS.map((sp,m)=>{const p=planTrip(s,to,m);const dur=Math.ceil(p.days);const prof=(o?o.pay:0)-p.fuelCost-p.drift-p.canals-harbourFee(s);const late=o&&p.days>o.dlDays;const short=p.fuel>s.fuel;
+   return '<tr><td>'+sp.navn+'</td><td class="num">'+dur+' d'+(late?' <span class="r">!</span>':'')+'</td><td class="num '+(short?'r':'')+'">'+Math.round(p.fuel)+' t</td><td class="num '+(prof>=0?'g':'r')+'">'+kr(prof)+'</td><td><button class="btn sm or" onclick="UI.go('+i+','+to+','+m+')">Afgang</button></td></tr>'});
+  const r=ROUTES[s.port][to];
+  this.modal(o?'Fragtaftale: '+o.gods:'Ballastsejlads',(o?'<p>'+o.ton.toLocaleString('da-DK')+' t '+o.gods+' fra '+PORTS[s.port].navn+' til <b class="y">'+PORTS[to].navn+'</b>. Betaling '+kr(o.pay)+', skal leveres inden '+o.dlDays+' dage.</p>':'<p>Tom sejlads til <b class="y">'+PORTS[to].navn+'</b>.</p>')+
+   '<p>Rute: '+r.dist.toLocaleString('da-DK')+' sømil'+(r.canals.length?' via '+r.canals.join(' og ')+' ('+kr(r.canals.reduce((a,c)=>a+canalFee(s,c),0))+')':'')+'. Om bord: '+Math.round(s.fuel)+' t brændstof.</p>'+
+   '<table><tr><th>Fart</th><th class="num">Tid</th><th class="num">Brændstof</th><th class="num">Ca. overskud</th><th></th></tr>'+rows.join('')+'</table><p class="d" style="font-size:18px">Overskud er anslået efter brændstof, drift, kanal- og havnepenge. Rødt brændstof betyder, at du skal bunkre først.</p>',[['Fortryd',()=>{}]],{w:680})},
+ go(i,to,m){const s=this.ps;const p=planTrip(s,to,m);
+  if(p.fuel>s.fuel*1.0){this.closeModal(true);this.modal('For lidt brændstof','<p>Turen kræver ca. '+Math.round(p.fuel)+' t, men der er kun '+Math.round(s.fuel)+' t om bord'+(p.fuel>TYPES[s.type].tank?' – og tanken kan kun rumme '+TYPES[s.type].tank+' t, så vælg en lavere fart':'')+'.</p>',[['Sejl alligevel',()=>{this.doGo(i,to,m)}],['Til bunkring',()=>{this.ptab='bunker';this.renderPort()}]]);return false}
+  this.doGo(i,to,m)},
+ doGo(i,to,m){const s=this.ps;const o=i>=0?s.offers[i]:null;this.closeModal(true);depart(s,to,m,o);this.show('sOffice');running=true;this.refreshOffice()},
+ bunker(t){const s=this.ps,c=t*fuelPrice(s.port);if(t<=0)return;book('bunker',c);s.fuel+=t;SND.coin();this.renderPort()},
+ repair(p){const s=this.ps,c=p*repairPer(s,s.port);book('vaerft',c);s.cond=Math.min(100,s.cond+p);SND.noise(.2,.2,0,2000);SND.coin();this.renderPort()},
+ rename(){const v=$('#inRen').value.trim();if(v){this.ps.navn=v.slice(0,20);SND.click();this.renderPort()}},
+ layup(on){const s=this.ps;s.status=on?'oplagt':'havn';SND.click();this.renderPort()},
+ sell(id){const s=G.ships.find(x=>x.id===id);const v=Math.round(shipValue(s)*.9);
+  this.modal('Sælg '+s.navn,'<p>Vil du sælge <b class="y">'+esc(s.navn)+'</b> for '+kr(v)+'?</p>',[['Nej',()=>{}],['Ja, sælg',()=>{book('salg',v);G.ships=G.ships.filter(x=>x!==s);addNews(s.navn+' er solgt for '+mio(v)+' kr.');SND.coin();this.show('sOffice')}]])},
+
+ /* --- mægler --- */
+ broker(tab){running=false;this.refreshOffice();tab=tab||'nye';const tb='<div style="display:flex;gap:6px;margin-bottom:8px"><button class="btn'+(tab==='nye'?' on':'')+'" onclick="UI.broker(\'nye\')">Nybygninger</button><button class="btn'+(tab==='brugt'?' on':'')+'" onclick="UI.broker(\'brugt\')">Brugte skibe</button></div>';let h='';
+  if(tab==='nye')h='<table><tr><th>Type</th><th class="num">Ton</th><th class="num">Knob</th><th class="num">t/døgn</th><th class="num">Pris</th><th></th></tr>'+Object.entries(TYPES).map(([k,T])=>'<tr><td><span class="y">'+T.kl+'</span> "'+T.navn+'"<br><span class="d" style="font-size:17px">'+T.desc+'</span></td><td class="num">'+T.cap.toLocaleString('da-DK')+'</td><td class="num">'+String(T.kn).replace('.',',')+'</td><td class="num">'+T.fuel+'</td><td class="num">'+mio(T.pris)+'</td><td><button class="btn sm or" '+(canAfford(T.pris)?'':'disabled')+' onclick="UI.buyNew(\''+k+'\')">Køb</button></td></tr>').join('')+'</table><p class="d" style="font-size:18px">Nybygninger leveres i '+PORTS[G.hjem].navn+'.</p>';
+  else h='<table><tr><th>Type</th><th class="num">Alder</th><th class="num">Tilstand</th><th>Ligger i</th><th class="num">Pris</th><th></th></tr>'+G.market.map((m,i)=>'<tr><td>'+TYPES[m.type].kl+'</td><td class="num">'+m.age+' år</td><td class="num">'+m.cond+'%</td><td>'+PORTS[m.port].navn+'</td><td class="num">'+mio(m.price)+'</td><td><button class="btn sm or" '+(canAfford(m.price)?'':'disabled')+' onclick="UI.buyUsed('+i+')">Køb</button></td></tr>').join('')+'</table><p class="d" style="font-size:18px">Markedet skifter hver måned. Gamle skibe er billige, men slides hurtigere.</p>';
+  this.modal('Skibsmægleren',tb+h+'<p>Kasse: <b class="y">'+kr(G.cash)+'</b>. Mangler du penge, låner banken dig resten, så længe kreditrammen rækker.</p>',[['Luk',()=>{}]],{w:760,blue:true})},
+ nameShip(cb){const sug=pick(SHIPNAMES.filter(n=>!G.ships.some(s=>s.navn===n)).concat(['Remmer '+G.nextId]));
+  setTimeout(()=>this.modal('Dåb','<p>Hvad skal skibet hedde?</p><input type="text" id="inShipName" maxlength="20" value="'+esc(sug)+'" style="width:100%">',[['Døb skibet',()=>{cb(($('#inShipName').value.trim()||sug).slice(0,20))}]],{after:()=>{const e=$('#inShipName');e.focus();e.select()}}),0)},
+ buyNew(k){const T=TYPES[k];if(!canAfford(T.pris))return;this.nameShip(n=>{payShip(T.pris);const s=makeShip(k,n,G.hjem);G.ships.push(s);this.sel=s.id;addNews(G.firma+' har købt nybygningen '+n+'.');SND.horn();this.refreshOffice()})},
+ buyUsed(i){const m=G.market[i];if(!m||!canAfford(m.price))return;this.nameShip(n=>{payShip(m.price);const s=makeShip(m.type,n,m.port,m.age,m.cond);s.fuel=Math.round(TYPES[m.type].tank*.25);G.ships.push(s);G.market.splice(i,1);this.sel=s.id;addNews(G.firma+' har købt '+n+' brugt.');SND.horn();this.refreshOffice()})},
+
+ /* --- bank --- */
+ bank(){running=false;this.refreshOffice();const lim=loanLimit(),room=Math.max(0,lim-G.loan);
+  const b=(t,f,dis)=>'<button class="btn" '+(dis?'disabled':'')+' onclick="'+f+'">'+t+'</button>';
+  this.modal('Banken','<p>Lån: <b class="y">'+kr(G.loan)+'</b><br>Kreditramme: '+kr(lim)+' (4 mio. + 60% af flådens værdi)<br>Rente: '+(loanRate()*100).toFixed(0)+'% om året, betales månedligt</p><p>Lån: '+b('+1 mio','UI.loan(1e6)',room<1e6)+' '+b('+5 mio','UI.loan(5e6)',room<5e6)+' '+b('Max','UI.loan('+Math.floor(room/1e5)*1e5+')',room<1e5)+'</p><p>Afdrag: '+b('−1 mio','UI.loan(-1e6)',G.loan<1e6||G.cash<1e6)+' '+b('−5 mio','UI.loan(-5e6)',G.loan<5e6||G.cash<5e6)+' '+b('Hele lånet','UI.loan('+(-G.loan)+')',G.loan<=0||G.cash<G.loan)+'</p>',[['Luk',()=>{}]],{blue:true})},
+ loan(d){G.loan+=d;G.cash+=d;SND.coin();this.closeModal(true);this.bank()},
+
+ /* --- regnskab --- */
+ accounts(){running=false;this.refreshOffice();const L=G.led;const ms=G.months.slice(-12);
+  const lines=[['Fragtindtægter',L.fragt,1],['Skibssalg/forsikring',L.salg,1],['Bonusser',L.bonus,1],['Drift og besætning',L.drift],['Brændstof',L.bunker],['Havn og slæbebåde',L.havn],['Værft',L.vaerft],['Kanaler',L.kanal],['Uheld og bøder',L.uheld],['Renter',L.renter],['Forsikring',L.forsikring],['Skibskøb',L.skibe]];
+  this.modal('Regnskab','<div style="display:flex;gap:16px"><div style="flex:1"><div class="o">Denne måned</div>'+lines.map(([a,v,p])=>'<div class="kv"><span>'+a+'</span><span class="'+(p?'g':'r')+'">'+(p?'+':'−')+kr(v||0)+'</span></div>').join('')+'</div><div style="width:330px"><div class="o">Nettoformue pr. måned</div><canvas id="cChart" width="165" height="110" style="width:330px;height:220px;background:#000"></canvas></div></div><div class="o" style="margin-top:8px">Nyheder</div><div style="font-size:18px">'+G.news.slice(0,6).map(n=>'<div><span class="d">'+dstr(n.d)+'</span> '+esc(n.s)+'</div>').join('')+'</div>',[['Luk',()=>{}]],{w:800,blue:true,after:()=>drawChart($('#cChart'),G.months.map(m=>m.nw).concat([netWorth()]))})},
+
+ /* --- slut --- */
+ end(why){running=false;this.closeModal(true);const nw=netWorth();localStorage.removeItem('remmercalling.save');
+  const titles=[[0,'Landkrabbe'],[10e6,'Jollekaptajn'],[30e6,'Færgeskipper'],[70e6,'Skibsreder'],[140e6,'Rederimagnat'],[250e6,'Havenes Konge']];let t=titles[0][1];for(const [v,n] of titles)if(nw>=v)t=n;
+  $('#endTitle').textContent=why==='konkurs'?'Konkurs!':why==='mål'?'Målet er nået!':'Pensionering';
+  $('#endBody').innerHTML=(why==='konkurs'?'<p>Banken har lukket '+esc(G.firma)+'. Skibene er solgt på tvangsauktion.</p>':why==='mål'?'<p>'+esc(G.firma)+' har rundet 250 mio. kr. i nettoformue den '+dstr(G.day)+'. Champagnen springer på kontoret!</p>':'<p>Året 2042 er kommet, og '+esc(G.reder)+' går på pension.</p>')+
+   '<p>Nettoformue: <b class="y">'+kr(nw)+'</b><br>Største formue: '+kr(G.best)+'<br>Flåde: '+G.ships.length+' skibe</p><p>Din titel: <b class="o" style="font-size:28px">'+t+'</b></p>';
+  if(why==='konkurs')SND.bad();else SND.win();this.show('sEnd')},
+};
+function needType(k){return {olie:'kræver tankskib',koel:'kræver køleskib',cont:'kræver containerskib',bulk:'kræver bulkskib',styk:'passer ikke'}[k]}
+function setHTML(sel,h){const e=$(sel);if(e._h!==h){e._h=h;e.innerHTML=h}}
+function barH(v,max,col){const w=Math.round(clamp(v/max,0,1)*76);return '<span class="bar"><i style="width:'+w+'px;background:'+col+'"></i></span>'}
+function saveGame(){if(!G||G.over)return;try{const c=JSON.parse(JSON.stringify(G,(k,v)=>k==='r'?undefined:v));localStorage.setItem('remmercalling.save',JSON.stringify(c))}catch(e){}}
+
+/* ---------------- GRAFIK: verdenskort ---------------- */
+const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].map(v=>(v+.5)/16);
+const bay=(x,y)=>BAYER[(y&3)*4+(x&3)];
+function hex(c){return [parseInt(c.slice(1,3),16),parseInt(c.slice(3,5),16),parseInt(c.slice(5,7),16)]}
+let MAPBASE=null;
+function buildMap(){
+ const W=480,H=192,mc=document.createElement('canvas');mc.width=W;mc.height=H;const m=mc.getContext('2d');
+ m.fillStyle='#000';m.fillRect(0,0,W,H);m.fillStyle='#fff';
+ const poly=(pts)=>{m.beginPath();pts.forEach((p,i)=>{const x=MX(p[0]),y=MY(p[1]);i?m.lineTo(x,y):m.moveTo(x,y)});m.closePath();m.fill()};
+ LAND.forEach(poly);m.fillStyle='#000';LAKES.forEach(poly);
+ const md=m.getImageData(0,0,W,H).data;const land=new Uint8Array(W*H);for(let i=0;i<W*H;i++)land[i]=md[i*4]>110?1:0;
+ // afstand til land (for kystvand)
+ const dist=new Uint8Array(W*H).fill(9);
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){if(land[y*W+x]){dist[y*W+x]=0;continue}let best=9;for(let dy=-4;dy<=4;dy++)for(let dx=-4;dx<=4;dx++){const yy=y+dy,xx=(x+dx+W)%W;if(yy<0||yy>=H)continue;if(land[yy*W+xx]){const d=Math.max(Math.abs(dx),Math.abs(dy));if(d<best)best=d}}dist[y*W+x]=best}
+ const out=document.createElement('canvas');out.width=W;out.height=H;const o=out.getContext('2d');const id=o.createImageData(W,H),d=id.data;
+ const C={ice:['#e8f0ff','#b8c8e0'],tun:['#8a9a78','#66785a'],des:['#d8b46a','#b08a48'],grs:['#4a9a3a','#357a2a'],trp:['#2a8a3a','#1a6428'],beach:'#e8d08a',sh:'#3a7cd0',sh2:'#2c62b4',deep:'#1a3c88',deep2:'#14307a',grid:'#2a50a0'};
+ const cc={};for(const k in C)cc[k]=Array.isArray(C[k])?C[k].map(hex):hex(C[k]);
+ const DES=[[12,23,30,9],[47,23,12,8],[70,26,6,4],[132,-25,15,7],[-111,33,8,6],[100,42,18,5],[20,-24,6,6],[-70,-23,2.5,7],[58,31,8,5],[64,42,9,4]];
+ const desert=(lon,lat,x,y)=>{let v=-1;for(const [cx,cy,rx,ry] of DES)v=Math.max(v,1-((lon-cx)/rx)**2-((lat-cy)/ry)**2);return v+(nz(x*1.7,y*1.7)-.5)*.9>0};
+ const nz=(x,y)=>Math.sin(x*.21+Math.sin(y*.17)*2)*Math.cos(y*.23+x*.05)*.5+.5;
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++){const i=y*W+x,lat=80-(y+.5)*.75,lon=-180+(x+.5)*.75;let col;
+  if(land[i]){let coast=false;for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]]){const xx=(x+dx+W)%W,yy=y+dy;if(yy>=0&&yy<H&&!land[yy*W+xx])coast=true}
+   let b;if(lat>70||lat<-58||(lon>-60&&lon<-20&&lat>61))b='ice';else if(lat>58||lat<-48)b='tun';
+   else if(desert(lon,lat,x,y))b='des';
+   else if(Math.abs(lat)<20)b='trp';else b='grs';
+   const pal=cc[b];col=(coast&&b!=='ice')?(bay(x,y)<.5?cc.beach:pal[0]):(bay(x,y)<nz(x,y)?pal[0]:pal[1])}
+  else{const ds=dist[i];if(ds<=1)col=cc.sh;else if(ds===2)col=bay(x,y)<.5?cc.sh:cc.sh2;else if(ds<=4)col=bay(x,y)<.3?cc.sh2:cc.deep;else col=bay(x,y)<.25+.1*Math.sin(y*.3)?cc.deep:cc.deep2;
+   if((Math.abs(lon%30)<.5||Math.abs(lat%30)<.5)&&(x+y)%3===0)col=cc.grid}
+  d[i*4]=col[0];d[i*4+1]=col[1];d[i*4+2]=col[2];d[i*4+3]=255}
+ o.putImageData(id,0,0);
+ // kanaler
+ o.fillStyle=C.sh;o.fillRect(MX(32.4)|0,MY(31.3)|0,1,3);o.fillRect(MX(-79.7)|0,MY(9.4)|0,1,2);
+ MAPBASE=out;
+}
+const MAPC=()=>$('#cMap'),mctx=()=>MAPC().getContext('2d');
+let mapHover=null,tick=0;
+function drawMap(){
+ const c=MAPC(),x=c.getContext('2d');x.imageSmoothingEnabled=false;x.drawImage(MAPBASE,0,0);
+ x.font='10px VT323, monospace';x.textBaseline='middle';
+ // ruter
+ for(const s of G.ships){if(s.status!=='sø')continue;const r=s.v.r,sel=UI.sel===s.id;
+  x.strokeStyle=sel?'#ffe066':'rgba(255,255,255,.35)';x.setLineDash([2,2]);x.lineWidth=1;
+  for(const off of [-480,0,480]){x.beginPath();r.pts.forEach((p,i)=>{const X=MX(p[0])+off,Y=MY(p[1]);i?x.lineTo(X,Y):x.moveTo(X,Y)});x.stroke()}x.setLineDash([])}
+ // havne
+ const busy=new Set();G.ships.forEach(s=>{if(s.status!=='sø')busy.add(s.port);else busy.add(s.v.to)});
+ PORTS.forEach((p,i)=>{const X=Math.round(MX(p.lon)),Y=Math.round(MY(p.lat));x.fillStyle='#000';x.fillRect(X-2,Y-2,4,4);x.fillStyle=i===G.hjem?'#ffe066':'#fff';x.fillRect(X-1,Y-1,2,2)});
+ // skibe
+ const inPort={};
+ for(const s of G.ships){let X,Y,a=0;if(s.status==='sø'){const p=posOn(s.v.r,s.v.pos);X=MX(p[0]);Y=MY(p[1]);a=p[2]}else{const P=PORTS[s.port];const k=inPort[s.port]=(inPort[s.port]||0)+1;X=MX(P.lon)+3+k*3;Y=MY(P.lat)-3}
+  s._mx=X;s._my=Y;const sel=UI.sel===s.id;
+  x.save();x.translate(Math.round(X),Math.round(Y));if(s.status==='sø')x.rotate(Math.round(a/(Math.PI/4))*(Math.PI/4));
+  x.fillStyle='#000';x.fillRect(-4,-2,8,4);x.fillStyle=(sel&&tick%30<15)?'#fff':G.color;x.fillRect(-3,-1,6,2);x.fillStyle='#fff';x.fillRect(-2,-1,1,1);x.restore()}
+ // etiketter
+ const lbl=(t,X,Y,col)=>{x.fillStyle='#000';for(const [dx,dy] of [[1,0],[-1,0],[0,1],[0,-1]])x.fillText(t,X+dx,Y+dy);x.fillStyle=col;x.fillText(t,X,Y)};
+ PORTS.forEach((p,i)=>{if(busy.has(i)||mapHover===i||i===G.hjem){const X=Math.round(MX(p.lon)),Y=Math.round(MY(p.lat));const w=x.measureText(p.navn).width;const left=X>420;lbl(p.navn,left?X-w-4:X+4,Y+(p.id==='cph'?-5:p.id==='rtm'?4:0),mapHover===i?'#ffe066':'#e8ecff')}});
+ // nyhedsrulle
+ x.fillStyle='rgba(0,0,0,.7)';x.fillRect(0,182,480,10);const news=G.news.slice(0,5).map(n=>dstr(n.d)+': '+n.s).join('   ***   ');x.fillStyle='#ffe066';const tw=x.measureText(news).width+480;x.fillText(news,480-((tick*.6)%tw),187);
+ if(!running&&G.ships.some(s=>s.status==='sø')){x.fillStyle='#ff9a1a';x.fillText('PAUSE – tryk mellemrum',4,8)}
+}
+function mapPick(ev){const c=MAPC(),r=c.getBoundingClientRect();const mx=(ev.clientX-r.left)/r.width*480,my=(ev.clientY-r.top)/r.height*192;
+ let ship=null,bd=8;for(const s of G.ships){const d=Math.hypot(s._mx-mx,s._my-my);if(d<bd){bd=d;ship=s}}
+ let port=null,pd=6;PORTS.forEach((p,i)=>{const d=Math.hypot(MX(p.lon)-mx,MY(p.lat)-my);if(d<pd){pd=d;port=i}});return {ship,port}}
+
+/* ---------------- GRAFIK: havnebillede ---------------- */
+function skyPal(kl,tod){
+ if(tod==='nat')return ['#000014','#0a0a30','#141448','#1e1e5a'];
+ if(tod==='skum')return ['#1a1050','#5a2070','#b04060','#f08040','#ffc060'];
+ if(kl==='orken')return ['#2050c0','#4080e0','#70a8f0','#a8d0f8','#f0e0b0'];
+ if(kl==='kold')return ['#203a70','#4a6aa0','#8aa8d0','#c8d8ec'];
+ if(kl==='trop')return ['#0858c8','#2880e8','#58a8f8','#98d0ff'];
+ return ['#1848a8','#3a70d0','#6898e8','#a0c4f4'];
+}
+function lerpC(a,b,f){const A=hex(a),B=hex(b);return 'rgb('+A.map((v,i)=>Math.round(v+(B[i]-v)*f)).join(',')+')'}
+function copper(x,y0,y1,pal,W=480){const n=pal.length-1,h=y1-y0;for(let y=y0;y<y1;y+=2){const f=(y-y0)/h*n,i=Math.min(n-1,Math.floor(f));x.fillStyle=lerpC(pal[i],pal[i+1],f-i);x.fillRect(0,y,W,2)}}
+function drawPortScene(s,t){const c=$('#cPort');if(!c)return;const x=c.getContext('2d'),P=PORTS[s.port];const rng=mulberry(hs(P.id));
+ const tod=['dag','dag','dag','skum','nat'][hs(P.id+Math.floor(G.day/3))%5];const W=480,H=132,WL=88;
+ copper(x,0,WL,skyPal(P.kl,tod));
+ // sol/måne
+ if(tod==='nat'){x.fillStyle='#fff';for(let i=0;i<40;i++)x.fillRect((rng()*W)|0,(rng()*60)|0,1,1);x.fillStyle='#f0f0d0';x.beginPath();x.arc(400,22,9,0,7);x.fill();x.fillStyle='#000014';x.beginPath();x.arc(405,19,8,0,7);x.fill()}
+ else{x.fillStyle=tod==='skum'?'#ffd080':'#fff8c0';x.beginPath();x.arc(tod==='skum'?120:380,tod==='skum'?70:24,tod==='skum'?14:9,0,7);x.fill()}
+ // skyer
+ if(tod!=='nat'){x.fillStyle='rgba(255,255,255,.75)';for(let i=0;i<4;i++){const cx=(rng()*W+t*.02*(i+1))%(W+60)-30,cy=10+rng()*30;for(let j=0;j<5;j++){x.fillRect(cx+j*6-rng()*3,cy-(j%2)*3,14,4)}}}
+ // bjerge
+ const dark=tod==='nat',mcol=dark?'#101838':P.kl==='kold'?'#5a6a8a':P.kl==='orken'?'#b09060':'#4a6a5a';
+ if(P.bjerg||P.kl==='kold'){x.fillStyle=mcol;x.beginPath();x.moveTo(0,WL);let px=0;
+  if(P.bjerg==='taffel'){x.lineTo(60,60);x.lineTo(100,32);x.lineTo(260,30);x.lineTo(300,56);x.lineTo(360,62);x.lineTo(420,50);x.lineTo(480,70)}
+  else if(P.bjerg==='kegle'){x.lineTo(80,80);x.lineTo(150,36);x.lineTo(170,32);x.lineTo(190,36);x.lineTo(270,80)}
+  else{while(px<W){px+=20+rng()*40;x.lineTo(px,30+rng()*35)}}
+  x.lineTo(W,WL);x.closePath();x.fill();
+  if(!dark&&(P.kl==='kold'||P.bjerg==='tind'||P.bjerg==='kegle')){x.fillStyle='#f4f8ff';if(P.bjerg==='kegle'){x.beginPath();x.moveTo(150,36);x.lineTo(170,32);x.lineTo(190,36);x.lineTo(180,44);x.lineTo(170,40);x.lineTo(160,45);x.fill()}}}
+ // byen
+ const nB=12+P.str*10;let bx=0;const bc=dark?['#141830','#1a2040','#20284a']:P.kl==='orken'?['#d8c8a0','#c0b090','#e8dcc0','#a8a0a0']:P.kl==='kold'?['#c83a2a','#2a5ac8','#e8c040','#f0f0f0','#3a9a5a']:P.kl==='trop'?['#f0e8d8','#d8d0c0','#c0c8d0','#e8c8a0']:['#a8a8b8','#c8c0b0','#8890a0','#d8d0c8','#b0a090'];
+ while(bx<W){const w=8+rng()*(P.str>1?20:14);let h=P.kl==='kold'?8+rng()*10:8+rng()*(10+P.str*14);if(P.str===3&&rng()<.15)h+=20+rng()*25;const y=WL-6-h;x.fillStyle=bc[(rng()*bc.length)|0];x.fillRect(bx|0,y|0,w|0,h+6|0);
+  if(P.kl==='kold'){x.fillStyle=dark?'#202838':'#303040';x.beginPath();x.moveTo(bx-1,y);x.lineTo(bx+w/2,y-5);x.lineTo(bx+w+1,y);x.fill()}
+  if(P.id==='dxb'&&rng()<.12){x.fillStyle=dark?'#202848':'#c8d0e0';x.fillRect(bx+w/2-2,y-40,4,40);x.fillRect(bx+w/2-1,y-55,2,15)}
+  x.fillStyle=dark?'#ffe080':'rgba(40,50,80,.55)';for(let wy=y+3;wy<WL-8;wy+=4)for(let wx=bx+2;wx<bx+w-2;wx+=3)if(rng()<(dark?.4:.7))x.fillRect(wx|0,wy|0,1,2);
+  bx+=w+rng()*3}
+ // palmer
+ if(P.kl==='trop')for(let i=0;i<5;i++){const px=20+rng()*440;x.fillStyle='#6a4a2a';x.fillRect(px,WL-22,2,18);x.fillStyle=dark?'#0a2010':'#1a8a2a';for(let a=0;a<5;a++){x.fillRect(px-8+a*4,WL-24+Math.abs(a-2)*2,5,2)}}
+ // kraner
+ const nC=P.str*2;for(let i=0;i<nC;i++){const cx=300+i*(160/nC);x.fillStyle=dark?'#402010':'#e86020';x.fillRect(cx,WL-38,2,32);x.fillRect(cx+12,WL-38,2,32);x.fillRect(cx-10,WL-40,40,3);x.fillRect(cx+4,WL-48,2,8);x.fillStyle='#202020';x.fillRect(cx+20+Math.sin(t*.01+i)*6,WL-37,1,10)}
+ // kaj
+ x.fillStyle=dark?'#303038':'#7a7a84';x.fillRect(0,WL-6,W,6);x.fillStyle=dark?'#202028':'#5a5a64';x.fillRect(0,WL-1,W,1);
+ for(let i=0;i<14;i++){const cx=290+((i*37)%180),cy=WL-6-((i%3)+1)*4;x.fillStyle=['#c83030','#3060c0','#30a050','#e0a020','#e8e8e8'][i%5];x.fillRect(cx,cy,12,4)}
+ // vand
+ copper(x,WL,H,dark?['#04081c','#0a1438','#060c24']:tod==='skum'?['#4a2a60','#2a2a70','#101850']:['#2a68c0','#1a4ea0','#103478']);
+ x.fillStyle=dark?'rgba(255,220,120,.25)':'rgba(255,255,255,.35)';for(let y=WL+2;y<H;y+=3){const o=(t*.03*(y-WL)/10+y*13)%40;for(let xx=-40;xx<W;xx+=40)x.fillRect(xx+o,y,8+(y%7),1)}
+ // vores skib (sideprofil)
+ drawShipSide(x,30,WL+22,s.type,G.color,s.navn,dark);
+ // måger
+ if(!dark){x.fillStyle='#fff';for(let i=0;i<3;i++){const gx=(t*.05*(i+1)+i*150)%W,gy=30+i*12+Math.sin(t*.01+i)*4;x.fillRect(gx,gy,2,1);x.fillRect(gx+3,gy,2,1);x.fillRect(gx+2,gy+1,1,1)}}
+}
+function drawShipSide(x,X,Y,type,col,name,dark){const T=TYPES[type];const L=T.L*4.2,h=12;
+ x.fillStyle='rgba(0,0,0,.35)';x.fillRect(X+4,Y+h-2,L-6,4);
+ x.fillStyle=col;x.beginPath();x.moveTo(X,Y);x.lineTo(X+L,Y-3);x.lineTo(X+L-12,Y+h);x.lineTo(X+6,Y+h);x.closePath();x.fill();
+ x.fillStyle='#8a1a1a';x.fillRect(X+8,Y+h-3,L-22,3);
+ x.fillStyle='#fff';x.font='8px VT323, monospace';x.textBaseline='middle';x.fillText(name.toUpperCase(),X+L-60,Y+4);
+ // overbygning agter
+ x.fillStyle=dark?'#c8c8d0':'#f4f4f8';x.fillRect(X+6,Y-18,24,18);x.fillRect(X+10,Y-24,18,6);x.fillStyle='#203048';for(let i=0;i<4;i++)x.fillRect(X+9+i*5,Y-21,3,2);
+ x.fillStyle=col;x.fillRect(X+18,Y-32,7,10);x.fillStyle='#000';x.fillRect(X+18,Y-32,7,2);
+ const st=X+34,en=X+L-14;
+ if(type==='cont'){const cs=['#c83030','#3060c0','#30a050','#e0a020','#e8e8e8','#8040a0'];for(let cx=st;cx<en-8;cx+=9)for(let r=0;r<3;r++){x.fillStyle=cs[(cx*7+r*3)%6];x.fillRect(cx,Y-6-r*5,8,4)}}
+ else if(type==='tank'){x.fillStyle='#606870';x.fillRect(st,Y-3,en-st,2);for(let cx=st;cx<en;cx+=18)x.fillRect(cx,Y-8,2,6);x.fillStyle=col;x.fillRect(en-20,Y-12,3,10)}
+ else if(type==='bulk'||type==='kyst'){x.fillStyle='#505860';for(let cx=st;cx<en-10;cx+=22)x.fillRect(cx,Y-4,16,4);x.fillStyle='#e0c030';for(let cx=st+18;cx<en-10;cx+=44){x.fillRect(cx,Y-20,2,18);x.fillRect(cx,Y-20,12,1)}}
+ else if(type==='koel'){x.fillStyle='#f0f0f8';x.fillRect(st,Y-6,en-st,6);x.fillStyle='#3060c0';x.fillRect(st,Y-3,en-st,1);x.fillStyle='#e0c030';for(let cx=st+10;cx<en;cx+=30){x.fillRect(cx,Y-18,2,12)}}
+}
+
+/* små hændelsesbilleder */
+function drawEventPic(c,kind,P){if(!c)return;const x=c.getContext('2d'),W=240,H=90;const night=['pirat','dry','sink','fog'].includes(kind);
+ const sky={storm:['#101828','#303848','#505868'],fog:['#8890a0','#a8b0b8','#c8ccd0'],ice:['#4a6aa0','#a8c0e0','#e0ecf8'],pirat:['#081030','#1a2050','#3a3060'],sink:['#1a1020','#402030','#803030'],havn:['#1848a8','#3a70d0','#a0c4f4']}[kind]||['#1848a8','#3a70d0','#6898e8','#a0c4f4'];
+ copper(x,0,56,sky,W);copper(x,56,H,kind==='storm'?['#203040','#102030']:['#2a68c0','#103478'],W);
+ const seed=mulberry(hs(kind));x.fillStyle='rgba(255,255,255,.4)';for(let y=58;y<H;y+=3)for(let i=0;i<5;i++)x.fillRect((seed()*W)|0,y,6+(y%5),1);
+ const ship=(X,Y,s=1,col=G?G.color:'#e8402a')=>{x.fillStyle=col;x.beginPath();x.moveTo(X,Y);x.lineTo(X+60*s,Y-2*s);x.lineTo(X+54*s,Y+7*s);x.lineTo(X+4*s,Y+7*s);x.fill();x.fillStyle='#eee';x.fillRect(X+4*s,Y-10*s,12*s,10*s);x.fillStyle='#333';x.fillRect(X+8*s,Y-15*s,4*s,5*s)};
+ if(kind==='storm'){x.fillStyle='#fff';x.fillRect(150,0,2,20);x.fillRect(148,20,2,14);x.fillRect(146,34,2,10);x.save();x.translate(90,58);x.rotate(-.18);ship(-30,0);x.restore();x.fillStyle='#d8e4f0';for(let i=0;i<12;i++)x.fillRect((seed()*W)|0,52+(seed()*20)|0,10,3)}
+ else if(kind==='pirat'){ship(20,60);x.fillStyle='#202020';[[150,66],[190,70]].forEach(([a,b])=>{x.fillRect(a,b,22,5);x.fillRect(a+4,b-4,3,4);x.fillRect(a+12,b-4,3,4)});x.fillStyle='#fff';x.fillRect(175,64,1,1)}
+ else if(kind==='rescue'){ship(10,60);x.fillStyle='#f07020';x.beginPath();x.ellipse(180,68,14,5,0,0,7);x.fill();x.fillStyle='#ff4020';x.fillRect(190,10,2,2);x.fillStyle='#ffe066';x.fillRect(189,12,4,4)}
+ else if(kind==='ice'){x.fillStyle='#f0f8ff';x.beginPath();x.moveTo(140,62);x.lineTo(160,20);x.lineTo(175,30);x.lineTo(200,62);x.fill();x.fillStyle='#b8d0ec';x.fillRect(165,40,10,22);ship(20,62)}
+ else if(kind==='whale'){ship(10,60);x.fillStyle='#c84030';for(let i=0;i<6;i++){const bx=120+i*18,by=64+(i%2)*6;x.fillRect(bx,by,10,4);x.fillStyle='#ddd';x.fillRect(bx+4,by-6,1,6);x.fillStyle='#c84030'}}
+ else if(kind==='dolphin'){ship(20,60);x.fillStyle='#607888';[[150,64],[175,60],[200,66]].forEach(([a,b])=>{x.beginPath();x.ellipse(a,b,9,3,-.4,0,7);x.fill()})}
+ else if(kind==='fog'){ship(80,60,1,'#506070');x.fillStyle='rgba(220,225,230,.6)';for(let i=0;i<14;i++)x.fillRect((seed()*W)|0,(seed()*80)|0,60,8)}
+ else if(kind==='sink'){x.save();x.translate(110,66);x.rotate(.5);ship(-30,-6);x.restore();x.fillStyle='#f07020';x.fillRect(40,70,10,4);x.fillRect(60,72,10,4)}
+ else if(kind==='motor'||kind==='dry'){ship(80,60);x.fillStyle='#303030';for(let i=0;i<5;i++)x.fillRect(90+i*3,40-i*6,6,6)}
+ else if(kind==='havn'&&P){x.fillStyle='#606870';x.fillRect(0,50,W,6);const r=mulberry(hs(P.id));for(let bx=0;bx<W;bx+=10){const h=6+r()*(8+P.str*8);x.fillStyle=['#a8a8b8','#c8c0b0','#8890a0'][(r()*3)|0];x.fillRect(bx,50-h,9,h)}ship(70,64)}
+ else ship(80,60);
+ x.fillStyle='#000';x.fillRect(0,0,W,1);
+}
+function drawChart(c,vals){if(!c)return;const x=c.getContext('2d'),W=165,H=110;x.fillStyle='#000';x.fillRect(0,0,W,H);if(vals.length<2){x.fillStyle='#8a98c8';x.font='10px VT323';x.fillText('Kommer efter første måned',8,55);return}
+ const v=vals.slice(-40),mx=Math.max(...v,1),mn=Math.min(...v,0);const sy=y=>H-8-(y-mn)/(mx-mn||1)*(H-16);x.fillStyle='#34467e';x.fillRect(0,sy(0)|0,W,1);
+ const bw=Math.max(1,Math.floor((W-4)/v.length));v.forEach((y,i)=>{x.fillStyle=y>=0?'#5cd65c':'#e8402a';const a=sy(Math.max(0,y)),b=sy(Math.min(0,y));x.fillRect(2+i*bw,a|0,bw-1||1,Math.max(1,(b-a)|0))});
+ x.fillStyle='#ffe066';x.font='10px VT323';x.fillText(mio(mx),2,6)}
+
+/* ---------------- TITEL ---------------- */
+function drawTitle(c,t,sub){const x=c.getContext('2d'),W=480,H=320;
+ copper(x,0,140,['#000010','#101040','#402070','#a03070','#f07040','#ffd070']);
+ // stjerner
+ const r=mulberry(7);x.fillStyle='#fff';for(let i=0;i<50;i++){const sx=r()*W,sy=r()*70;if((i+(t/300|0))%7)x.fillRect(sx|0,sy|0,1,1)}
+ // sol
+ x.fillStyle='#ffe080';x.beginPath();x.arc(240,142,38,Math.PI,0);x.fill();x.fillStyle='#ff9a40';for(let y=110;y<142;y+=5)x.fillRect(200,y,80,1+((y-110)/10|0));
+ copper(x,140,H,['#ff9050','#a03860','#301850','#080828','#000010']);
+ x.fillStyle='rgba(255,220,140,.5)';for(let y=144;y<H;y+=3){const w=Math.max(2,40-(y-140)*.15);const o=Math.sin(t*.002+y*.3)*4;x.fillRect(240-w+o,y,w*2,1)}
+ // skib
+ const sx=((t*.02)%(W+260))-160;x.save();x.translate(sx,142);x.fillStyle='#000008';x.beginPath();x.moveTo(0,-2);x.lineTo(150,-6);x.lineTo(138,10);x.lineTo(8,10);x.fill();x.fillRect(8,-22,26,20);x.fillRect(12,-30,18,8);x.fillRect(22,-42,6,12);for(let i=0;i<5;i++)x.fillRect(44+i*18,-10-(i%2)*4,16,8);x.restore();
+ // logo
+ if(!sub){const words=['REMMER','CALLING'];x.textBaseline='alphabetic';words.forEach((w,wi)=>{x.font='bold 46px VT323, monospace';const total=x.measureText(w).width;let lx=W/2-total/2;
+  for(let i=0;i<w.length;i++){const ch=w[i],cw=x.measureText(ch).width,ly=58+wi*46+Math.sin(t*.003+i*.6+wi)*4;
+   x.fillStyle='#000';x.fillText(ch,lx+3,ly+3);const g=x.createLinearGradient(0,ly-34,0,ly);g.addColorStop(0,'#ffffff');g.addColorStop(.45,'#9ac8ff');g.addColorStop(.5,'#2050a0');g.addColorStop(.75,'#ffb040');g.addColorStop(1,'#fff0c0');x.fillStyle=g;x.fillText(ch,lx,ly);lx+=cw}});
+  x.font='12px VT323, monospace';x.textAlign='center';x.fillStyle='#200818';x.fillRect(W/2-80,116,160,12);x.fillStyle='#ffe0a0';x.fillText('ET REDERISPIL FRA DE SYV HAVE',W/2,125);x.textAlign='left';
+  // scroller
+  const msg='*** REMMER CALLING *** KØB SKIBE, SEJL LAST VERDEN RUNDT OG BYG HAVENES STØRSTE REDERI *** STYR SELV SKIBET IND TIL KAJ ELLER BETAL SLÆBEBÅDEN *** 23 HAVNE, 5 SKIBSTYPER, PIRATER, STORME OG ISBJERGE *** KODET TIL SIDER.LASSEREMMER.DK *** GOD VIND! ***      ';
+  x.font='14px VT323, monospace';const mw=x.measureText(msg).width;const off=(t*.06)%mw;for(let i=0;i<msg.length;i++){}
+  let px=W-off;x.fillStyle='#000';x.fillRect(0,300,W,20);for(let k=0;k<2;k++){let cx=px+k*mw;for(const ch of msg){const cw=x.measureText(ch).width;if(cx>-10&&cx<W){x.fillStyle=`hsl(${(cx+t*.1)%360},90%,65%)`;x.fillText(ch,cx,313+Math.sin(cx*.05+t*.005)*3)}cx+=cw}}}
+}
+
+/* ---------------- KAJMANØVRE ---------------- */
+const DOCK={
+ start(s,cb){this.s=s;this.cb=cb;const T=TYPES[s.type],P=PORTS[s.port];const rng=mulberry(hs(P.id)*7+G.day);
+  this.T=T;this.L=T.L;this.w=Math.max(7,Math.round(T.L/4.2));const W=480,H=300;this.W=W;this.H=H;
+  const quayH=44,n=P.str>=3?3:P.str===2?(rng()<.5?2:3):2;const pierW=16,pierLen=Math.max(this.L+40,96+rng()*30);
+  this.obs=[{x:0,y:0,w:W,h:quayH,k:'land'}];this.piers=[];
+  for(let i=1;i<=n;i++){const px=Math.round(W*i/(n+1)-pierW/2);const p={x:px,y:quayH,w:pierW,h:pierLen,k:'pier'};this.obs.push(p);this.piers.push(p)}
+  const bwY=Math.round(quayH+pierLen+46+rng()*20),gapW=Math.round(64+this.L*1.6+(3-P.str)*6),gapX=Math.round(40+rng()*(W-80-gapW));
+  this.bw={y:bwY,gx:gapX,gw:gapW};this.obs.push({x:0,y:bwY,w:gapX,h:8,k:'mole'},{x:gapX+gapW,y:bwY,w:W-gapX-gapW,h:8,k:'mole'});
+  // kajpladser
+  const berths=[];for(const p of this.piers){const bh=this.L+18,bwd=this.w+8;berths.push({x:p.x-bwd-1,y:quayH+6,w:bwd,h:bh,side:-1,p},{x:p.x+p.w+1,y:quayH+6,w:bwd,h:bh,side:1,p})}
+  const ti=Math.floor(rng()*berths.length);this.target=berths[ti];this.moored=[];
+  berths.forEach((b,i)=>{if(i!==ti&&rng()<.55){const ml=Math.min(b.h-4,24+rng()*22),mw=Math.min(b.w-3,6+rng()*4);const m={x:b.side<0?b.x+b.w-mw-1:b.x+1,y:b.y+2,w:mw,h:ml,k:'ship',col:['#3a8a3a','#c8a020','#5060a0','#a04040','#808890'][(rng()*5)|0]};this.obs.push(m);this.moored.push(m)}});
+  // bøjer
+  this.buoys=[];for(let i=0;i<2+(P.str>1?1:0);i++){const bx=20+rng()*(W-40),by=quayH+pierLen+12+rng()*(bwY-quayH-pierLen-24);if(Math.abs(bx-(gapX+gapW/2))<30)continue;const b={x:bx-3,y:by-3,w:6,h:6,k:'buoy'};this.obs.push(b);this.buoys.push(b)}
+  // lille båd i bevægelse
+  this.boat=P.str>=2?{x:rng()*W,y:bwY-14,vx:(rng()<.5?-1:1)*(10+rng()*10),w:12,h:5,k:'boat'}:null;
+  this.wind={x:(rng()-.5)*(P.kl==='kold'?5:2.5),y:(rng()-.5)*1.5};
+  this.ship={x:gapX+gapW/2,y:H+this.L/2-6,h:-Math.PI/2,v:12,omega:0};this.tel=1;this.rud=0;this.side=0;this.keys={};this.time=0;this.dmg=0;this.hold=0;this.done=false;this.msg='';this.msgT=0;this.wake=[];this.limit=150;
+  this.vmax=30;
+  UI.closeModal(true);UI.show('sDock');this.last=performance.now();this.on=true;requestAnimationFrame(t=>this.loop(t))},
+ giveUp(){if(!this.on||this.done)return;this.finish({tug:true})},
+ finish(res){this.done=true;this.on=false;setTimeout(()=>{this.cb(res)},res.tug?0:900)},
+ key(code,down){if(!this.on)return;if(down&&!this.keys[code]){if(code==='ArrowUp'||code==='KeyW')this.tel=Math.min(3,this.tel+1),SND.click();if(code==='ArrowDown'||code==='KeyS')this.tel=Math.max(-2,this.tel-1),SND.click()}this.keys[code]=down},
+ hull(sx,sy,h){const L=this.L/2,w=this.w/2,c=Math.cos(h),s=Math.sin(h);const pts=[[L,0],[L-5,-w],[L-5,w],[0,-w],[0,w],[-L,-w],[-L,w],[-L,0]];return pts.map(([a,b])=>[sx+a*c-b*s,sy+a*s+b*c])},
+ hit(pts){for(const [px,py] of pts){if(px<0||px>this.W||py<0)return true;for(const o of this.obs)if(px>=o.x&&px<=o.x+o.w&&py>=o.y&&py<=o.y+o.h)return o;if(this.boat){const b=this.boat;if(px>=b.x&&px<=b.x+b.w&&py>=b.y&&py<=b.y+b.h)return b}}return null},
+ loop(now){if(!this.on&&!this.done)return;const dt=Math.min(.05,(now-this.last)/1000);this.last=now;if(!this.done)this.update(dt);this.draw();if(this.on||this.done&&this.msgT>0){this.msgT-=dt;requestAnimationFrame(t=>this.loop(t))}},
+ update(dt){const S=this.ship,T=this.T,k=this.keys;this.time+=dt;
+  const target=this.tel*this.vmax/3;S.v+=(target-S.v)*Math.min(1,T.acc*.5*dt);
+  const rIn=(k.ArrowLeft?-1:0)+(k.ArrowRight?1:0);this.rud+=(rIn-this.rud)*Math.min(1,3*dt);
+  const sideIn=(k.KeyA?-1:0)+(k.KeyD?1:0);this.side+=(sideIn-this.side)*Math.min(1,2*dt);
+  const turn=this.rud*T.turn*.9*clamp(S.v/this.vmax,-1,1)*1.6;
+  const nh=S.h+turn*dt;const c=Math.cos(nh),s=Math.sin(nh);
+  const sideV=this.side*6*(1.3-this.L/80);
+  const nx=S.x+(c*S.v-s*sideV+this.wind.x)*dt,ny=S.y+(s*S.v+c*sideV+this.wind.y)*dt;
+  if(this.boat){const b=this.boat;b.x+=b.vx*dt;if(b.x<10||b.x>this.W-22)b.vx*=-1}
+  const h=this.hit(this.hull(nx,ny,nh));
+  if(h){const sp=Math.abs(S.v)+Math.abs(sideV)*.5;if(sp>4){const d=Math.round((sp-3)*.45);if(d>0){this.dmg+=d;this.s.cond=Math.max(1,this.s.cond-d);this.say('BUMP! −'+d+'% tilstand');SND.crash()}}else if(sp>1.5)SND.noise(.08,.1);
+   S.v=-S.v*.2;this.side*=-.3}
+  else{S.x=nx;S.y=ny;S.h=nh}
+  if(S.y>this.H+40){S.y=this.H+40;S.v=Math.min(S.v,0)}
+  if(Math.abs(S.v)>3&&R()<.6)this.wake.push({x:S.x-Math.cos(S.h)*this.L/2,y:S.y-Math.sin(S.h)*this.L/2,a:1});
+  this.wake.forEach(w=>w.a-=dt*.6);this.wake=this.wake.filter(w=>w.a>0);
+  // i kajpladsen?
+  const B=this.target,inB=S.x>B.x-2&&S.x<B.x+B.w+2&&S.y>B.y+this.L*.35&&S.y<B.y+B.h-this.L*.35;const al=Math.abs(Math.cos(S.h))<.2;
+  if(inB&&al&&Math.abs(S.v)<4.5&&Math.abs(sideV)<4){this.hold+=dt;if(this.hold>1.2){const bonus=this.dmg===0?Math.round((10000+TYPES[this.s.type].L*500)/1000)*1000:0;this.say(this.dmg===0?'PERFEKT! Fortøjet':'Fortøjet!',2);SND.win();this.finish({tug:false,dmg:this.dmg,bonus})}}else this.hold=0;
+  if(this.time>this.limit){this.say('Tiden er gået – slæbebåden overtager',2);SND.bad();this.finish({tug:true})}
+ },
+ say(m,t=1.5){this.msg=m;this.msgT=t},
+ draw(){const x=$('#cDock').getContext('2d'),W=this.W,H=this.H,t=performance.now();
+  copper(x,0,H,['#1a58b0','#164c9c','#12408a','#0e3478'],W);
+  x.fillStyle='rgba(255,255,255,.12)';for(let y=0;y<H;y+=6){const o=(t*.01+y*17)%60;for(let xx=-60;xx<W;xx+=60)x.fillRect(xx+o,y,10,1)}
+  // kølvand
+  for(const w of this.wake){x.fillStyle='rgba(220,235,255,'+w.a*.5+')';x.fillRect(w.x-1,w.y-1,3,3)}
+  for(const o of this.obs){if(o.k==='land'){x.fillStyle='#6a6a74';x.fillRect(o.x,o.y,o.w,o.h);x.fillStyle='#8a8a94';for(let i=0;i<o.w;i+=24)x.fillRect(i,4,20,o.h-14);x.fillStyle='#ffd040';x.fillRect(o.x,o.y+o.h-2,o.w,2);
+    const cs=['#c83030','#3060c0','#30a050','#e0a020'];for(let i=0;i<30;i++){x.fillStyle=cs[i%4];x.fillRect(10+((i*53)%440),6+((i*7)%3)*8,14,6)}}
+   else if(o.k==='pier'){x.fillStyle='#7a7a84';x.fillRect(o.x,o.y,o.w,o.h);x.fillStyle='#ffd040';x.fillRect(o.x,o.y,1,o.h);x.fillRect(o.x+o.w-1,o.y,1,o.h);x.fillStyle='#303038';for(let y=o.y+8;y<o.y+o.h;y+=16){x.fillRect(o.x+2,y,2,2);x.fillRect(o.x+o.w-4,y,2,2)}}
+   else if(o.k==='mole'){x.fillStyle='#5a5048';x.fillRect(o.x,o.y,o.w,o.h);x.fillStyle='#8a8078';for(let i=o.x;i<o.x+o.w;i+=6)x.fillRect(i,o.y+((i/6)%2?1:4),4,3);x.fillStyle='rgba(255,255,255,.5)';x.fillRect(o.x,o.y+o.h,o.w,1)}
+   else if(o.k==='ship'){x.fillStyle=o.col;x.fillRect(o.x,o.y,o.w,o.h);x.fillStyle='#e8e8f0';x.fillRect(o.x+1,o.y+o.h-8,o.w-2,6);x.fillStyle='rgba(0,0,0,.3)';x.fillRect(o.x+1,o.y+3,o.w-2,o.h-14)}
+   else if(o.k==='buoy'){x.fillStyle=(t/400|0)%2?'#ff3020':'#a01010';x.fillRect(o.x,o.y,o.w,o.h);x.fillStyle='#fff';x.fillRect(o.x+2,o.y+2,2,2)}}
+  // fyr ved molehoved
+  const bw=this.bw;const lit=(t/600|0)%2;x.fillStyle=lit?'#ff3020':'#601010';x.fillRect(bw.gx-4,bw.y-2,4,4);x.fillStyle=lit?'#30ff40':'#106010';x.fillRect(bw.gx+bw.gw,bw.y-2,4,4);
+  if(this.boat){const b=this.boat;x.fillStyle='#f0f0f0';x.fillRect(b.x,b.y,b.w,b.h);x.fillStyle='#c03020';x.fillRect(b.x+4,b.y-6,1,6);x.fillStyle='#fff';x.fillRect(b.x+5,b.y-6,4,5)}
+  // mål
+  const B=this.target;if((t/300|0)%2||this.hold>0){x.strokeStyle=this.hold>0?'#5cff5c':'#ffe066';x.setLineDash([3,2]);x.strokeRect(B.x+.5,B.y+.5,B.w-1,B.h-1);x.setLineDash([])}
+  x.fillStyle='#ffe066';x.font='10px VT323, monospace';x.textBaseline='middle';x.fillText('▼',B.x+B.w/2-3,B.y+B.h+7);
+  // skibet
+  const S=this.ship;x.save();x.translate(S.x,S.y);x.rotate(S.h);const L=this.L,w=this.w;
+  x.fillStyle='rgba(0,0,0,.3)';x.fillRect(-L/2+2,-w/2+2,L,w);
+  x.fillStyle=G.color;x.beginPath();x.moveTo(L/2,0);x.lineTo(L/2-6,-w/2);x.lineTo(-L/2,-w/2);x.lineTo(-L/2,w/2);x.lineTo(L/2-6,w/2);x.closePath();x.fill();
+  x.fillStyle='#d8d8e0';x.fillRect(-L/2+1,-w/2+1,7,w-2);x.fillStyle='#203048';x.fillRect(-L/2+6,-w/2+1,1,w-2);
+  x.fillStyle=this.s.type==='cont'?'#3060c0':this.s.type==='tank'?'#6a7078':'#505860';for(let i=-L/2+11;i<L/2-9;i+=6)x.fillRect(i,-w/2+2,4,w-4);
+  x.restore();
+  // HUD
+  const hy=-H+62;x.fillStyle='rgba(0,0,0,.7)';x.fillRect(W-118,2,116,44);x.fillStyle='#fff';x.font='11px VT323, monospace';
+  const telN=['FULD BAK','HALV BAK','STOP','LANGSOM','HALV','FULD'][this.tel+2];
+  x.fillText('TELEGRAF: '+telN,W-114,10);x.fillText('FART: '+Math.abs(S.v/3).toFixed(1).replace('.',',')+' kn'+(S.v<-.3?' bak':''),W-114,20);
+  x.fillText('ROR:',W-114,30);x.fillStyle='#333';x.fillRect(W-90,27,60,6);x.fillStyle='#ffe066';x.fillRect(W-61+this.rud*28,26,3,8);
+  x.fillStyle=this.limit-this.time<30?'#ff6040':'#fff';x.fillText('TID: '+Math.max(0,Math.ceil(this.limit-this.time))+' s   SKADE: '+this.dmg+'%',W-114,40);
+  x.fillStyle='rgba(0,0,0,.7)';x.fillRect(2,2,196,44);x.fillStyle='#ffe066';x.fillText(PORTS[this.s.port].navn.toUpperCase()+' – '+this.s.navn,6,9);x.fillStyle='#cfd8ff';x.fillText('↑↓ maskintelegraf   ←→ ror',6,20);x.fillText('A/D bovpropel. Læg til på den gule',6,30);x.fillText('plads, parallelt med kajen, og stop.',6,40);
+    if(Math.abs(this.wind.x)>1.5){x.fillStyle='#ffe066';x.fillText('VIND '+(this.wind.x>0?'→':'←'),W-160,9)}
+  if(this.hold>0){x.fillStyle='#5cff5c';x.fillText('Fortøjer… '+Math.ceil((1.2-this.hold)*10)/10,S.x-20,S.y-this.L/2-8)}
+  if(this.msgT>0){x.font='20px VT323, monospace';const mw=x.measureText(this.msg).width;x.fillStyle='rgba(0,0,0,.7)';x.fillRect(W/2-mw/2-8,H/2-14,mw+16,26);x.fillStyle='#ffe066';x.fillText(this.msg,W/2-mw/2,H/2)}
+ }
+};
+document.querySelectorAll('#sDock [data-k]').forEach(b=>{const k=b.dataset.k;const dn=e=>{e.preventDefault();DOCK.key(k,true)},up=e=>{e.preventDefault();DOCK.key(k,false)};b.addEventListener('pointerdown',dn);b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up)});
+
+/* ---------------- INPUT & HOVEDLØKKE ---------------- */
+addEventListener('keydown',e=>{
+ if(UI.cur==='sDock'){if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight','KeyA','KeyD','KeyW','KeyS','Space'].includes(e.code)){e.preventDefault();DOCK.key(e.code,true)}return}
+ if(e.target.tagName==='INPUT'){if(e.key==='Enter'&&UI.modalOpen){const b=$('#mBtns .btn.or')||$('#mBtns .btn:last-child');if(b)b.click()}return}
+ if(UI.cur==='sOffice'&&e.code==='Space'&&!UI.modalOpen){e.preventDefault();UI.toggleRun()}
+ if(e.key==='Escape'&&UI.modalOpen){const b=$('#mBtns .btn');if(b&&$('#mBtns').children.length===1)b.click()}
+});
+addEventListener('keyup',e=>{if(UI.cur==='sDock')DOCK.key(e.code,false)});
+$('#cMap').addEventListener('mousemove',e=>{if(!G)return;const {ship,port}=mapPick(e);mapHover=port;const tip=$('#tip');
+ if(ship||port!=null){const sr=$('#screen').getBoundingClientRect(),sc=sr.width/960;let h='';
+  if(ship){const T=TYPES[ship.type];h='<span class="y">'+esc(ship.navn)+'</span> · '+T.kl+(ship.status==='sø'?' → '+PORTS[ship.v.to].navn:' i '+PORTS[ship.port].navn)}
+  else{const P=PORTS[port];h='<span class="y">'+P.navn+'</span>, '+P.land+' · bunker '+kr(fuelPrice(port))+'/t'}
+  tip.innerHTML=h;tip.style.display='block';tip.style.left=((e.clientX-sr.left)/sc+14)+'px';tip.style.top=((e.clientY-sr.top)/sc+10)+'px'}else tip.style.display='none'});
+$('#cMap').addEventListener('mouseleave',()=>{$('#tip').style.display='none';mapHover=null});
+$('#cMap').addEventListener('click',e=>{if(!G)return;const {ship}=mapPick(e);if(ship){UI.sel=ship.id;SND.click();UI.refreshOffice()}});
+$('#screen').addEventListener('pointerdown',()=>{SND.init();if(UI.cur==='sTitle')MUS.start()},{once:false});
+
+function fit(){const s=Math.min(innerWidth/960,innerHeight/640);$('#wrap').style.transform='scale('+s+')'}
+addEventListener('resize',fit);fit();
+
+let lastT=performance.now(),lastRefresh=0;
+function frame(now){const dt=Math.min(.1,(now-lastT)/1000);lastT=now;tick++;
+ if(UI.cur==='sTitle')drawTitle($('#cTitle'),now);
+ else if(UI.cur==='sNew')drawTitle($('#cNew'),now,true);
+ else if(UI.cur==='sEnd')drawTitle($('#cEnd'),now,true);
+ else if(UI.cur==='sOffice'&&G){
+  if(!UI.modalOpen&&IRQ.length){IRQ.shift()()}
+  else if(running&&!UI.modalOpen&&!G.over){advance(dt*.9*speedMul)}
+  drawMap();if(now-lastRefresh>400||IRQ.length){lastRefresh=now;if(!UI.modalOpen||true)UI.refreshOffice()}}
+ else if(UI.cur==='sPort'&&UI.ps)drawPortScene(UI.ps,now);
+ requestAnimationFrame(frame)}
+
+try{if(localStorage.getItem('remmercalling.snd')==='0'){SND.on=false;$('#bSnd').textContent='Lyd: fra'}}catch(e){}
+buildMap();
+UI.show('sTitle');
+document.fonts&&document.fonts.load('20px VT323').then(()=>{});
+requestAnimationFrame(frame);
+window.__RC={G:()=>G,UI,DOCK,ROUTES,PORTS,advance};
+</script>
+</body>
+</html>
