@@ -7,186 +7,165 @@
 <meta name="claude:search" content="A browser music tracker in the style of classic Amiga 500 module trackers. Write songs in four-channel patterns with notes, instruments and effects, play them on the computer keyboard, load samples and .mod files, and export MOD or WAV. Grey bevelled panels, dark pattern grid, oscilloscopes and an on-screen piano.">
 <style>
 :root{
-  --bg:#12162e; --panel:#8e97aa; --hi:#d9dee8; --lo:#464d60; --txt:#0e1120;
-  --pat:#060a1f; --rowh:18px; --lcd:#0a0e24; --lcdtxt:#8fe3ff;
-  --note:#f2f4ff; --inst:#ffc85a; --fx:#7de8c8; --dim:#3a4470;
+  --g:#a5a5ad; --gl:#e2e2e8; --gd:#55555d; --txt:#111;
+  --pat:#000; --rowh:17px; --lcd:#000; --lcdtxt:#d8d8e0;
+  --note:#e6e6ee; --inst:#e6e6ee; --fx:#e6e6ee; --dim:#5a5a66;
+  --f:bold 12px/1 "Lucida Console",ui-monospace,Menlo,Consolas,monospace;
 }
 *{box-sizing:border-box}
-html,body{margin:0;height:100%;background:var(--bg);color:#eef;font:13px/1.25 Verdana,"Trebuchet MS",sans-serif}
-#app{display:flex;flex-direction:column;height:100vh;min-width:960px}
-button,select,input{font:inherit}
-.panel{background:var(--panel);border:2px solid;border-color:var(--hi) var(--lo) var(--lo) var(--hi);color:var(--txt);padding:5px;min-height:0}
-.panel h3{margin:0 0 4px;font:bold 11px Verdana,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#262c40}
-.btn{background:#a8b0c1;color:#0e1120;border:2px solid;border-color:#eef1f6 #4d5467 #4d5467 #eef1f6;font:bold 12px ui-monospace,Menlo,Consolas,monospace;padding:3px 7px;cursor:pointer;white-space:nowrap;user-select:none}
-.btn:active,.btn.on{border-color:#4d5467 #eef1f6 #eef1f6 #4d5467;background:#98a0b2}
-.btn.rec.on{background:#d9485a;color:#fff}
-.btn.play.on{background:#59c47a}
+html,body{margin:0;height:100%;background:#2a2a30;color:var(--txt);font:var(--f)}
+#app{display:flex;flex-direction:column;height:100vh;min-width:940px;max-width:1400px;margin:0 auto;background:var(--g)}
+button,select,input{font:var(--f)}
+.bev{background:var(--g);border:2px solid;border-color:var(--gl) var(--gd) var(--gd) var(--gl)}
+.ins{border:2px solid;border-color:var(--gd) var(--gl) var(--gl) var(--gd)}
+.btn{background:var(--g);color:var(--txt);border:2px solid;border-color:var(--gl) var(--gd) var(--gd) var(--gl);font:var(--f);padding:3px 6px;cursor:pointer;white-space:nowrap;user-select:none;text-transform:uppercase;letter-spacing:.04em}
+.btn:active,.btn.on{border-color:var(--gd) var(--gl) var(--gl) var(--gd);background:#96969e}
+.btn.rec.on{background:#c8505a;color:#fff}
+.btn.play.on{background:#6fb27a}
 .btn.sm{padding:1px 5px;font-size:11px}
-.lcd{background:var(--lcd);color:var(--lcdtxt);font:bold 13px ui-monospace,Menlo,Consolas,monospace;padding:2px 6px;border:2px solid;border-color:#3d4457 #e2e6ee #e2e6ee #3d4457;min-width:3.2em;text-align:center;display:inline-block}
-input.lcd{width:4.2em}
-input[type=number].lcd::-webkit-inner-spin-button{opacity:.4}
-.row2{display:flex;gap:4px;align-items:center;flex-wrap:wrap;margin-bottom:4px}
-.lbl{font:bold 11px Verdana,sans-serif;color:#1d2233;min-width:58px}
+.ar{width:20px;padding:2px 0;text-align:center}
+.lcd{background:var(--lcd);color:var(--lcdtxt);font:var(--f);padding:3px 4px;border:2px solid;border-color:var(--gd) var(--gl) var(--gl) var(--gd);text-align:right;display:inline-block;min-width:0}
+input.lcd::-webkit-inner-spin-button,input.lcd::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
+input.lcd{-moz-appearance:textfield;appearance:textfield}
+.lbl{font:var(--f);color:var(--txt);text-transform:uppercase}
 
-header{display:flex;align-items:center;gap:8px;padding:4px 6px;background:linear-gradient(#20264a,#12162e)}
-.logo{font:900 22px/1 "Arial Black",Impact,sans-serif;letter-spacing:.12em;padding:4px 14px;
-  background:linear-gradient(180deg,#ff5f6d 0%,#ffc371 22%,#fff 35%,#47e0ff 50%,#4b6cff 65%,#d16bff 82%,#ff5f6d 100%);
-  background-size:100% 300%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:copper 6s linear infinite;
-  filter:drop-shadow(2px 2px 0 #000)}
-@keyframes copper{from{background-position:0 0}to{background-position:0 300%}}
-.sub{color:#8f9bd0;font-size:11px;margin-right:auto}
-#status{color:#ffd36a;font:12px ui-monospace,Menlo,monospace;margin-right:8px;max-width:420px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#top{display:grid;grid-template-columns:300px 250px minmax(0,1fr);height:206px}
+#top>div{padding:4px;min-width:0}
+.ctr{display:grid;grid-template-columns:84px 1fr 20px 20px auto;gap:2px;align-items:center;height:24.5px}
+.ctr .lcd{width:100%}
+.ctr .x{display:flex;gap:2px}
+#btns{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:24.5px;gap:0 2px}
+#btns .btn{height:100%}
+#btns .ctr{grid-column:span 2;grid-template-columns:66px 1fr 20px 20px}
+#scopeBox{display:flex;flex-direction:column;gap:4px}
+.logo{font:900 26px/1 "Arial Black",Impact,sans-serif;letter-spacing:.1em;text-align:center;padding:6px 0 4px;color:#e9e9f1;
+  text-shadow:2px 2px 0 #3c3c46, -1px -1px 0 #fff;background:linear-gradient(#8c8c96,#b8b8c2);border:2px solid;border-color:var(--gl) var(--gd) var(--gd) var(--gl)}
+#quad{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:#000;padding:2px;min-height:60px}
+#quad .ch{position:relative;cursor:pointer;background:#000;border:1px solid #2c2c34}
+#quad canvas{width:100%;height:100%;display:block}
+#quad .ch span{position:absolute;left:3px;top:2px;color:#6a6a78;font-size:10px}
+#quad .ch.muted span{color:#ff6d7a}
+#mix{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#mix label{display:flex;gap:3px;align-items:center}
 
-#top{display:grid;grid-template-columns:410px 165px 225px minmax(380px,1fr);gap:4px;padding:0 4px 4px;height:236px}
-#orders .list,#samples .list{background:var(--lcd);height:calc(100% - 50px);overflow-y:auto;border:2px solid;border-color:#3d4457 #e2e6ee #e2e6ee #3d4457;font:bold 12px/17px ui-monospace,Menlo,Consolas,monospace}
-#samples .list{height:calc(100% - 20px)}
-.list div{color:#7d88b8;padding:0 5px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.list div.has{color:#cfe8ff}
-.list div.sel{background:#3c56c8;color:#fff}
-.list div.play{box-shadow:inset 3px 0 0 #59c47a}
-#sampEd{display:flex;flex-direction:column}
-#wave{width:100%;flex:1;min-height:50px;background:var(--lcd);border:2px solid;border-color:#3d4457 #e2e6ee #e2e6ee #3d4457;display:block;margin:3px 0}
-#sName{flex:1;min-width:80px;background:var(--lcd);color:var(--lcdtxt);border:2px solid;border-color:#3d4457 #e2e6ee #e2e6ee #3d4457;font:bold 12px ui-monospace,monospace;padding:2px 4px}
-#sampEd input[type=number]{width:4.8em;min-width:0}
-#sampEd .row2{flex-wrap:nowrap}
-#sampEd .row2:last-child{flex-wrap:wrap}
-#sampEd select{font-size:11px}
+#strip{display:grid;grid-template-columns:1fr 1fr;gap:0}
+#strip>div{display:flex;align-items:center;gap:6px;padding:3px 6px}
+#strip input{flex:1;text-align:left;min-width:60px}
+#status{flex:1;color:#ff0;background:#000;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;text-align:left}
+#dTime{width:5.5em;text-align:center}
 
-#tools{display:flex;gap:4px;align-items:center;padding:0 4px 4px;flex-wrap:wrap}
+#tools{display:none;gap:4px;align-items:center;padding:4px 6px;flex-wrap:wrap}
+#tools.open{display:flex}
 #tools .sep{width:10px}
-#patWrap{flex:1;display:flex;flex-direction:column;margin:0 4px;min-height:120px;border:2px solid;border-color:var(--lo) var(--hi) var(--hi) var(--lo)}
-#patHead,.prow{display:grid;grid-template-columns:44px repeat(4,1fr)}
-#patHead{background:#1b2146}
-#patHead .ch{border-left:1px solid #2b3366;padding:3px;cursor:pointer;position:relative}
-#patHead .ch span{position:absolute;left:8px;top:4px;font:bold 11px Verdana,sans-serif;color:#9fb0ff}
-#patHead .ch.muted span{color:#ff6d7a}
-#patHead .ch.muted canvas{opacity:.25}
-#patHead canvas{width:100%;height:42px;display:block}
-#patView{flex:1;position:relative;overflow:hidden;background:var(--pat);font:bold 15px/var(--rowh) ui-monospace,Menlo,Consolas,"Courier New",monospace;cursor:default;user-select:none}
-#centerBar{position:absolute;left:0;right:0;height:var(--rowh);background:#26326e;top:50%;margin-top:calc(var(--rowh)/-2)}
-#patView.edit #centerBar{background:#6b2038}
+#sampler{display:none;grid-template-columns:230px minmax(0,1fr);gap:6px;padding:5px;height:200px}
+#sampler.open{display:grid}
+#smpList{background:#000;overflow-y:auto;font:var(--f);line-height:16px;height:100%}
+.list div{color:#6a6a78;padding:0 5px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.list div.has{color:#d8d8e0}
+.list div.sel{background:#4a4a8c;color:#fff}
+#sampEd{display:flex;flex-direction:column;gap:4px;min-width:0}
+#wave{width:100%;flex:1;min-height:60px;background:#000;display:block}
+.row2{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+#selPreset{max-width:140px}
+#ordList{display:none}
+
+#patWrap{flex:1;display:flex;flex-direction:column;min-height:120px;margin:0 4px 0}
+#patHead,.prow{display:grid;grid-template-columns:40px repeat(4,1fr)}
+#patHead{background:var(--g)}
+#patHead>div{padding:3px 0;text-align:center}
+#patHead .ch{cursor:pointer;border:2px solid;border-color:var(--gl) var(--gd) var(--gd) var(--gl)}
+#patHead .ch.muted{color:#b02030;border-color:var(--gd) var(--gl) var(--gl) var(--gd)}
+#patView{flex:1;position:relative;overflow:hidden;background:var(--pat);font:bold 14px/var(--rowh) "Lucida Console",ui-monospace,Menlo,Consolas,monospace;cursor:default;user-select:none}
+#centerBar{position:absolute;left:0;right:0;height:var(--rowh);background:#3c3c64;top:50%;margin-top:calc(var(--rowh)/-2)}
+#patView.edit #centerBar{background:#7a2232}
 #rows{position:absolute;left:0;right:0;top:0}
 .prow{height:var(--rowh);white-space:pre}
-.prow .rn{color:#59639a;text-align:right;padding-right:6px}
-.prow.b4 .rn{color:#aab3e8}
-.prow.b16{background:rgba(120,140,255,.06)}
-.prow.pl{box-shadow:inset 4px 0 0 #59c47a}
-.cell{border-left:1px solid #1b2350;text-align:center}
+.prow .rn{color:#8a8a98;text-align:center}
+.prow.b4 .rn{color:#e6e6ee}
+.prow.pl{box-shadow:inset 3px 0 0 #6fb27a}
+.cell{border-left:1px solid #2a2a36;text-align:center}
 .cell span{padding:0 1px}
 .cell .n{color:var(--note)} .cell .i{color:var(--inst)} .cell .f{color:var(--fx)}
 .cell .e{color:var(--dim)}
-.cell .cc{background:#e8ecff;color:#000!important;border-radius:2px}
+.cell .cc{background:#d8d8e0;color:#000!important}
 .cell.mut{opacity:.35}
 
-#piano{height:48px;margin:4px;position:relative;display:flex;user-select:none}
-#piano .k{flex:1;background:linear-gradient(#f4f6fb,#c9cfdc);border:1px solid #333a50;border-radius:0 0 4px 4px;position:relative;color:#556;font:10px monospace;display:flex;align-items:flex-end;justify-content:center;padding-bottom:2px;cursor:pointer}
-#piano .k.down{background:#8fe3ff}
-#piano .bk{position:absolute;top:0;height:60%;background:linear-gradient(#2b3046,#0d1020);border:1px solid #000;border-radius:0 0 3px 3px;z-index:2;cursor:pointer;color:#99a;font:9px monospace;display:flex;align-items:flex-end;justify-content:center}
-#piano .bk.down{background:#3c9fd0}
+#piano{height:34px;margin:4px;position:relative;display:flex;user-select:none}
+#piano .k{flex:1;background:linear-gradient(#f4f4f8,#c4c4cc);border:1px solid #333;color:#555;font:9px monospace;display:flex;align-items:flex-end;justify-content:center;padding-bottom:1px;cursor:pointer}
+#piano .k.down{background:#9ab}
+#piano .bk{position:absolute;top:0;height:58%;background:#111;border:1px solid #000;z-index:2;cursor:pointer}
+#piano .bk.down{background:#57a}
 
-#ask{position:fixed;inset:0;background:rgba(5,7,20,.75);display:none;align-items:center;justify-content:center;z-index:30}
-#ask.open{display:flex}
-#ask .panel{max-width:420px;padding:12px 16px;font-size:13px}
-#help{position:fixed;inset:0;background:rgba(5,7,20,.75);display:none;align-items:center;justify-content:center;z-index:10}
-#help.open{display:flex}
-#help .panel{max-width:860px;max-height:88vh;overflow:auto;padding:14px 18px;font-size:12.5px}
-#help h2{margin:0 0 8px;font:900 18px "Arial Black",sans-serif}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:10}
+.modal.open{display:flex}
+.modal>.bev{max-width:860px;max-height:88vh;overflow:auto;padding:12px 16px;font:12.5px/1.45 Verdana,sans-serif}
+#ask{z-index:30} #ask>.bev{max-width:420px}
+#disk .grid{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:8px 0}
+#disk .btn{padding:8px}
+.modal h2{margin:0 0 8px;font:900 17px "Arial Black",sans-serif}
 #help table{border-collapse:collapse;width:100%;margin-bottom:10px}
-#help td{padding:2px 8px;border-bottom:1px solid #7a8396;vertical-align:top}
-#help td:first-child{font:bold 12px ui-monospace,monospace;white-space:nowrap;width:1%}
+#help td{padding:2px 8px;border-bottom:1px solid #85858f;vertical-align:top}
+#help td:first-child{font:var(--f);white-space:nowrap;width:1%}
 #help .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-kbd{background:#c8cedb;border:1px solid #555;border-radius:3px;padding:0 4px;font:bold 11px ui-monospace,monospace}
-#dropHint{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(60,86,200,.35);font:900 26px "Arial Black",sans-serif;z-index:20;pointer-events:none}
+kbd{background:#ccc;border:1px solid #555;border-radius:2px;padding:0 4px;font:var(--f)}
+#dropHint{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(80,80,160,.35);font:900 26px "Arial Black",sans-serif;color:#fff;z-index:20;pointer-events:none}
+html,body,*{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2226%22%20height%3D%2222%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%222%22%20y%3D%220%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%222%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%222%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%222%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%222%22%20y%3D%224%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%224%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%224%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%224%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%224%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%222%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%226%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%228%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%224%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2210%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2212%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2212%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2212%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23ffd0b0%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2212%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2212%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2212%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2214%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2214%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2216%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2222%22%20y%3D%2216%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%228%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2212%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2218%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2222%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%23e8342c%22%2F%3E%3Crect%20x%3D%2224%22%20y%3D%2218%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2210%22%20y%3D%2220%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2220%22%20y%3D%2220%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3Crect%20x%3D%2222%22%20y%3D%2220%22%20width%3D%222%22%20height%3D%222%22%20fill%3D%22%231a1010%22%2F%3E%3C%2Fsvg%3E") 0 0,auto!important}
 </style>
+
 </head>
 <body>
 <div id="app">
-<header>
-  <div class="logo">REMMERLATOR</div>
-  <div class="sub">4-kanals tracker i Amiga-stil</div>
-  <div id="status"></div>
-  <button class="btn" id="bNew" title="Ny tom sang">Ny</button>
-  <button class="btn" id="bDemo" title="Indlæs demosangen">Demo</button>
-  <button class="btn" id="bOpen" title="Åbn .mod eller projektfil (.json)">Åbn…</button>
-  <button class="btn" id="bSave" title="Gem hele projektet som .json">Gem</button>
-  <button class="btn" id="bMod" title="Eksportér som ProTracker-kompatibel .mod">→ MOD</button>
-  <button class="btn" id="bWav" title="Eksportér sangen som lydfil">→ WAV</button>
-  <button class="btn" id="bHelp">Hjælp ?</button>
-  <input type="file" id="fSong" accept=".mod,.json,.MOD" hidden>
-  <input type="file" id="fSmp" accept="audio/*,.wav,.mp3,.ogg,.flac,.aif,.aiff,.iff,.8svx" hidden>
-</header>
-
 <section id="top">
-  <div class="panel" id="transport">
-    <div class="row2">
-      <button class="btn play" id="bPlaySong" title="Afspil sang (Enter)">▶ SANG</button>
-      <button class="btn play" id="bPlayPat" title="Afspil mønster (Mellemrum)">▶ MØNSTER</button>
-      <button class="btn" id="bStop" title="Stop">■ STOP</button>
-      <button class="btn rec" id="bEdit" title="Skriv-tilstand til/fra (Esc)">● EDIT</button>
-    </div>
-    <div class="row2"><span class="lbl">Titel</span><input id="title" class="lcd" style="width:250px;text-align:left" maxlength="20"></div>
-    <div class="row2">
-      <span class="lbl">Position</span><span class="lcd" id="dPos">00</span>
-      <span class="lbl" style="min-width:0;margin-left:6px">Mønster</span><button class="btn sm" id="bPatDn">−</button><span class="lcd" id="dPat">00</span><button class="btn sm" id="bPatUp">+</button>
-      <span class="lbl" style="min-width:0;margin-left:6px">Række</span><span class="lcd" id="dRow">00</span>
-    </div>
-    <div class="row2">
-      <span class="lbl">BPM</span><input type="number" class="lcd" id="iBpm" min="32" max="255">
-      <span class="lbl" style="min-width:0;margin-left:6px" title="Ticks pr. række (lavere = hurtigere)">Speed</span><input type="number" class="lcd" id="iSpeed" min="1" max="31">
-      <span class="lbl" style="min-width:0;margin-left:6px">Oktav</span><input type="number" class="lcd" id="iOct" min="0" max="6" style="width:3.4em">
-    </div>
-    <div class="row2">
-      <span class="lbl" title="Hvor mange rækker markøren hopper efter en indtastning">Step</span><input type="number" class="lcd" id="iStep" min="0" max="16" style="width:3.4em">
-      <span class="lbl" style="min-width:0;margin-left:6px">Lydstyrke</span><input type="range" id="iVol" min="0" max="100" style="width:80px">
-      <span class="lbl" style="min-width:0">Stereo</span><input type="range" id="iSep" min="0" max="100" style="width:60px">
-    </div>
-    <div class="row2">
-      <label class="lbl" style="min-width:0"><input type="checkbox" id="iFollow" checked> Følg afspilning</label>
-      <label class="lbl" style="min-width:0;margin-left:8px" title="Uden udglatning – mere rå, ægte 8-bit lyd"><input type="checkbox" id="iCrunch"> Rå Amiga-lyd</label>
-    </div>
+  <div class="bev" id="ctrs">
+    <div class="ctr"><span class="lbl">POS</span><span class="lcd" id="dPos">0000</span><button class="btn ar" data-act="pos" data-d="1">▲</button><button class="btn ar" data-act="pos" data-d="-1">▼</button><span class="x"><button class="btn sm" id="bOrdIns" title="Indsæt position">INS</button><button class="btn sm" id="bOrdDel" title="Slet position">DEL</button></span></div>
+    <div class="ctr"><span class="lbl">PATTERN</span><span class="lcd" id="dPat">0000</span><button class="btn ar" id="bPatUp">▲</button><button class="btn ar" id="bPatDn">▼</button><span class="x"><button class="btn sm" id="bOrdNew" title="Sæt et nyt, tomt mønster på denne position">NEW</button></span></div>
+    <div class="ctr"><span class="lbl">LENGTH</span><span class="lcd" id="dLen">0001</span><button class="btn ar" data-act="len" data-d="1">▲</button><button class="btn ar" data-act="len" data-d="-1">▼</button><span></span></div>
+    <div class="ctr"><span class="lbl">FINETUNE</span><input class="lcd" id="sFt" type="number" min="-8" max="7"><button class="btn ar" data-t="sFt" data-d="1">▲</button><button class="btn ar" data-t="sFt" data-d="-1">▼</button><span></span></div>
+    <div class="ctr"><span class="lbl">SAMPLE</span><span class="lcd" id="dInst">01</span><button class="btn ar" data-act="inst" data-d="1">▲</button><button class="btn ar" data-act="inst" data-d="-1">▼</button><span></span></div>
+    <div class="ctr"><span class="lbl">VOLUME</span><input class="lcd" id="sVol" type="number" min="0" max="64"><button class="btn ar" data-t="sVol" data-d="1">▲</button><button class="btn ar" data-t="sVol" data-d="-1">▼</button><span></span></div>
+    <div class="ctr"><span class="lbl">REPEAT</span><input class="lcd" id="sLs" type="number" min="0"><button class="btn ar" data-t="sLs" data-d="2">▲</button><button class="btn ar" data-t="sLs" data-d="-2">▼</button><span></span></div>
+    <div class="ctr"><span class="lbl">REPLEN</span><input class="lcd" id="sLl" type="number" min="0"><button class="btn ar" data-t="sLl" data-d="2">▲</button><button class="btn ar" data-t="sLl" data-d="-2">▼</button><span></span></div>
   </div>
-
-  <div class="panel" id="orders">
-    <h3>Sangrækkefølge</h3>
-    <div class="list" id="ordList"></div>
-    <div class="row2" style="margin-top:4px;margin-bottom:0">
-      <button class="btn sm" id="bOrdIns" title="Indsæt position">Indsæt</button>
-      <button class="btn sm" id="bOrdDel" title="Slet position">Slet</button>
-      <button class="btn sm" id="bOrdNew" title="Sæt et nyt, tomt mønster på denne position">Nyt</button>
-    </div>
+  <div class="bev" id="btns">
+    <button class="btn play" id="bPlaySong" title="Afspil sang (Enter / højre Alt)">PLAY</button>
+    <button class="btn" id="bStop" title="Stop (Mellemrum)">STOP</button>
+    <button class="btn play" id="bPlayPat" title="Afspil mønster (højre Ctrl)">PATTERN</button>
+    <button class="btn" id="tClrP" title="Ryd mønstret">CLEAR</button>
+    <button class="btn rec" id="bEdit" title="Skriv-tilstand (Mellemrum)">EDIT</button>
+    <button class="btn" id="bEditOp" title="Kopiér, indsæt og transponér">EDIT OP.</button>
+    <button class="btn" id="bSampler" title="Vis instrumenter og sample-editor">SAMPLER</button>
+    <button class="btn" id="bDisk" title="Ny, åbn, gem og eksportér">DISK OP.</button>
+    <div class="ctr"><span class="lbl">BPM</span><input type="number" class="lcd" id="iBpm" min="32" max="255"><button class="btn ar" data-t="iBpm" data-d="1">▲</button><button class="btn ar" data-t="iBpm" data-d="-1">▼</button></div>
+    <div class="ctr"><span class="lbl">SPEED</span><input type="number" class="lcd" id="iSpeed" min="1" max="31"><button class="btn ar" data-t="iSpeed" data-d="1">▲</button><button class="btn ar" data-t="iSpeed" data-d="-1">▼</button></div>
+    <div class="ctr"><span class="lbl">OCTAVE</span><input type="number" class="lcd" id="iOct" min="0" max="6"><button class="btn ar" data-t="iOct" data-d="1">▲</button><button class="btn ar" data-t="iOct" data-d="-1">▼</button></div>
+    <div class="ctr"><span class="lbl" title="Rækker markøren hopper efter indtastning">STEP</span><input type="number" class="lcd" id="iStep" min="0" max="16"><button class="btn ar" data-t="iStep" data-d="1">▲</button><button class="btn ar" data-t="iStep" data-d="-1">▼</button></div>
   </div>
-
-  <div class="panel" id="samples">
-    <h3>Instrumenter (samples)</h3>
-    <div class="list" id="smpList"></div>
-  </div>
-
-  <div class="panel" id="sampEd">
-    <div class="row2" style="margin:0">
-      <span class="lcd" id="dInst">01</span>
-      <input id="sName" maxlength="22" placeholder="(tom)">
-      <button class="btn sm" id="bSmpPlay" title="Afspil sample">▶</button>
-      <button class="btn sm" id="bSmpLoad">Indlæs lyd…</button>
-      <select id="selPreset" style="max-width:110px"><option value="">Synth-lyd…</option></select>
+  <div class="bev" id="scopeBox">
+    <div class="logo">REMMERLATOR</div>
+    <div id="quad">
+      <div class="ch" data-ch="0"><canvas></canvas><span>1</span></div>
+      <div class="ch" data-ch="1"><canvas></canvas><span>2</span></div>
+      <div class="ch" data-ch="2"><canvas></canvas><span>3</span></div>
+      <div class="ch" data-ch="3"><canvas></canvas><span>4</span></div>
     </div>
-    <canvas id="wave"></canvas>
-    <div class="row2" style="margin:0 0 3px">
-      <span class="lbl" style="min-width:0">Vol</span><input type="number" id="sVol" min="0" max="64" class="lcd" style="width:4em">
-      <span class="lbl" style="min-width:0" title="Fintuning i 1/8 halvtoner">Fintune</span><input type="number" id="sFt" min="-8" max="7" class="lcd" style="width:3.6em">
-      <label class="lbl" style="min-width:0"><input type="checkbox" id="sLoop"> Loop</label>
-      <span class="lbl" style="min-width:0">Start</span><input type="number" id="sLs" min="0" class="lcd">
-      <span class="lbl" style="min-width:0">Længde</span><input type="number" id="sLl" min="0" class="lcd">
-    </div>
-    <div class="row2" style="margin:0">
-      <button class="btn sm" id="bNorm" title="Gør så høj som muligt uden forvrængning">Normalisér</button>
-      <button class="btn sm" id="bRev">Baglæns</button>
-      <button class="btn sm" id="bClrS">Slet</button>
+    <div id="mix">
+      <label class="lbl">VOL<input type="range" id="iVol" min="0" max="100" style="width:70px"></label>
+      <label class="lbl">STEREO<input type="range" id="iSep" min="0" max="100" style="width:55px"></label>
+      <label class="lbl" title="Markøren følger afspilningen"><input type="checkbox" id="iFollow" checked>FOLLOW</label>
+      <label class="lbl" title="Uden udglatning – rå 8-bit lyd"><input type="checkbox" id="iCrunch">RAW</label>
+      <button class="btn sm" id="bHelp">HELP</button>
     </div>
   </div>
 </section>
+<section id="strip">
+  <div class="bev"><span class="lbl">SONGNAME:</span><input id="title" class="lcd" maxlength="20"></div>
+  <div class="bev"><span class="lbl">SAMPLENAME:</span><input id="sName" class="lcd" maxlength="22" placeholder=""><button class="btn sm" id="bSmpLoad">LOAD</button></div>
+  <div class="bev"><span class="lbl">STATUS:</span><span class="lcd" id="status"></span></div>
+  <div class="bev"><span class="lbl">ROW</span><span class="lcd" id="dRow">00</span><span class="lbl">TIME</span><span class="lcd" id="dTime">00:00</span></div>
+</section>
 
-<div id="tools">
-  <span class="lbl" style="color:#9fb0ff;min-width:0">Spor:</span>
+<div id="tools" class="bev">
+  <span class="lbl">SPOR:</span>
   <button class="btn sm" id="tCopyT" title="Ctrl+C">Kopiér</button>
   <button class="btn sm" id="tPasteT" title="Ctrl+V">Indsæt</button>
   <button class="btn sm" id="tCutT" title="Ctrl+X">Klip</button>
@@ -195,39 +174,71 @@ kbd{background:#c8cedb;border:1px solid #555;border-radius:3px;padding:0 4px;fon
   <button class="btn sm" id="tOctDn">Okt −</button>
   <button class="btn sm" id="tOctUp">Okt +</button>
   <span class="sep"></span>
-  <span class="lbl" style="color:#9fb0ff;min-width:0">Mønster:</span>
+  <span class="lbl">MØNSTER:</span>
   <button class="btn sm" id="tCopyP" title="Ctrl+Shift+C">Kopiér</button>
   <button class="btn sm" id="tPasteP" title="Ctrl+Shift+V">Indsæt</button>
-  <button class="btn sm" id="tClrP">Ryd</button>
   <button class="btn sm" id="tUndo" title="Ctrl+Z">Fortryd</button>
 </div>
 
+<div id="sampler" class="bev">
+  <div class="list ins" id="smpList"></div>
+  <div id="sampEd">
+    <div class="row2">
+      <button class="btn sm" id="bSmpPlay" title="Afspil sample">▶ Afspil</button>
+      <select id="selPreset"><option value="">Synth-lyd…</option></select>
+      <label class="lbl"><input type="checkbox" id="sLoop">LOOP</label>
+      <button class="btn sm" id="bNorm" title="Gør så høj som muligt uden forvrængning">Normalisér</button>
+      <button class="btn sm" id="bRev">Baglæns</button>
+      <button class="btn sm" id="bClrS">Slet</button>
+    </div>
+    <canvas id="wave" class="ins"></canvas>
+  </div>
+</div>
+<div id="ordList"></div>
+
 <div id="patWrap">
   <div id="patHead">
-    <div style="font:bold 10px Verdana;color:#59639a;padding:4px">RÆK</div>
-    <div class="ch" data-ch="0"><canvas></canvas><span>1 ◂</span></div>
-    <div class="ch" data-ch="1"><canvas></canvas><span>2 ▸</span></div>
-    <div class="ch" data-ch="2"><canvas></canvas><span>3 ▸</span></div>
-    <div class="ch" data-ch="3"><canvas></canvas><span>4 ◂</span></div>
+    <div></div>
+    <div class="ch" data-ch="0">TRACK 1</div>
+    <div class="ch" data-ch="1">TRACK 2</div>
+    <div class="ch" data-ch="2">TRACK 3</div>
+    <div class="ch" data-ch="3">TRACK 4</div>
   </div>
   <div id="patView"><div id="centerBar"></div><div id="rows"></div></div>
 </div>
 <div id="piano"></div>
+<input type="file" id="fSong" accept=".mod,.json,.MOD" hidden>
+<input type="file" id="fSmp" accept="audio/*,.wav,.mp3,.ogg,.flac,.aif,.aiff" hidden>
 </div>
 
-<div id="help"><div class="panel">
+<div id="disk" class="modal"><div class="bev">
+  <h2>DISK OP.</h2>
+  <div class="grid">
+    <button class="btn" id="bOpen">Åbn sang (.mod / projekt)</button>
+    <button class="btn" id="bSave">Gem projekt</button>
+    <button class="btn" id="bMod">Gem som .MOD</button>
+    <button class="btn" id="bWav">Gem som .WAV</button>
+    <button class="btn" id="bLoadS2">Indlæs sample</button>
+    <button class="btn" id="bNew">Ny sang</button>
+    <button class="btn" id="bDemo">Demosang</button>
+    <button class="btn" id="bDiskClose">Luk</button>
+  </div>
+</div></div>
+
+<div id="help" class="modal"><div class="bev">
   <h2>REMMERLATOR – sådan gør du</h2>
   <p>En sang består af <b>mønstre</b> (64 rækker × 4 kanaler). <b>Sangrækkefølgen</b> bestemmer hvilke mønstre der spilles i hvilken orden.
-  Hver celle har en <b>node</b> (fx <code>C-2</code>), et <b>instrument</b> (01–1F) og en <b>effekt</b> (3 hex-tegn). Tryk <kbd>Esc</kbd> for at slå skrive-tilstand til (rød bjælke) og spil på tastaturet.</p>
+  Hver celle har en <b>node</b> (fx <code>C-2</code>), et <b>instrument</b> (01–1F) og en <b>effekt</b> (3 hex-tegn). Tryk <kbd>Mellemrum</kbd> for at slå skrive-tilstand til (rød bjælke) og spil på tastaturet. Instrumenter findes under <b>SAMPLER</b>, filer under <b>DISK OP.</b>, og kopiér/transponér under <b>EDIT OP.</b></p>
   <div class="cols">
   <div>
   <table>
     <tr><td>Z S X D C V…</td><td>Nederste klaviatur-række = valgt oktav (Z = C)</td></tr>
     <tr><td>Q 2 W 3 E R…</td><td>Øverste række = oktaven over</td></tr>
     <tr><td>1</td><td>Node-stop (===)</td></tr>
-    <tr><td>Esc</td><td>Skrive-tilstand til/fra</td></tr>
-    <tr><td>Mellemrum</td><td>Afspil/stop mønster (Shift: fra markøren)</td></tr>
-    <tr><td>Enter</td><td>Afspil/stop sang fra position</td></tr>
+    <tr><td>Mellemrum</td><td>Stop afspilning · ellers skrive-tilstand (EDIT) til/fra</td></tr>
+    <tr><td>Højre Alt / Enter</td><td>Afspil sang fra position</td></tr>
+    <tr><td>Højre Ctrl</td><td>Afspil mønster</td></tr>
+    <tr><td>F1 / F2</td><td>Lav / høj oktav</td></tr>
     <tr><td>Piletaster</td><td>Flyt markør · Tab/Shift+Tab: næste/forrige kanal</td></tr>
     <tr><td>PgUp/PgDn</td><td>16 rækker op/ned · Home/End: top/bund</td></tr>
     <tr><td>Delete</td><td>Slet celle (node eller effekt)</td></tr>
@@ -238,7 +249,7 @@ kbd{background:#c8cedb;border:1px solid #555;border-radius:3px;padding:0 4px;fon
     <tr><td>Ctrl+↑/↓</td><td>Transponér sporet en halvtone</td></tr>
     <tr><td>Ctrl+Z</td><td>Fortryd</td></tr>
   </table>
-  <p>Klik på en kanals oscilloskop for at slå den fra/til (mute). Træk en lydfil (.wav/.mp3) ind på siden for at lægge den i det valgte instrument, eller en .mod-fil for at åbne den.
+  <p>Klik på et oscilloskop eller en TRACK-overskrift for at slå kanalen fra/til (mute). Hold ▲▼ nede for at tælle hurtigt. Træk en lydfil (.wav/.mp3) ind på siden for at lægge den i det valgte instrument, eller en .mod-fil for at åbne den.
   Instrumentets egen tonehøjde spilles ved <b>C-2</b>.</p>
   </div>
   <div>
@@ -267,7 +278,7 @@ kbd{background:#c8cedb;border:1px solid #555;border-radius:3px;padding:0 4px;fon
   <div style="text-align:right"><button class="btn" id="bHelpClose">Luk</button></div>
 </div></div>
 <div id="dropHint">Slip filen her</div>
-<div id="ask" class="modal"><div class="panel"><p id="askMsg"></p><div style="text-align:right;display:flex;gap:6px;justify-content:flex-end"><button class="btn" id="askNo">Annullér</button><button class="btn" id="askYes">OK</button></div></div></div>
+<div id="ask" class="modal"><div class="bev"><p id="askMsg"></p><div style="text-align:right;display:flex;gap:6px;justify-content:flex-end"><button class="btn" id="askNo">Annullér</button><button class="btn" id="askYes">OK</button></div></div></div>
 
 <script>
 'use strict';
@@ -644,7 +655,7 @@ const engine = new Engine(48000);
 let ctx=null, node=null; const uiEvents=[]; let playEv=null;
 const dirty = {pattern:true, orders:true, samples:true, sampEd:true, info:true};
 const $ = id => document.getElementById(id);
-let undoStack=[], clipTrack=null, clipPat=null, saveTimer=null, jamCode=null;
+let playT0=0, undoStack=[], clipTrack=null, clipPat=null, saveTimer=null, jamCode=null;
 
 function ensureAudio(){
   if(ctx){ if(ctx.state==='suspended') ctx.resume(); return; }
@@ -662,7 +673,7 @@ function ensureAudio(){
   node.connect(ctx.destination);
 }
 function askConfirm(msg){ return new Promise(res=>{ $('askMsg').textContent=msg; $('ask').classList.add('open'); const done=v=>{ $('ask').classList.remove('open'); $('askYes').onclick=$('askNo').onclick=null; res(v); }; $('askYes').onclick=()=>done(true); $('askNo').onclick=()=>done(false); $('askYes').focus(); }); }
-function setStatus(msg){ const el=$('status'); el.textContent=msg; clearTimeout(setStatus.t); setStatus.t=setTimeout(()=>el.textContent='', 5000); }
+function setStatus(msg){ const el=$('status'); el.textContent=msg; clearTimeout(setStatus.t); setStatus.t=setTimeout(()=>el.textContent='ALL RIGHT', 5000); }
 function touch(){ dirty.pattern=true; dirty.info=true; clearTimeout(saveTimer); saveTimer=setTimeout(autosave, 1500); }
 function touchAll(){ for(const k in dirty) dirty[k]=true; touch(); }
 async function autosave(){ try{ await Store.put('song', JSON.parse(JSON.stringify({...song, samples:null}))); await Store.put('samples', song.samples); }catch(e){} }
@@ -677,6 +688,7 @@ function doUndo(){ const u=undoStack.pop(); if(!u){ setStatus('Intet at fortryde
 function play(mode, fromRow=0){
   ensureAudio(); uiEvents.length=0;
   engine.start(song, S.pos, fromRow, mode==='pattern' ? curPatIdx() : null);
+  playT0=ctx.currentTime;
   S.playing=mode; updateButtons();
 }
 function stop(){ engine.stop(); S.playing=null; uiEvents.length=0; playEv=null; updateButtons(); dirty.pattern=dirty.orders=true; }
@@ -740,6 +752,9 @@ document.addEventListener('keydown', e => {
   if($('ask').classList.contains('open')){ if(e.key==='Escape') $('askNo').click(); return; }
   if($('help').classList.contains('open')){ if(e.key==='Escape') $('help').classList.remove('open'); return; }
   const k=e.code;
+  if(k==='ControlRight'){ e.preventDefault(); if(S.playing) stop(); play('pattern'); return; }
+  if(k==='AltRight'){ e.preventDefault(); if(S.playing) stop(); play('song'); return; }
+  if($('disk').classList.contains('open')){ if(e.key==='Escape') $('disk').classList.remove('open'); return; }
   if(e.ctrlKey || e.metaKey){
     const K=e.key.toLowerCase();
     if(K==='z'){ doUndo(); e.preventDefault(); }
@@ -763,7 +778,9 @@ document.addEventListener('keydown', e => {
     case 'PageDown': moveRow(16); break;
     case 'Home': S.row=0; dirty.pattern=true; break;
     case 'End': S.row=63; dirty.pattern=true; break;
-    case 'Space': if(S.playing) stop(); else play('pattern', e.shiftKey?S.row:0); break;
+    case 'Space': if(S.playing) stop(); else { S.edit=!S.edit; updateButtons(); } break;
+    case 'F1': setOct(1); break;
+    case 'F2': setOct(2); break;
     case 'Enter': case 'NumpadEnter': if(S.playing) stop(); else play('song', e.shiftKey?S.row:0); break;
     case 'Escape': S.edit=!S.edit; updateButtons(); break;
     case 'NumpadAdd': setOct(S.octave+1); break;
@@ -827,7 +844,7 @@ function renderSampEd(){
 }
 function drawWave(){
   const cv=$('wave'), w=cv.clientWidth, h=cv.clientHeight; if(cv.width!==w) cv.width=w; if(cv.height!==h) cv.height=h;
-  const g=cv.getContext('2d'); g.fillStyle='#0a0e24'; g.fillRect(0,0,w,h);
+  const g=cv.getContext('2d'); g.fillStyle='#000'; g.fillRect(0,0,w,h);
   const s=song.samples[S.inst];
   g.strokeStyle='#26305e'; g.beginPath(); g.moveTo(0,h/2+.5); g.lineTo(w,h/2+.5); g.stroke();
   if(!s || !s.data.length){ g.fillStyle='#4a5590'; g.font='12px monospace'; g.fillText('Tom – indlæs en lyd eller vælg en synth-lyd', 10, h/2-6); return; }
@@ -839,12 +856,12 @@ function drawWave(){
   g.fillStyle='#6f7bb5'; g.font='10px monospace'; g.fillText(`${n} samples · ${(n/s.c2rate).toFixed(2)} s ved C-2`, 6, h-5);
 }
 function renderInfo(){
-  $('dPos').textContent=hex(S.pos,2); $('dPat').textContent=String(curPatIdx()).padStart(2,'0'); $('dRow').textContent=hex(S.row,2);
+  $('dPos').textContent=String(S.pos).padStart(4,'0'); $('dPat').textContent=String(curPatIdx()).padStart(4,'0'); $('dLen').textContent=String(song.orders.length).padStart(4,'0'); $('dRow').textContent=hex(S.row,2);
 }
 function drawScopes(){
-  document.querySelectorAll('#patHead .ch').forEach((el,ci)=>{
+  document.querySelectorAll('#quad .ch').forEach((el,ci)=>{
     const cv=el.querySelector('canvas'), w=cv.clientWidth, h=cv.clientHeight; if(cv.width!==w){ cv.width=w; cv.height=h; }
-    const g=cv.getContext('2d'); g.fillStyle='#0d1230'; g.fillRect(0,0,w,h);
+    const g=cv.getContext('2d'); g.fillStyle='#000'; g.fillRect(0,0,w,h);
     const c=engine.ch[ci]; g.strokeStyle= engine.mute[ci] ? '#ff6d7a' : '#59c47a'; g.lineWidth=1.5; g.beginPath();
     if(c.active && c.smp && c.smp.data.length){
       const d=c.smp.data, s=c.smp, looped=s.loopLen>2, end=looped?s.loopStart+s.loopLen:d.length; let p=c.pos; const step=Math.max(.25,c.inc*2), amp=c.vol/64*h*.45;
@@ -864,6 +881,7 @@ function frame(){
       if(+$('iSpeed').value!==engine.speed) $('iSpeed').value=engine.speed;
     }
   }
+  if(ctx && S.playing){ const t=Math.max(0,ctx.currentTime-playT0)|0; const ts=String(t/60|0).padStart(2,'0')+':'+String(t%60).padStart(2,'0'); if($('dTime').textContent!==ts) $('dTime').textContent=ts; }
   if(dirty.pattern){ renderPattern(); dirty.pattern=false; }
   if(dirty.orders){ renderOrders(); dirty.orders=false; }
   if(dirty.samples){ renderSamples(); dirty.samples=false; }
@@ -894,7 +912,7 @@ $('patView').addEventListener('mousedown', e=>{
   dirty.pattern=dirty.info=true;
 });
 $('patView').addEventListener('wheel', e=>{ e.preventDefault(); if(S.playing && S.follow) return; moveRow(Math.sign(e.deltaY)*(Math.abs(e.deltaY)>50?2:1)); }, {passive:false});
-document.querySelectorAll('#patHead .ch').forEach(el=>el.addEventListener('click', ()=>{ const c=+el.dataset.ch; engine.mute[c]=!engine.mute[c]; el.classList.toggle('muted', engine.mute[c]); dirty.pattern=true; }));
+document.querySelectorAll('#quad .ch, #patHead .ch').forEach(el=>el.addEventListener('click', ()=>{ const c=+el.dataset.ch; engine.mute[c]=!engine.mute[c]; document.querySelectorAll(`[data-ch="${c}"]`).forEach(x=>x.classList.toggle('muted', engine.mute[c])); dirty.pattern=true; }));
 $('ordList').addEventListener('click', e=>{ const d=e.target.closest('[data-i]'); if(d) setPos(+d.dataset.i); });
 $('smpList').addEventListener('click', e=>{ const d=e.target.closest('[data-i]'); if(d) setInst(+d.dataset.i); });
 $('smpList').addEventListener('dblclick', e=>{ const d=e.target.closest('[data-i]'); if(d){ ensureAudio(); engine.jam(S.chan, song.samples[S.inst], 24); } });
@@ -924,7 +942,7 @@ on('help','click',e=>{ if(e.target.id==='help') $('help').classList.remove('open
 on('tCopyT','click',()=>copyTrack(false)); on('tPasteT','click',pasteTrack); on('tCutT','click',()=>copyTrack(true));
 on('tTrUp','click',()=>transposeTrack(1)); on('tTrDn','click',()=>transposeTrack(-1));
 on('tOctUp','click',()=>transposeTrack(12)); on('tOctDn','click',()=>transposeTrack(-12));
-on('tCopyP','click',copyPat); on('tPasteP','click',pastePat); on('tClrP','click',clearPat); on('tUndo','click',doUndo);
+on('tCopyP','click',copyPat); on('tPasteP','click',pastePat); on('tClrP','click',async()=>{ if(await askConfirm('Ryd mønster '+curPatIdx()+'?')) clearPat(); }); on('tUndo','click',doUndo);
 
 // sample editor
 const curS = () => song.samples[S.inst];
@@ -985,6 +1003,32 @@ function syncInputs(){
 }
 window.addEventListener('resize',()=>{ dirty.pattern=dirty.sampEd=true; });
 
+
+/* ---------------- ProTracker-style panel controls ---------------- */
+const ACT = {
+  pos: d=>setPos(S.pos+d),
+  len: d=>{ if(d>0 && song.orders.length<MAXORD) song.orders.push(song.orders[song.orders.length-1]); else if(d<0 && song.orders.length>1){ song.orders.pop(); if(S.pos>=song.orders.length) setPos(song.orders.length-1); } touchAll(); },
+  inst: d=>setInst(S.inst+d),
+};
+function stepCtl(btn, n){
+  const d=+btn.dataset.d * (n>20?16:n>8?4:1);
+  if(btn.dataset.act) ACT[btn.dataset.act](Math.sign(d)*(btn.dataset.act==='inst'||btn.dataset.act==='pos'?1:1));
+  else { const el=$(btn.dataset.t); el.value=(+el.value||0)+d; el.dispatchEvent(new Event('change')); }
+}
+document.querySelectorAll('.ar').forEach(b=>{
+  if(!b.dataset.act && !b.dataset.t) return;
+  let timer=null, n=0;
+  const go=()=>{ stepCtl(b, n++); timer=setTimeout(go, n<2?350:60); };
+  b.addEventListener('pointerdown', e=>{ e.preventDefault(); n=0; go(); });
+  const end=()=>{ clearTimeout(timer); timer=null; };
+  b.addEventListener('pointerup', end); b.addEventListener('pointerleave', end);
+});
+on('bEditOp','click',()=>{ $('tools').classList.toggle('open'); $('bEditOp').classList.toggle('on'); dirty.pattern=true; });
+on('bSampler','click',()=>{ $('sampler').classList.toggle('open'); $('bSampler').classList.toggle('on'); dirty.pattern=dirty.sampEd=dirty.samples=true; });
+on('bDisk','click',()=>$('disk').classList.add('open'));
+on('bDiskClose','click',()=>$('disk').classList.remove('open'));
+on('disk','click',e=>{ if(e.target.id==='disk' || e.target.closest('.btn')) $('disk').classList.remove('open'); });
+on('bLoadS2','click',()=>$('fSmp').click());
 /* ---------------- start ---------------- */
 let savedVol=null; try{ savedVol=localStorage.getItem('mod_vol'); }catch(_){}
 $('iVol').value = savedVol || 60; engine.master=$('iVol').value/100;
@@ -992,7 +1036,7 @@ $('iSep').value = 60;
 syncInputs(); buildPiano(); updateButtons();
 restore();
 requestAnimationFrame(frame);
-setStatus('Tryk ▶ SANG for at høre demoen · Hjælp ? forklarer tasterne');
+setStatus('Tryk PLAY for at høre demoen · HELP forklarer tasterne');
 </script>
 </body>
 </html>
