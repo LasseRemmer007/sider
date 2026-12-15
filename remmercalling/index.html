@@ -34,6 +34,7 @@ canvas{display:block;image-rendering:pixelated;image-rendering:crisp-edges}
 table{border-collapse:collapse;width:100%}
 th{color:var(--or);text-align:left;font-weight:normal;padding:1px 6px;border-bottom:1px solid #34467e;font-size:19px}
 td{padding:1px 6px;font-size:19px;white-space:nowrap}
+#fleetTab td{overflow:hidden;text-overflow:ellipsis;padding:1px 4px;line-height:.95}#fleetTab th{padding:1px 4px}
 tr.sel td{background:#2b4590}
 tr.hov:hover td{background:#22397a;cursor:pointer}
 tr.no td{color:#5f6c98}
@@ -103,7 +104,7 @@ input[type=range]{width:100%;accent-color:var(--or)}
   <canvas id="cMap" width="480" height="192" style="width:960px;height:384px;cursor:crosshair"></canvas>
   <div style="position:absolute;left:0;top:412px;width:640px;height:228px" class="panel">
     <div class="ttl bl" style="display:flex;justify-content:space-between"><span>Flåden</span><span id="fleetSum" style="font-size:19px"></span></div>
-    <div class="scroll" style="height:196px"><table id="fleetTab"></table></div>
+    <div class="scroll" style="height:196px"><table id="fleetTab" style="table-layout:fixed"></table></div>
   </div>
   <div style="position:absolute;left:640px;top:412px;width:320px;height:228px" class="panel">
     <div style="padding:4px 10px 0;font-size:18px;line-height:.98" id="stats"></div>
@@ -555,8 +556,8 @@ const UI={
    else if(s.status==='oplagt'){st='<span class="d">Oplagt i '+PORTS[s.port].navn+'</span>';act='<button class="btn sm" onclick="event.stopPropagation();UI.openPort('+s.id+')">Ordrer</button>'}
    else{st='I '+PORTS[s.port].navn+(s.busy>G.day?' <span class="r">(strejke)</span>':' <span class="o blink">venter</span>');act='<button class="btn sm or" onclick="event.stopPropagation();UI.openPort('+s.id+')">Ordrer</button>'}
    const last=s.status==='sø'&&s.v.charter?s.v.charter.gods:'<span class="d">–</span>';
-   return '<tr class="hov'+(this.sel===s.id?' sel':'')+'" onclick="UI.select('+s.id+')"><td><span style="color:'+G.color+'">■</span> '+esc(s.navn)+'</td><td class="d">'+T.kl+'</td><td>'+st+'</td><td>'+last+'</td><td>'+barH(s.cond,100,s.cond<30?'#e8402a':s.cond<60?'#ffd040':'#5cd65c')+'</td><td>'+barH(s.fuel,T.tank,s.fuel<T.tank*.2?'#e8402a':'#6aa0ff')+'</td><td>'+act+'</td></tr>'});
-  setHTML('#fleetTab','<tr><th>Skib</th><th>Type</th><th>Status</th><th>Last</th><th>Tilstand</th><th>Brændstof</th><th></th></tr>'+(rows.join('')||'<tr><td colspan="7" class="d" style="padding:20px">Ingen skibe endnu. Gå til <span class="o">skibsmægleren</span> og køb dit første.</td></tr>'));
+   return '<tr class="hov'+(this.sel===s.id?' sel':'')+'" onclick="UI.select('+s.id+')" title="'+esc(s.navn)+' – '+T.kl+'"><td><span style="color:'+G.color+'">■</span> '+esc(s.navn)+'<br><span class="d" style="font-size:16px">'+T.kl+'</span></td><td>'+st+'</td><td>'+last+'</td><td>'+barH(s.cond,100,s.cond<30?'#e8402a':s.cond<60?'#ffd040':'#5cd65c',50)+'</td><td>'+barH(s.fuel,T.tank,s.fuel<T.tank*.2?'#e8402a':'#6aa0ff',50)+'</td><td>'+act+'</td></tr>'});
+  setHTML('#fleetTab','<colgroup><col style="width:150px"><col style="width:190px"><col style="width:104px"><col style="width:62px"><col style="width:62px"><col style="width:68px"></colgroup><tr><th>Skib</th><th>Status</th><th>Last</th><th>Tilst.</th><th>Brændst.</th><th></th></tr>'+(rows.join('')||'<tr><td colspan="6" class="d" style="padding:20px">Ingen skibe endnu. Gå til <span class="o">skibsmægleren</span> og køb dit første.</td></tr>'));
   $('#fleetSum').textContent=G.ships.length+' skib'+(G.ships.length===1?'':'e')},
  select(id){this.sel=this.sel===id?null:id;SND.click();this.refreshOffice()},
 
@@ -653,7 +654,7 @@ const UI={
 };
 function needType(k){return {olie:'kræver tankskib',koel:'kræver køleskib',cont:'kræver containerskib',bulk:'kræver bulkskib',styk:'passer ikke'}[k]}
 function setHTML(sel,h){const e=$(sel);if(e._h!==h){e._h=h;e.innerHTML=h}}
-function barH(v,max,col){const w=Math.round(clamp(v/max,0,1)*76);return '<span class="bar"><i style="width:'+w+'px;background:'+col+'"></i></span>'}
+function barH(v,max,col,bw=80){const w=Math.round(clamp(v/max,0,1)*(bw-4));return '<span class="bar" style="width:'+bw+'px"><i style="width:'+w+'px;background:'+col+'"></i></span>'}
 function saveGame(){if(!G||G.over)return;try{const c=JSON.parse(JSON.stringify(G,(k,v)=>k==='r'?undefined:v));localStorage.setItem('remmercalling.save',JSON.stringify(c))}catch(e){}}
 
 /* ---------------- GRAFIK: verdenskort ---------------- */
