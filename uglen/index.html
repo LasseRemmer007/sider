@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spørg Uglen · Lasse Remmer</title>
+<meta name="description" content="Spørg Uglen – en stemme- og billedstyret AI-ven på dansk til børn, der endnu ikke kan læse og skrive.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sun:light-dark(#ffcf3f,#1d3b5c);--sky:light-dark(#fff4cf,#10243a);--ink:light-dark(#1d2a2c,#f3f0e6);--card:light-dark(#fff,#1a3350);--coral:#ff5a4e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.55 "Baloo 2",system-ui,sans-serif}
+header{background:var(--sun);padding:32px 16px 0;text-align:center;border-radius:0 0 48px 48px}
+h1{font-size:clamp(34px,7vw,52px);line-height:1.05;margin:0;color:light-dark(#3a2a10,#ffe08a)}
+header p{margin:6px 0 0;font-size:18px}
+svg{width:min(260px,60vw);display:block;margin:12px auto 0}
+.body{transform-origin:150px 300px;animation:bob 1.6s ease-in-out infinite alternate}
+@keyframes bob{to{transform:rotate(2deg) translateY(-4px)}}
+main{max-width:640px;margin:0 auto;padding:28px 16px 48px;text-align:center}
+.go{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;font-size:26px;font-weight:800;padding:16px 36px;border-radius:999px;box-shadow:0 6px 0 #b8322a}
+.go:active{transform:translateY(4px);box-shadow:0 2px 0 #b8322a}
+.go:focus-visible{outline:4px solid #0b5d63;outline-offset:4px}
+.info{background:var(--card);border-radius:24px;padding:20px 22px;margin-top:32px;text-align:left;font-size:16px}
+.info h2{font-size:20px;margin:0 0 6px}
+.info ul{padding-left:20px;margin:6px 0}
+.back{margin-top:24px;font-size:15px}
+.back a{color:inherit}
+@media (prefers-reduced-motion:reduce){.body{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Spørg Uglen</h1>
+  <p>En AI-ven til børn, der ikke kan læse og skrive endnu</p>
+  <svg viewBox="0 0 300 320" aria-hidden="true">
+    <g class="body">
+      <path d="M70 70 L60 10 L115 55Z" fill="#9b6a3c"/><path d="M230 70 L240 10 L185 55Z" fill="#9b6a3c"/>
+      <ellipse cx="150" cy="185" rx="115" ry="130" fill="#9b6a3c"/>
+      <ellipse cx="150" cy="225" rx="72" ry="85" fill="#c99460"/>
+      <ellipse cx="40" cy="200" rx="26" ry="70" fill="#7d5229" transform="rotate(15 40 200)"/>
+      <ellipse cx="260" cy="200" rx="26" ry="70" fill="#7d5229" transform="rotate(-15 260 200)"/>
+      <circle cx="105" cy="115" r="48" fill="#fff"/><circle cx="195" cy="115" r="48" fill="#fff"/>
+      <circle cx="108" cy="120" r="22" fill="#1d2a2c"/><circle cx="192" cy="120" r="22" fill="#1d2a2c"/>
+      <circle cx="115" cy="111" r="7" fill="#fff"/><circle cx="199" cy="111" r="7" fill="#fff"/>
+      <path d="M135 150 L165 150 L150 172Z" fill="#ff9f1c"/><path d="M140 166 L160 166 L150 182Z" fill="#e07b00"/>
+      <ellipse cx="115" cy="312" rx="24" ry="9" fill="#ff9f1c"/><ellipse cx="185" cy="312" rx="24" ry="9" fill="#ff9f1c"/>
+    </g>
+  </svg>
+</header>
+<main>
+  <a class="go" href="https://claude.ai/artifact/12uvdMXyJpsPbsVsJKNgro">🦉 Start Uglen</a>
+  <div class="info">
+    <h2>Til den voksne</h2>
+    <p>Barnet taler til uglen eller trykker på store billeder. Uglen svarer højt på dansk med korte, rolige svar og billeder.</p>
+    <ul>
+      <li>Byg en historie med billeder: vælg en helt, et sted og en ting.</li>
+      <li>Dyr, gåder, rim, hvorfor-spørgsmål og følelser.</li>
+      <li>Uglen spørger ikke om navn eller adresse og henviser til en voksen ved svære emner.</li>
+    </ul>
+    <p>Uglen kører i Claude, så man skal være logget ind på claude.ai med adgang til siden. Mikrofonen virker i Chrome, Edge og Claudes desktopapp. På telefon og tablet bruger barnet billedknapperne.</p>
+  </div>
+  <p class="back"><a href="/">← Alle sider</a> · <a href="https://lasseremmer.dk">lasseremmer.dk</a></p>
+</main>
+</body>
+</html>
