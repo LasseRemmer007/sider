@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:12:46Z",
+ "updated": "2026-12-16T08:14:58Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -80,17 +80,59 @@
    ]
   },
   {
+   "team": "fck",
+   "url": "https://bold.dk/feed/rss.xml",
+   "fetched": 30,
+   "kept": 1,
+   "skipped": [
+    "Viborg-træner trives i skyggen: Har ikke behov for at fylde mest",
+    "Don Ø: Kristjaan Speakman er en fejlansættelse",
+    "Klubhuset: Sydkystens favoritter",
+    "Rygtetid: Frank og Palace lurer på Andersen",
+    "Planen er lagt: Sønderjyske tester mod svensk mester",
+    "Billedarkiv: Flyulykken i Kastrup 1960"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://feeds.services.tv2.dk/api/feeds/sport/rss",
+   "fetched": 50,
+   "kept": 0,
+   "skipped": [
+    "Omdiskuteret bokser vinder første kamp som professionel",
+    "FCN drømmer om et rekordsalg og en dansk landsholdsspiller",
+    "Lidl-chefer slår fast: - Mads P. er klassikerkaptajn",
+    "Seneste nyt fra dansk og international fodbold",
+    "EM i håndbold – dag 14",
+    "Finalisterne til Årets Sportsnavn er fundet"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://ekstrabladet.dk/rssfeed/sport/",
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTP Error 404: Unknown Error"
+  },
+  {
+   "team": "fck",
+   "url": "https://ekstrabladet.dk/rssfeed/sport/fodbold/",
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTP Error 404: Unknown Error"
+  },
+  {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 58,
+   "kept": 51,
    "skipped": [
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
-    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac",
-    "Fan Focus: Does Crystal Palace fan Luke feel like they missed out on Malick Fofana?",
-    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
     "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
-    "Crystal Palace survive snow to snatch draw with Jagiellonia Bialystok"
+    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
+    "Crystal Palace face 'difficult' task to keep Tyrick Mitchell - Sources",
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
+    "Mauricio Pochettino points finger at Man Utd stars and reveals January transfer talks"
    ]
   },
   {
@@ -160,6 +202,17 @@
    "firstSeen": "2026-12-16T08:04:09Z"
   },
   {
+   "title": "Medie: Tidligere FCK-emne kan købes til spotpris",
+   "link": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/medie-tidligere-fck-emne-kan-kobes-til-spotpris",
+   "source": "bold.dk",
+   "summary": "FC København bød i sommer på Ammar Ramadan. Nu skriver Fabrizio Romano, at kantspilleren har en frikøbsklausul på godt seks millioner kroner. FC København jagtede i slutningen af sommerens transfervindue en kantspiller, men missionen mislykkedes. Blandt emnerne var Dunajska Stred",
+   "published": "2026-12-16T05:10:43Z",
+   "id": "03bcc8df470bb5",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:14:58Z"
+  },
+  {
    "title": "Man Utd target Tyrick Mitchell for January transfer and immediately learn Crystal Palace response",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNa2hvRGpuZVhEMVp3Sjc1Q0tBc0liOFdFR2lMSTBZbV9KbDlmQXZ5VnQxRmh1cHRCeWZDMUp5b2NXU256VUIxdl8wemlVTFVHXzFJWlJxdWNYVURwZFcwZXZuSUR6RVN2a3JkREpXQ25DelJZSGhMUTFzbjRvMDdNeXVXNkNwS1BPRjJOQ3pOOC1CNEh6MkhaT2Nhc0Z4NUk?oc=5",
    "source": "TEAMtalk",
@@ -202,6 +255,28 @@
    "team": "fck",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:12:46Z"
+  },
+  {
+   "title": "Crystal Palace Set To Cancel Evann Guessand's Loan In January",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSHBqOExZZVh6VnVWczl2cTV4R2dEbzR2LVo0WlAyT1hlR3NVX3I1bWFFOUVVS2hZS2FyZ3FmMnJ0NVRyMnhXT195UzZlbkFfVmhzN2FRVjBzOFVuQlYxZE9NeGd4ODUwUHNZejFJZ2stM3duMV83NlhwSEQ5c0Q0SjlVRXN5TTlDR1Q5X3NaQkppSDBVVG1TZUVxSGhHOFlBa0h3SzRwZUtqbFA5MWtxLVFPZW5fOVhpMlU4ZkFYVTFad2N2T3E1ZVNpOA?oc=5",
+   "source": "roundtable.io",
+   "summary": "",
+   "published": "2026-12-15T08:08:39Z",
+   "id": "e8ce85bef85a9d",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:14:58Z"
+  },
+  {
+   "title": "Man Utd prepared to let two players leave the club after Crystal Palace loss",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTN2WTNucDlZVlFWdFlNekVSalU0MHZpRjlxNE1Sb1BudHM5c1dvVHprMnp4RGdJdEprc0lEUThVSGs2S19sZmpvbC1SNXN0VkdMTVYwOTlheGxxU2VGRXZ3UDV4NlJ6RVYzTWVUaGNwb1pDb3dBUjQxbmZ0NENINzdsUU5uWTZtZzhHWjlMSG5DNW12RTdkcTJMd3E4dzFOclROTldFZFMyWEsyUkdCVEwyTzdhMzNHek1KNDJ2eDRsN3FsbXZz?oc=5",
+   "source": "SPORTbible",
+   "summary": "",
+   "published": "2026-12-15T08:05:10Z",
+   "id": "9e84a01e24f7e2",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:14:58Z"
   },
   {
    "title": "“Thrown to the lions”: Paul Scholes gives damning view of Man United’s transfer strategy after Ayden Heaven nightmare versus Crystal Palace",
@@ -468,6 +543,17 @@
    "firstSeen": "2026-12-16T08:04:09Z"
   },
   {
+   "title": "Pochettino issues four-word January transfer window demand to Ratcliffe after Man Utd defeat to Palace",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPODNheG5xcFFXd3c1S05QYV85eTFTMDA1MWhwSFpHR29FVWNPcTA3U3hJRThqOXZWd080LXFIS0dfd0VXTkhkVFE0Z095RlJxRWxpQzZRV1I3V3VVOTdQV2gzXzZRbVplanBYME9CMFR1MjhNMl93MEktYjhuVC1KMjhSM0Fzak5tR3htWTc4ME00cldvS2NEY3hmQUVydUlr?oc=5",
+   "source": "Football365",
+   "summary": "",
+   "published": "2026-12-13T21:46:18Z",
+   "id": "0886e575192cdf",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:14:58Z"
+  },
+  {
    "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
    "link": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report",
    "source": "The Guardian",
@@ -477,6 +563,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Forget Heaven, Man Utd Fans Claim Dud is ‘Worst Signing in History’ After Palace Loss",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2c3NGd3UXBUVzh4eVV4Y2w3NFdDN1BqZ1lJZ1gwek50a3QzMHJWbDc1dnJDanVVSTE0NWkxTHNyOWpPSFFYZi1QVkxlR2oyWVJ6V2I2dmREMlE2ZzBWZm5fRmZpd2tObDM2V2F0ZGJ6UkdScURGZ0dfRjNsSlNxVjI1V1hqLS1SRy1kRnBn?oc=5",
+   "source": "GiveMeSport",
+   "summary": "",
+   "published": "2026-12-13T20:56:00Z",
+   "id": "87940047fe76b3",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:14:58Z"
   },
   {
    "title": "Crystal Palace set to trigger £25m Osorio transfer clause",
@@ -521,6 +618,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Crystal Palace January transfer news 2027: Mateta stance, reported targets and latest deals",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xZ1REaEJlTUEwTkt5UzBFa1lMM1hXUVBFTDU0c1phTkxwOXVmZVVxQUdXMDZpUWxKTkJtUWhpcUtubnNEeHlDWFBBYzY5OHFkYWJ2SFJMXzZ1Snk0dXEybTdWQlZXbDJ4aTQzdnpUaHE4aUhN?oc=5",
+   "source": "Dave.Sport",
+   "summary": "",
+   "published": "2026-12-12T06:40:00Z",
+   "id": "3163eb72d00a87",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-16T08:14:58Z"
   },
   {
    "title": "Everton and Crystal Palace eye €20m-rated Italian international ahead of January window",
@@ -598,6 +706,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Crystal Palace fear mass exodus as Adam Wharton eyed for January exit - Expert",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTXRJNmZkYjc2eGpwYmw3b0p4ZGtEMVBMYVhndFpyb3NhSFdWZEYtUGJoTlQtdTNDMF9kT19za3pYYVpvTmRVMzNjLUVhYjg4Zmk5QWY1S1h3UWNHUHpfZWl1cDJBVkNXeVJmVTVyRUR2b0k0d080Y1RyRnIxY1VrWmlHQ29pbFQ5WEJXa2RfcDAtOFdlLTdUUjdiUm4wX1h6RzdFaGNtSF9sMGZ1bFlvSF9aQzlIazROZ0RGbm1mUkNfZ2Y4Yjl4bw?oc=5",
+   "source": "Football Insider",
+   "summary": "",
+   "published": "2026-12-10T16:00:00Z",
+   "id": "d1adb57fd10724",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-16T08:14:58Z"
   },
   {
    "title": "Dario Osorio ‘close to triggering’ permanent Crystal Palace transfer clause after loan move",
