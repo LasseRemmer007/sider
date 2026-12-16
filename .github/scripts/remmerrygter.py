@@ -46,6 +46,10 @@ TEAMS = {
             gnews('(FCK OR "FC København") site:fck.dk when:30d', "en"),
             gnews('"FC Copenhagen" (transfer OR signing OR bid OR loan OR deal OR contract) when:14d', "en"),
             "https://www.dr.dk/nyheder/service/feeds/sporten",
+            "https://bold.dk/feed/rss.xml",
+            "https://feeds.services.tv2.dk/api/feeds/sport/rss",
+            "https://ekstrabladet.dk/rssfeed/sport/",
+            "https://ekstrabladet.dk/rssfeed/sport/fodbold/",
         ],
         "names": [r"\bFCK\b", r"FC København", r"FC Copenhagen", r"\bKøbenhavn", r"\bCopenhagen", r"Parken"],
     },
@@ -136,7 +140,7 @@ def parse_feed(raw, feed_url):
         elif "guardian" in host:
             source = "The Guardian"
         elif not source:
-            source = {"www.dr.dk": "DR", "feeds.tv2.dk": "TV 2 Sport", "www.bold.dk": "bold.dk", "www.tipsbladet.dk": "Tipsbladet"}.get(host, host)
+            source = {"www.dr.dk": "DR", "feeds.tv2.dk": "TV 2 Sport", "bold.dk": "bold.dk", "feeds.services.tv2.dk": "TV 2 Sport", "ekstrabladet.dk": "Ekstra Bladet", "www.tipsbladet.dk": "Tipsbladet"}.get(host, host)
         if not title or not link:
             continue
         items.append({
