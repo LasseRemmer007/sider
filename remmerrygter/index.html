@@ -67,6 +67,30 @@ input[type=search]::placeholder{color:#666}
 .blink{animation:bl 1s steps(2) infinite}
 @keyframes bl{50%{opacity:0}}
 #toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--y);color:#000;padding:4px 14px;display:none;z-index:20}
+.mlogo,.mbig{display:none}
+.corner{margin-left:auto}
+/* MINI: til et lille vindue i hjørnet */
+body.mini{font-size:17px;line-height:1.08}
+body.mini #tv{padding:4px 8px 10px}
+body.mini .logo,body.mini .bar,body.mini #notif,body.mini .ftr,body.mini .foot,body.mini .hdr .p,body.mini .hdr .p2,body.mini .corner,body.mini .it .sum{display:none}
+body.mini .mlogo{display:inline;font-size:19px}
+body.mini .mlogo .a{background:var(--w);color:var(--b);padding:0 3px}
+body.mini .mlogo .b{background:var(--r);color:var(--w);padding:0 3px}
+body.mini .mbig{display:inline;color:var(--c);text-decoration:none}
+body.mini .hdr{gap:6px}
+body.mini .hdr .sp{color:#bbb;font-size:15px}
+body.mini .hdr .clk{font-size:16px}
+body.mini .sub{font-size:15px;margin:3px 0 4px}
+body.mini .ctl{gap:4px;margin:3px 0}
+body.mini .k{font-size:16px;padding:0 6px}
+body.mini input[type=search]{font-size:16px;min-width:80px;padding:0 6px}
+body.mini .day{margin:8px 0 2px;font-size:15px}
+body.mini .it{grid-template-columns:44px 1fr;gap:0 7px;padding:4px 0}
+body.mini .it .badge{font-size:14px;padding:0 3px}
+body.mini .it .t{font-size:15px}
+body.mini .it a.h{font-size:17px}
+body.mini .it .meta{font-size:14px}
+body.mini .empty{margin:14px 0;font-size:16px}
 @media (max-width:520px){
   body{font-size:20px}
   .logo{grid-template-columns:1fr}
@@ -80,7 +104,7 @@ input[type=search]::placeholder{color:#666}
 </head>
 <body>
 <div id="tv">
-  <div class="row hdr"><span class="p">P311</span><span class="p2">RYGTE-TV</span><span class="sp" id="ticker">REMMER RYGTER</span><span class="clk" id="clk">--:--:--</span></div>
+  <div class="row hdr"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="p">P311</span><span class="p2">RYGTE-TV</span><span class="sp" id="ticker">REMMER RYGTER</span><span class="clk" id="clk">--:--:--</span><a class="mbig" href="./" target="_blank" rel="noopener" title="Åbn den store udgave">⤢</a></div>
   <div class="logo">
     <h1><span class="a">REMMER</span><span class="b">RYGTER</span></h1>
     <div class="tag">FCK 🦁 · 🦅 PALACE<br>TRANSFERBØRSEN</div>
@@ -92,6 +116,7 @@ input[type=search]::placeholder{color:#666}
     <button class="k yel on" data-team="all">ALLE</button>
     <button class="k cya" data-team="fck">FCK</button>
     <button class="k red" data-team="palace">PALACE</button>
+    <button class="k cya act corner" id="corner" title="Åbn et lille vindue, der ligger øverst i hjørnet">📌 MINI-VINDUE</button>
   </div>
   <div class="ctl" id="tagBtns">
     <button class="k grn on" data-tag="all">ALT</button>
@@ -125,6 +150,7 @@ input[type=search]::placeholder{color:#666}
 <div id="toast"></div>
 <script>
 (() => {
+  if (new URLSearchParams(location.search).has('mini')) document.body.classList.add('mini');
   const TEAMS = { fck: 'FCK', palace: 'PALACE' };
   const TAGTXT = { officielt: 'OFFICIELT', rygte: 'RYGTE', nyhed: 'NYHED' };
   const LS = 'remmerrygter.v1';
@@ -238,6 +264,25 @@ input[type=search]::placeholder{color:#666}
   setInterval(() => load(false), 3 * 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  const MINI_URL = location.pathname + '?mini=1';
+  $('#corner').onclick = async () => {
+    const w = 380, h = 620;
+    if ('documentPictureInPicture' in window) {
+      try {
+        const pip = await documentPictureInPicture.requestWindow({ width: w, height: h });
+        pip.document.title = 'REMMER RYGTER';
+        pip.document.body.style.cssText = 'margin:0;background:#000;overflow:hidden';
+        const f = pip.document.createElement('iframe');
+        f.src = MINI_URL; f.style.cssText = 'border:0;width:100vw;height:100vh;display:block;background:#000';
+        pip.document.body.append(f);
+        toast('MINI-VINDUET LIGGER ØVERST · TRÆK DET HEN I HJØRNET');
+        return;
+      } catch (e) {}
+    }
+    const left = (screen.availLeft || 0) + screen.availWidth - w - 16, top = (screen.availTop || 0) + 40;
+    const win = window.open(MINI_URL, 'remmerrygter-mini', `popup=yes,width=${w},height=${h},left=${left},top=${top}`);
+    if (!win) location.href = MINI_URL;
+  };
   render(); load(true);
 })();
 </script>
