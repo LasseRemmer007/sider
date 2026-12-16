@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="da"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tidsplan for kompetenceudvikling</title>
+<meta name="description" content="En tidsplan til konsulenter med tidslinje i Gantt-stil, faser, ansvarlige og leverancer for udviklingen af to kurser fra oktober 2026 til juni 2027: kursusbeskrivelse, katalog, prototype, afprøvning, stilladserende materialer, netværk og skalering. Hver opgave er en vandret bjælke langs en månedsakse med en markering af dags dato. Sort-hvid med en mintgrøn markering af igangværende opgaver.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--bar:light-dark(#000,#fff);--done:light-dark(#c9c9c9,#3a3a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--mint);color:#000}
+h1{font:700 clamp(32px,5vw,52px)/1.05 "Space Grotesk",Inter,sans-serif;margin:0 0 14px}
+h2{font:700 24px/1.1 "Space Grotesk",Inter,sans-serif;margin:0 0 16px}
+.lede{max-width:66ch;margin:0;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:24px}
+.facts b{display:block;font:700 34px/1 "Space Grotesk",Inter,sans-serif}
+.facts span{font-size:14px}
+.scroll{overflow-x:auto}
+.gantt{min-width:720px;position:relative;padding-top:26px}
+.row{display:grid;grid-template-columns:260px minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line);min-height:54px}
+.row.head{border-bottom:2px solid var(--ink);min-height:36px;font-size:13px;color:var(--mute)}
+.name{padding:8px 16px 8px 0;font-weight:600;font-size:15px;line-height:1.3}
+.name small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.track{position:relative;height:100%;min-height:54px}
+.head .track{min-height:36px}
+.m{position:absolute;top:0;bottom:0;border-left:1px solid var(--line);padding:9px 0 0 6px;white-space:nowrap}
+.bar{position:absolute;top:50%;height:22px;transform:translateY(-50%);background:var(--bar);border-radius:3px}
+.bar.now{background:var(--mint);outline:2px solid #000;outline-offset:-2px}
+.bar.done{background:var(--done)}
+.bar.ms{width:12px!important;height:12px;transform:translateY(-50%) rotate(45deg)}
+.today{position:absolute;top:0;bottom:0;width:0;border-left:2px dashed var(--ink);z-index:2;pointer-events:none}
+.today span{position:absolute;top:-24px;left:-24px;font-size:13px;font-weight:600;background:var(--bg);padding:0 4px}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;margin:0 0 20px}
+.key i{display:inline-block;width:22px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:6px;background:var(--bar)}
+.key .k2{background:var(--mint);outline:2px solid #000;outline-offset:-2px}
+.key .k3{background:var(--done)}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600;border-bottom:2px solid var(--ink)}
+td.n{white-space:nowrap}
+.alt{background:light-dark(#f2f2f2,#0d0d0d)}
+.ph{display:grid;grid-template-columns:220px minmax(0,1fr);gap:16px 32px;padding:24px 0;border-top:2px solid var(--ink)}
+.ph h3{font:700 22px/1.15 "Space Grotesk",Inter,sans-serif;margin:0 0 6px}
+.ph .when{font-size:14px;color:var(--mute)}
+.tasks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.t{background:var(--bg);padding:16px 18px;border-radius:4px}
+.t h4{margin:0 0 4px;font-size:16px;line-height:1.3}
+.t .d{font-size:14px;color:var(--mute);margin-bottom:8px}
+.t p{margin:0 0 10px;font-size:15px}
+.who{display:inline-block;font-size:13px;font-weight:600;background:var(--mint);color:#000;padding:2px 8px;border-radius:3px}
+@media(max-width:700px){.ph{grid-template-columns:1fr}}
+.note{font-size:13px;color:var(--mute);margin-top:12px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mute)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head><body>
+<header class="band"><div class="wrap">
+<h1>Kompetenceudviklingsforløbet: hvad sker hvornår</h1>
+<p class="lede">Tidsplanen for konsulenterne i ultra:bit beyond. Kursusbeskrivelse, katalog og prototype skal være færdige inden 15. februar 2027. Derefter afprøves indskolings- og mellemtrinskurset frem til 1. maj, mens materialer, netværk og skalering til alle CFU-kollegaer kører parallelt frem til sommerferien.</p>
+<div class="facts" id="facts"></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+<h2>Tidslinje, oktober 2026 til juni 2027</h2>
+<div class="key"><span><i></i>Kommende</span><span><i class="k2"></i>I gang nu</span><span><i class="k3"></i>Afsluttet</span></div>
+<div class="scroll"><div class="gantt" id="gantt"></div></div>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2>Faserne, og hvad der skal laves</h2>
+<p class="note" style="margin:0 0 20px">Ansvarlige er et udkast, der skal bekræftes, før planen sendes ud.</p>
+<div id="phases"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<h2 style="margin-top:40px">Alle opgaver samlet</h2>
+<table class="stack"><thead><tr><th>Opgave</th><th>Hvem</th><th>Start</th><th>Slut</th><th>Varighed</th></tr></thead><tbody id="tbl"></tbody></table>
+<p class="note">Datoerne er taget direkte fra den indsendte tidsplan. Slutdatoen er medregnet.</p>
+</div></section>
+
+<script>
+{
+const T=[
+["Færdig kursusbeskrivelse","klar til publicering","2026-10-06","2027-01-15",1,"Kursusudviklingsgruppen","Færdige kursusbeskrivelser for indskolings- og mellemtrinskurset: formål, indhold, varighed og målgruppe, klar til kataloget og MitCFU."],
+["Oversigt over stilladserende materialer","","2026-10-06","2026-12-30",1,"Kursusudviklingsgruppen","En liste over de materialer lærerne skal have med fra kurset, fx arbejdsark, guides til kasserne og forløbsskabeloner, med prioritering."],
+["Korrektur af katalog","","2027-01-15","2027-01-31",2,"Projektledelsen","Gennemlæst og rettet katalogtekst, så kurserne kan publiceres og bookes."],
+["Færdig prototype af kursus","klar til afprøvning","2027-01-31","2027-02-14",2,"Kursusudviklingsgruppen","Første version af kurset: drejebog, oplæg, aktiviteter og de materialer, der bruges på dagen."],
+["Produktion af stilladserende materialer","","2026-12-31","2027-03-31",2,"Kursusudviklingsgruppen","De prioriterede materialer fra oversigten produceres, så de er klar til afprøvning og senere udrulning."],
+["Kontakte aftagere","lave aftaler","2027-02-01","2027-03-31",2,"Lokale CFU-konsulenter","Aftaler med skoler og kommuner om afprøvning og kommende kurser, med datoer og kontaktpersoner."],
+["Planlægning af netværk","","2027-02-01","2027-04-30",2,"Projektledelsen med lokale CFU'ere","En plan for praktikernetværket og de regionale netværk af skoleledere og ressourcepersoner: form, datoer og indhold."],
+["Afprøvning af første prototype","","2027-02-15","2027-03-19",3,"Kursusudviklingsgruppen","Prototypen afprøves med lærere. Erfaringerne samles og bruges til at justere kurset."],
+["1. afprøvning af indskolingskursus","","2027-02-15","2027-05-01",3,"Afprøvningskonsulenter","Indskolingskurset gennemføres på de aftalte skoler, og deltagerne evaluerer det."],
+["1. afprøvning af mellemtrinskursus","","2027-02-15","2027-05-01",3,"Afprøvningskonsulenter","Mellemtrinskurset gennemføres på de aftalte skoler, og deltagerne evaluerer det."],
+["Skalering af kompetencer","til øvrige CFU-kollegaer","2027-03-02","2027-06-30",4,"Kursusudviklingsgruppen for alle CFU'er","Alle CFU-konsulenter klædes på til selv at afholde kurserne, fx med oplæring, drejebog og materialer."]
+];
+const PH=[["Forberedelse","okt 2026 til jan 2027","Kurset beskrives, og vi finder ud af, hvilke materialer lærerne skal have."],["Klar til afprøvning","jan til apr 2027","Katalog og prototype gøres færdige, materialerne produceres, og aftaler og netværk kommer på plads."],["Afprøvning","15. feb til 1. maj 2027","Begge kurser afprøves med lærere, og erfaringerne bruges til at justere dem."],["Skalering","mar til jun 2027","Alle CFU-kollegaer klædes på til at afholde kurserne fra næste skoleår."]];
+const P=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const DAY=864e5;
+const A=new Date(2026,9,1),B=new Date(2027,6,1),span=(B-A)/DAY;
+const n=new Date(),today=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+const pct=d=>((d-A)/DAY/span*100);
+const mon=["jan","feb","mar","apr","maj","jun","jul","aug","sep","okt","nov","dec"];
+const fmt=d=>d.getDate()+". "+mon[d.getMonth()]+" "+d.getFullYear();
+const esc=s=>s.replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const rows=T.map(([t,s,a,b,ph,who,what])=>{const st=P(a),en=P(b),endx=new Date(en.getTime()+DAY);return{t,s,st,en,ph,who,what,endx,days:Math.round((endx-st)/DAY),state:en<today?"done":st<=today?"now":""}});
+let months="";for(let d=new Date(A);d<B;d=new Date(d.getFullYear(),d.getMonth()+1,1))months+=`<div class="m" style="left:${pct(d)}%">${mon[d.getMonth()]}${d.getMonth()===0||d.getTime()===A.getTime()?" "+String(d.getFullYear()).slice(2):""}</div>`;
+const tp=pct(today),showT=tp>=0&&tp<=100;
+const g=document.getElementById('gantt');
+g.innerHTML=`<div class="row head"><div class="name">Opgave</div><div class="track">${months}</div></div>`+rows.map(r=>`<div class="row"><div class="name">${esc(r.t)}${r.s?`<small>${esc(r.s)}</small>`:""}</div><div class="track">${months.replace(/>[^<]*<\/div>/g,'></div>')}<div class="bar ${r.state}" style="left:${pct(r.st)}%;width:${pct(r.endx)-pct(r.st)}%" title="${fmt(r.st)} – ${fmt(r.en)}"></div>${showT?`<div class="today" style="left:${tp}%"></div>`:""}</div></div>`).join('');
+if(showT){const h=g.querySelector('.head .track');h.insertAdjacentHTML('beforeend',`<div class="today" style="left:${tp}%"><span>I dag</span></div>`)}
+const wk=d=>d>=14?Math.round(d/7)+" uger":d+" dage";
+document.getElementById('tbl').innerHTML=rows.map(r=>`<tr><td>${esc(r.t)}${r.s?", "+esc(r.s):""}</td><td>${esc(r.who)}</td><td class="n">${fmt(r.st)}</td><td class="n">${fmt(r.en)}</td><td class="n">${wk(r.days)}</td></tr>`).join('');
+document.getElementById('phases').innerHTML=PH.map(([h,w,d],i)=>`<div class="ph"><div><h3>${esc(h)}</h3><div class="when">${esc(w)}</div><p style="font-size:15px">${esc(d)}</p></div><div class="tasks">${rows.filter(r=>r.ph===i+1).map(r=>`<div class="t"><h4>${esc(r.t)}</h4><div class="d">${fmt(r.st)} til ${fmt(r.en)}</div><p>${esc(r.what)}</p><span class="who">${esc(r.who)}</span></div>`).join('')}</div></div>`).join('');
+const now=rows.filter(r=>r.state==="now").length,left=Math.max(0,Math.ceil((P("2027-02-15")-today)/DAY/7));
+document.getElementById('facts').innerHTML=`<div><b>${rows.length}</b><span>opgaver</span></div><div><b>${now}</b><span>i gang i dag</span></div><div><b>${left}</b><span>uger til afprøvning</span></div><div><b>30. jun 2027</b><span>sidste opgave slutter</span></div>`;
+}
+</script>
+</body></html>
