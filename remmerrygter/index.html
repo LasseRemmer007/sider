@@ -145,7 +145,7 @@ body.mini .empty{margin:14px 0;font-size:16px}
     <button class="k yel act" id="ftrNotif">BESKEDER</button>
     <button class="k cya act" id="ftrTop">TOP</button>
   </div>
-  <p class="foot">Opdateres automatisk ca. hver 20. minut fra Google Nyheder, BBC Sport og The Guardian. Rygter er rygter: kilden står ved hver historie. Lavet til Lasse Remmer · <a href="/">alle sider</a></p>
+  <p class="foot">Opdateres automatisk ca. hver 5. minut fra Google Nyheder, BBC Sport og The Guardian. Rygter er rygter: kilden står ved hver historie. Lavet til Lasse Remmer · <a href="/">alle sider</a></p>
 </div>
 <div id="toast"></div>
 <script>
@@ -261,7 +261,7 @@ body.mini .empty{margin:14px 0;font-size:16px}
   };
 
   setInterval(() => { const d = new Date(); $('#clk').textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; }, 1000);
-  setInterval(() => load(false), 3 * 60 * 1000);
+  setInterval(() => load(false), 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   const MINI_URL = location.pathname + '?mini=1';
