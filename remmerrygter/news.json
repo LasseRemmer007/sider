@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:08:56Z",
+ "updated": "2026-12-16T08:10:51Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -14,7 +14,15 @@
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20K%C3%B8benhavn%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%20OR%20rygte%20OR%20interesse%20OR%20bud%20OR%20henter%20OR%20s%C3%A6lger%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
    "fetched": 9,
-   "kept": 0
+   "kept": 0,
+   "skipped": [
+    "CS Universitatea Craiova vs FC København Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
+    "Nye spillere ferdige i Hødd - henter to nye",
+    "Aktuell for finsk toppklubb",
+    "Amin Chiakha: Overgangsrykter rundt RBK-toppscoreren",
+    "Spinnvill melding i England",
+    "TV 2: Rosenborg har undersøkt dansk trenerprofil"
+   ]
   },
   {
    "team": "fck",
@@ -26,46 +34,145 @@
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 19,
-   "kept": 3
+   "kept": 3,
+   "skipped": [
+    "Copenhagen fall again as Midtjylland reach Danish Cup semis",
+    "The best and worst January transfer windows in Premier League history",
+    "Jamie Webber: Thapelo Maseko Told Me He Wanted Europe Before Sundowns Move",
+    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha",
+    "Bregenz - Liefering 1-5",
+    "Rosenborg's Amin Chiakha draws Chelsea and Celtic interest as GM says \"interest is enormous\""
+   ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=FCK%20when%3A7d&hl=da&gl=DK&ceid=DK:da",
    "fetched": 3,
-   "kept": 0
+   "kept": 0,
+   "skipped": [
+    "FC Copenhagen - Tabell, Statistikk, Stillingen",
+    "Ny jobb: - Ekstra spesielt",
+    "Sport, Demens | En helt ny arena for personer med demens"
+   ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20K%C3%B8benhavn%22%20when%3A7d&hl=da&gl=DK&ceid=DK:da",
    "fetched": 11,
-   "kept": 0
+   "kept": 0,
+   "skipped": [
+    "UEFA Conference League: Universitatea Craiova - F.C. København",
+    "Universitatea Craiova må slå FC København for å sikre direkte plass i åttedelsfinalen",
+    "Midtjylland vs FC København resultat (3-0): lagoppstillinger & statistikk – Dansk cup | All Football",
+    "TV 2: Rosenborg har undersøkt dansk trenerprofil",
+    "CS Universitatea Craiova vs FC København Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
+    "UEFA Conference League 2026/27: neste kamper, avspark, tabell & livestream Q&A | All Football"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://www.dr.dk/nyheder/service/feeds/sporten",
+   "fetched": 20,
+   "kept": 0,
+   "skipped": [
+    "Vind eller forsvind-kamp får Nadim til at slikke sig om munden",
+    "Har du været syg og vil i gang med at træne igen? Så husk denne tommelfingerregel",
+    "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
+    "Ehlers på tavlen i NHL",
+    "Her er Danmarks mulige modstandere i sidste EM-kamp",
+    "Skuffelsen over misset semifinale overskygger sejr"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://feeds.tv2.dk/sport/rss",
+   "fetched": 0,
+   "kept": 0,
+   "error": "<urlopen error [Errno -5] No address associated with hostname>"
+  },
+  {
+   "team": "fck",
+   "url": "https://www.bold.dk/rss/",
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTP Error 404: Page not found: /rss/"
+  },
+  {
+   "team": "fck",
+   "url": "https://www.tipsbladet.dk/rss",
+   "fetched": 0,
+   "kept": 0,
+   "error": "not well-formed (invalid token): line 5, column 63"
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 58
+   "kept": 58,
+   "skipped": [
+    "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
+    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac",
+    "Fan Focus: Does Crystal Palace fan Luke feel like they missed out on Malick Fofana?",
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
+    "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
+    "Crystal Palace survive snow to snatch draw with Jagiellonia Bialystok"
+   ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
    "fetched": 16,
-   "kept": 0
+   "kept": 0,
+   "skipped": [
+    "Advarer Manchester United: –⁠ De er i nedrykkskamp",
+    "Vill Chelsea-vending etter kriseperiode – slo Crystal Palace etter to overtidsmål",
+    "Crystal Palace U21 vs Burnley U21 Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
+    "(+) 12 på rad for Pochettino?",
+    "Unggutt med marerittkamp for United: – Fryktelig å se på",
+    "Alisson åpner opp om fremtiden"
+   ]
   },
   {
    "team": "palace",
    "url": "https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml",
    "fetched": 15,
-   "kept": 1
+   "kept": 1,
+   "skipped": [
+    "Crystal Palace fan hails 'real star of the show'",
+    "'They're in a relegation fight' - Rooney's warning to Man Utd",
+    "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+    "Palace fan thinks 'big point' could be watershed moment",
+    "Why is Crystal Palace v Man Utd at 7pm on Sunday?",
+    "Why is Crystal Palace v Man United at 7pm on Sunday?"
+   ]
   },
   {
    "team": "palace",
    "url": "https://www.theguardian.com/football/crystalpalace/rss",
    "fetched": 20,
-   "kept": 3
+   "kept": 3,
+   "skipped": [
+    "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+    "Premier League: 10 talking points from the weekend’s action",
+    "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
+    "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
+    "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
+    "Premier League: 10 things to look out for this weekend"
+   ]
   }
  ],
  "items": [
+  {
+   "title": "Crystal Palace transfer rumours: Joachim Andersen, Tyrick Mitchell",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSDgyZUo0VUNxSEZkRUJCSWRmWURmNFlWQTZxSHpkemRkXzR6a2VIQzBPdEVVRXMtb1hSOHFMNEQ0SE0xWmFpWUJJVXo0bmFnUUZrWTJwRW9Saks0T0c1bmpweFhPRjhBMnByU1dZX3psVm9LQ2lRLVNUYXNUekNBVFlsVWxRTmE1clJQS25paHI1eFlhdG1ueVhTY2t1ejRZalJrcllhRkdOY3paQUptTVV5Z2l0bFF0bHhqMmlnaE92WmlvYi1CUXhiU2NtWVdhZXU0UzIzeVFaX3hIVGFNajZhYW9YVHpHdjlZVGRlRnBSUQ?oc=5",
+   "source": "BBC",
+   "summary": "",
+   "published": "2026-12-16T08:01:26Z",
+   "id": "ef2c59b3b7def8",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-16T08:10:51Z"
+  },
   {
    "title": "Six Manchester United January signings to weaken relegation rivals includes Crystal Palace double deal",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdzB5SVZ3RjBJekp5MHBVSWtlNFpreDQzWlQtRUNmTVVuYjdvZGJZOGxvOFVZTVB2NTRWYXpvTEcwZTVVY25fdUlpX21qck13LW00YW14MkYwdFo2b3pIQ3EyTFNUYlROc3BDRldvNHhlcEppVmI4bzRoX0psbUpNMHJ4cmludlVkNUZkdzJyWl9XN010MGpXTTRn?oc=5",
@@ -285,6 +392,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Dario Osorio Crystal Palace: Fifth Start Triggers £25m Clause (14 December)",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQOVUwXzNfQ0p2YktNbC1RWEJXeGxvb0tTZF9QMUM4MWgxb0JnU01WR0RvekYtMW9lb25vVFBpQTFCUWp1QlBEVzBJRFBlWkdRM1hoXzhTMVhVdFNMX2V6STlTTDJIYU42RWRaWWhuTzVyRXVocDhrckUxNDVnN3FvdVlZQUNsUHFHUmRhcFFXS3pESndUa2ZYemVKbw?oc=5",
+   "source": "The False 9",
+   "summary": "",
+   "published": "2026-12-14T10:45:32Z",
+   "id": "fd70189ed2a5bc",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:10:51Z"
   },
   {
    "title": "FC Midtjylland's Dario Osorio sale to Crystal Palace now complete at £25m",
