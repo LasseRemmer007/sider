@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:10:51Z",
+ "updated": "2026-12-16T08:12:46Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -12,23 +12,44 @@
  "feeds": [
   {
    "team": "fck",
-   "url": "https://news.google.com/rss/search?q=%22FC%20K%C3%B8benhavn%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%20OR%20rygte%20OR%20interesse%20OR%20bud%20OR%20henter%20OR%20s%C3%A6lger%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 9,
+   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Atipsbladet.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 2,
    "kept": 0,
    "skipped": [
-    "CS Universitatea Craiova vs FC København Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
-    "Nye spillere ferdige i Hødd - henter to nye",
-    "Aktuell for finsk toppklubb",
-    "Amin Chiakha: Overgangsrykter rundt RBK-toppscoreren",
-    "Spinnvill melding i England",
-    "TV 2: Rosenborg har undersøkt dansk trenerprofil"
+    "Brøndby IF",
+    "Antonio Rudiger"
    ]
   },
   {
    "team": "fck",
-   "url": "https://news.google.com/rss/search?q=FCK%20%28transfer%20OR%20k%C3%B8ber%20OR%20s%C3%A6lger%20OR%20skifter%20OR%20kontrakt%20OR%20lejeaftale%20OR%20rygter%20OR%20henter%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
+   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Abold.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
    "kept": 0
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Apolitiken.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 3,
+   "kept": 0,
+   "skipped": [
+    "Mette Frederiksen mødes med Macron i dag",
+    "Vindmøllevinge knækkede på Vestas-mølle, og dele løsrev sig",
+    "Here is the city’s best skating rink, according to the expert"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 28,
+   "kept": 1,
+   "skipped": [
+    "Beijmo: I'll struggle to sleep tonight",
+    "Beijmo: Now we have to finish the job in Romania",
+    "Svensson reflects on cup exit at FC Midtjylland",
+    "Second half: FCK 1-1 FC Lugano",
+    "Lionesses say farewell to Pinnock, Sigurvinsdóttir and Wik",
+    "F.C. Copenhagen and Red Cross to host Christmas party 2026 in Parken"
+   ]
   },
   {
    "team": "fck",
@@ -36,37 +57,12 @@
    "fetched": 19,
    "kept": 3,
    "skipped": [
+    "Gabriel Pereira",
+    "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
+    "‘Enormous’ transfer battle brewing for 23-goal Celtic target as prolific striker drops hint on January future",
     "The best and worst January transfer windows in Premier League history",
-    "Jamie Webber: Thapelo Maseko Told Me He Wanted Europe Before Sundowns Move",
-    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha",
-    "Bregenz - Liefering 1-5",
-    "Rosenborg's Amin Chiakha draws Chelsea and Celtic interest as GM says \"interest is enormous\""
-   ]
-  },
-  {
-   "team": "fck",
-   "url": "https://news.google.com/rss/search?q=FCK%20when%3A7d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 3,
-   "kept": 0,
-   "skipped": [
-    "FC Copenhagen - Tabell, Statistikk, Stillingen",
-    "Ny jobb: - Ekstra spesielt",
-    "Sport, Demens | En helt ny arena for personer med demens"
-   ]
-  },
-  {
-   "team": "fck",
-   "url": "https://news.google.com/rss/search?q=%22FC%20K%C3%B8benhavn%22%20when%3A7d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 11,
-   "kept": 0,
-   "skipped": [
-    "UEFA Conference League: Universitatea Craiova - F.C. København",
-    "Universitatea Craiova må slå FC København for å sikre direkte plass i åttedelsfinalen",
-    "Midtjylland vs FC København resultat (3-0): lagoppstillinger & statistikk – Dansk cup | All Football",
-    "TV 2: Rosenborg har undersøkt dansk trenerprofil",
-    "CS Universitatea Craiova vs FC København Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
-    "UEFA Conference League 2026/27: neste kamper, avspark, tabell & livestream Q&A | All Football"
+    "Transfer rumour: Amar Memić from FC Viktoria Plzen to Manchester United"
    ]
   },
   {
@@ -82,27 +78,6 @@
     "Her er Danmarks mulige modstandere i sidste EM-kamp",
     "Skuffelsen over misset semifinale overskygger sejr"
    ]
-  },
-  {
-   "team": "fck",
-   "url": "https://feeds.tv2.dk/sport/rss",
-   "fetched": 0,
-   "kept": 0,
-   "error": "<urlopen error [Errno -5] No address associated with hostname>"
-  },
-  {
-   "team": "fck",
-   "url": "https://www.bold.dk/rss/",
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 404: Page not found: /rss/"
-  },
-  {
-   "team": "fck",
-   "url": "https://www.tipsbladet.dk/rss",
-   "fetched": 0,
-   "kept": 0,
-   "error": "not well-formed (invalid token): line 5, column 63"
   },
   {
    "team": "palace",
@@ -216,6 +191,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "F.C. Copenhagen sign Sarah Tofft",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBzX3VRSE5YTWZFbG1vLWFYZWJQcHI2c19HaVQ4ZjF3WVI4bE41c2t3emh4aGxkY3hmMzI5TGhiN1psd2RXVWZoa2dNMnl0NllnUGFLSVc3ZS1lcUpfcWtYUkxjaw?oc=5",
+   "source": "FCK.DK",
+   "summary": "",
+   "published": "2026-12-15T09:58:30Z",
+   "id": "90ea835305943a",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:12:46Z"
   },
   {
    "title": "“Thrown to the lions”: Paul Scholes gives damning view of Man United’s transfer strategy after Ayden Heaven nightmare versus Crystal Palace",
