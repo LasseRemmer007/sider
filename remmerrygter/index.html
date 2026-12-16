@@ -92,6 +92,20 @@ body.mini .it .t{font-size:15px}
 body.mini .it a.h{font-size:17px}
 body.mini .it .meta{font-size:14px}
 body.mini .empty{margin:14px 0;font-size:16px}
+/* TINY: mini-vinduet når der er stille */
+#tiny{display:none}
+body.tiny #tv>*{display:none!important}
+body.tiny #tv{padding:0}
+body.tiny #tv>#tiny{display:flex!important}
+#tiny{align-items:center;gap:6px;height:100vh;min-height:30px;padding:0 8px;cursor:pointer;white-space:nowrap;font-size:17px;overflow:hidden}
+#tiny .mlogo{display:inline}
+#tiny .tt{flex:1;overflow:hidden;text-overflow:ellipsis;color:#bbb;font-size:15px}
+#tiny .snd{color:var(--c);text-decoration:none}
+body.mini .mtools{display:inline-flex;gap:6px}
+.mtools{display:none}
+.mtools a{color:var(--c);text-decoration:none}
+body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
+@keyframes fl{50%{background:var(--w);color:var(--b)}}
 @media (max-width:520px){
   body{font-size:20px}
   .logo{grid-template-columns:1fr}
@@ -105,7 +119,8 @@ body.mini .empty{margin:14px 0;font-size:16px}
 </head>
 <body>
 <div id="tv">
-  <div class="row hdr"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="p">P311</span><span class="p2">RYGTE-TV</span><span class="sp" id="ticker">REMMER RYGTER</span><span class="clk" id="clk">--:--:--</span><a class="mbig" href="./" target="_blank" rel="noopener" title="Åbn den store udgave">⤢</a></div>
+  <div id="tiny" title="Klik for at se rygterne"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="tt" id="tinyTxt">INTET NYT</span><a class="snd" id="snd2" href="#" title="Slå lyd til">🔇</a></div>
+  <div class="row hdr"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="p">P311</span><span class="p2">RYGTE-TV</span><span class="sp" id="ticker">REMMER RYGTER</span><span class="clk" id="clk">--:--:--</span><span class="mtools"><a href="#" id="snd" title="Slå lyd til">🔇</a><a href="#" id="small" title="Gør vinduet lille">▁</a></span><a class="mbig" href="./" target="_blank" rel="noopener" title="Åbn den store udgave">⤢</a></div>
   <div class="logo">
     <h1><span class="a">REMMER</span><span class="b">RYGTER</span></h1>
     <div class="tag">FCK 🦁 · 🦅 PALACE<br>TRANSFERBØRSEN</div>
@@ -235,12 +250,18 @@ body.mini .empty{margin:14px 0;font-size:16px}
           } catch (e) {}
         }
       }
+      const freshAll = knownIds ? d.items.filter(i => !knownIds.has(i.id)) : [];
       data = d;
       knownIds = new Set(d.items.map(i => i.id));
+      if (freshAll.length) onFresh(freshAll);
+      if (initial && isMini) {
+        const backlog = prevSeen ? d.items.filter(i => i.firstSeen > prevSeen).length : 0;
+        backlog ? (unread = backlog, expand(false)) : shrink();
+      }
       const topic = d.ntfyTopic || '';
       $('#topic').textContent = topic || '(ikke sat op endnu)';
       $('#openNtfy').href = topic ? 'https://ntfy.sh/' + topic : '#';
-      setStatus(); render();
+      setStatus(); render(); tinyText();
       if (initial) { st.lastSeen = new Date().toISOString().replace(/\.\d+Z$/, 'Z'); save(); }
     } catch (e) {
       if (!data) {
@@ -304,6 +325,67 @@ body.mini .empty{margin:14px 0;font-size:16px}
     b.onclick = async ev => { ev.preventDefault(); installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === 'accepted') { toast('INSTALLERET · FIND DEN I DOCK'); b.remove(); } };
     $('.hdr').append(b);
   });
+  // ---- Mini: lille når der er stille, stor + lyd når der er nyt ----
+  const isMini = document.body.classList.contains('mini');
+  const BIG = { w: 380, h: 620 }, SMALL = { w: 320, h: 34 };
+  let unread = 0, actx = null, idleT = null;
+  function fit(sz) {
+    try {
+      const extraW = outerWidth - innerWidth, extraH = outerHeight - innerHeight;
+      const right = screenX + outerWidth, top = screenY;
+      const w = sz.w + extraW, h = sz.h + extraH;
+      resizeTo(w, h); moveTo(right - w, top);
+    } catch (e) {}
+  }
+  function shrink() {
+    if (!isMini) return;
+    unread = 0; document.body.classList.add('tiny'); document.body.classList.remove('alert');
+    tinyText(); fit(SMALL);
+  }
+  function expand(alert) {
+    if (!isMini) return;
+    document.body.classList.remove('tiny'); fit(BIG);
+    if (alert) { document.body.classList.remove('alert'); void document.body.offsetWidth; document.body.classList.add('alert'); try { focus(); } catch (e) {} }
+    armIdle();
+  }
+  // gå tilbage til lille efter 3 min uden musen i vinduet
+  function armIdle() { clearTimeout(idleT); idleT = setTimeout(() => { if (!document.body.matches(':hover')) shrink(); else armIdle(); }, 3 * 60 * 1000); }
+  function tinyText() {
+    if (!isMini || !data) return;
+    const last = data.items[0];
+    const d = new Date(data.updated);
+    $('#tinyTxt').textContent = unread ? unread + ' NYE!' : 'INTET NYT · ' + (last ? TEAMS[last.team] + ': ' + last.title : '');
+  }
+  function sound() {
+    if (!actx) return;
+    const t0 = actx.currentTime;
+    [[660, 0], [880, .14], [1320, .28]].forEach(([f, dt]) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'square'; o.frequency.value = f;
+      g.gain.setValueAtTime(.0001, t0 + dt); g.gain.exponentialRampToValueAtTime(.18, t0 + dt + .01); g.gain.exponentialRampToValueAtTime(.0001, t0 + dt + .13);
+      o.connect(g).connect(actx.destination); o.start(t0 + dt); o.stop(t0 + dt + .14);
+    });
+  }
+  function unlockSound(beep) {
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      actx.resume().then(() => { if (actx.state === 'running') { $('#snd').textContent = $('#snd2').textContent = '🔊'; if (beep) sound(); } });
+    } catch (e) {}
+  }
+  function onFresh(list) {
+    unread += list.length;
+    sound(); expand(true); tinyText();
+  }
+  if (isMini) {
+    // prøv at tænde lyden med det samme (virker i installerede apps), ellers ved første klik
+    unlockSound(false);
+    addEventListener('pointerdown', () => unlockSound(false), { once: true });
+    $('#snd').onclick = $('#snd2').onclick = e => { e.preventDefault(); e.stopPropagation(); unlockSound(true); };
+    $('#small').onclick = e => { e.preventDefault(); shrink(); };
+    $('#tiny').onclick = () => { unread = 0; expand(false); };
+    document.addEventListener('mouseenter', armIdle);
+  }
+  window.__RR = { fakeNews() { const i = { id: 'test' + Date.now(), team: 'fck', tag: 'rygte', title: 'TEST: FCK jagter ny angriber', source: 'REMMER RYGTER', link: './', published: new Date().toISOString(), firstSeen: '9999' }; data.items.unshift(i); knownIds.add(i.id); render(); onFresh([i]); }, shrink, expand };
   render(); load(true);
 })();
 </script>

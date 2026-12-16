@@ -1,5 +1,5 @@
 // REMMER RYGTER service worker: netværk først, cache som reserve, og klik på beskeder.
-const C = 'remmerrygter-v5';
+const C = 'remmerrygter-v6';
 self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'icon-192.png']))); });
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
