@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:05:16Z",
+ "updated": "2026-12-16T12:07:30Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -16,8 +16,8 @@
    "fetched": 2,
    "kept": 0,
    "skipped": [
-    "Brøndby IF",
-    "Antonio Rudiger"
+    "Antonio Rudiger",
+    "Brøndby IF"
    ]
   },
   {
@@ -28,11 +28,16 @@
   },
   {
    "team": "fck",
-   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Apolitiken.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 1,
+   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Here is the city’s best skating rink, according to the expert"
+    "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
+    "Anja Andersen tager ni spillere med",
+    "Politiet klar til første derby i to år med fans fra begge hold i Parken",
+    "Guldfest i Herning: FC Midtjylland er dansk mester",
+    "AGF-spiller scorede årets mål",
+    "Midtjysk dødbold afgjorde grim pokalfinale"
    ]
   },
   {
@@ -64,7 +69,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 71,
+   "fetched": 76,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -77,17 +82,17 @@
   },
   {
    "team": "fck",
-   "url": "https://www.tipsbladet.dk/rss.xml",
-   "fetched": 0,
+   "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20%22FC%20Copenhagen%22%29%20%28site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%20OR%20site%3Atransfermarkt.de%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 100,
    "kept": 0,
-   "error": "HTTP Error 404: Not Found"
-  },
-  {
-   "team": "fck",
-   "url": "https://www.tipsbladet.dk/feed",
-   "fetched": 0,
-   "kept": 0,
-   "error": "not well-formed (invalid token): line 5, column 63"
+   "skipped": [
+    "Andreas Cornelius",
+    "Robin Olsen",
+    "Andreas Cornelius - Player profile 26/27",
+    "Thomas Jørgensen - Squad number history",
+    "Inter Club d'Escaldes - FC Copenhagen, 26/11/2026 - UEFA Conference League - Match sheet",
+    "Rodrigo Huescas"
+   ]
   },
   {
    "team": "fck",
@@ -95,12 +100,12 @@
    "fetched": 18,
    "kept": 3,
    "skipped": [
+    "Gabriel Pereira",
+    "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
     "How to get Universitatea Craiova vs FC Koebenhavn tickets: Conference League prices, fixture information, last-minute sa",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
     "The best and worst January transfer windows in Premier League history",
-    "Jamie Webber: Thapelo Maseko Told Me He Wanted Europe Before Sundowns Move",
-    "Bregenz - Liefering 1-5",
-    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha"
+    "Transfer rumour: Amar Memić from FC Viktoria Plzen to Manchester United"
    ]
   },
   {
@@ -149,20 +154,20 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 57,
+   "kept": 49,
    "skipped": [
+    "Crystal Palace face 'difficult' task to keep Tyrick Mitchell - Sources",
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
-    "Fan Focus: Does Crystal Palace fan Luke feel like they missed out on Malick Fofana?",
-    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac",
+    "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
+    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Crystal Palace survive snow to snatch draw with Jagiellonia Bialystok",
-    "JJ Rhatigan bags £62m Crystal Palace affordable housing job"
+    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 16,
+   "fetched": 15,
    "kept": 0,
    "skipped": [
     "Advarer Manchester United: –⁠ De er i nedrykkskamp",
@@ -180,11 +185,11 @@
    "kept": 1,
    "skipped": [
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Fabrizio Romano delivers double Man Utd transfer verdict",
     "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
-    "Chelsea’s transfer strategy ahead of January 2027 explained",
+    "Fabrizio Romano delivers double Man Utd transfer verdict",
     "Man Utd January targets: Romano explains transfer stance",
-    "Fabrizio Romano: Estevao decision, Man Utd latest, Kroupi plan"
+    "Chelsea Will Not Sell or Loan Estevao in January, Romano Says",
+    "Man Utd make Ayden Heaven decision as Fabrizio Romano confirms January transfer plan"
    ]
   },
   {
@@ -203,16 +208,58 @@
   },
   {
    "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 59,
+   "kept": 0,
+   "skipped": [
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
+    "Arsenal clicked, Villa hit six and Hull humiliated Tottenham. Who won the Premier League weekend?",
+    "The Athletic - The New York Times",
+    "Can the January transfer window save desperate Manchester United?",
+    "Wayne Rooney urges Manchester United leadership to speak with fans, says players ‘like big babies’",
+    "McGinn, Jackson and the pass that showed Aston Villa were going to run riot against Coventry - The Athletic"
+   ]
+  },
+  {
+   "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Aespn.co.uk%20OR%20site%3Aespn.com%20OR%20site%3Astandard.co.uk%20OR%20site%3Acroydonadvertiser.co.uk%20OR%20site%3Amylondon.news%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 100,
+   "kept": 3,
+   "skipped": [
+    "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
+    "How bad are Man United? The damning stats after Crystal Palace defeat",
+    "Frank dubs Carabao Cup test a ‘win-win’ amid Crystal Palace injury update",
+    "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+    "If Man United keep defending this way, relegation from Premier League is certain",
+    "The staggering relegation stat that will terrify Man Utd"
+   ]
+  },
+  {
+   "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 100,
+   "kept": 4,
+   "skipped": [
+    "Key talking points from Sunday's matches",
+    "Report & Highlights: Palace earn precious win over Manchester United",
+    "Frank hails ‘incredible’ feeling after United win",
+    "Wharton: It's a massive boost for everyone",
+    "Team news: Confirmed line-up for Manchester United",
+    "Report: Palace Women held to a point by the champions"
+   ]
+  },
+  {
+   "team": "palace",
    "url": "https://www.skysports.com/rss/11095",
    "fetched": 20,
    "kept": 0,
    "skipped": [
     "Newcastle to explore development of new 'world-class' stadium",
+    "Newcastle latest: Reasons behind new stadium revealed",
     "'We're not at our top yet' - Timber signs new Arsenal contract",
     "Transfer Centre LIVE! Nusa 'top of list' for Arsenal so will January move happen?",
     "Chelsea and Man Utd monitor Quansah",
-    "Carra: Man Utd must stop trying to play like a top team away from home",
-    "Papers: Man Utd ponder £70m move for Championship striker"
+    "Carra: Man Utd must stop trying to play like a top team away from home"
    ]
   },
   {
@@ -764,6 +811,17 @@
    "firstSeen": "2026-12-16T08:04:09Z"
   },
   {
+   "title": "Crystal Palace boss Frank insists club will not sell Mateta in January",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3dZTnc1bW5VWkFDd0N2YTBURzdXYkI5bDVjeTFmVDUzOGQ0TU1SSy16M2FZTU9fYnhfWENGbFc5R1NiT1duWFF6aEIwSFN5R2hpNENLYTBzUGNtbjFLTHVqRXUtb2p0X2dPVzJjOUFsU3dRWVRvNVloRXN0dUZOeE9EMWIyTjA1NkVwZnp4aWNfYXRwVF90V0VEeVZrUS1mY096azRtOFlsUVNPdXY1anJXelRaLWFxeTBV?oc=5",
+   "source": "ESPN",
+   "summary": "",
+   "published": "2026-12-10T22:30:31Z",
+   "id": "bb77028642b34d",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T12:07:30Z"
+  },
+  {
    "title": "Are Arsenal signing Adam Wharton? Why Crystal Palace star is unlikely to make 2027 transfer - Football Whispers Index score",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMTBGVDlEa0dzTmRyNmdVM3l4M0hWc0dVeU1fUlhqWVVWRmJ1ZXQ4NlJLMnU2ZlFfVWtOY1VVb2dfVmFOV2ZHRlc0M0FXMDJEcV9kY3lfcnBPMFBJV1RFX1ZaUVg1RHNmZVpCT1V5Z0EtWkpEcVN4THhQOTEwRFVzNlNrUndRUnZDeHc?oc=5",
    "source": "Football Whispers",
@@ -984,6 +1042,17 @@
    "firstSeen": "2026-12-16T08:04:09Z"
   },
   {
+   "title": "Crystal Palace sign Zavier Gozo on long-term deal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYmdaNVQyWV9ZXy1KLTBTZXNaR1RzWkFUTlRCUUdORlhsLUFxX1Z4ME5IVlJKTkhVYUF1QVFoWGU4WGs2Y2hnU2tfbXZ1MXpvLTF3Z3hQVDg1VmpPODhlU1QyTkhiTWV4ejl0TnVtVmZ2Z1RXb1RKQWVjTVhzd3RGQlN3czJOcEltenItNldWNXR6ckFJUVo5a21oNA?oc=5",
+   "source": "Premier League",
+   "summary": "",
+   "published": "2026-12-07T18:38:01Z",
+   "id": "eb68cbde7d2eb9",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T12:07:30Z"
+  },
+  {
    "title": "Crystal Palace Announce One Golf Club Partnership: Fan Offer & Perks",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVEVWNVBfR25nRk5uX3F6N0RhQmJ3RUU4UFMzOWZSdkVWQUF0YklZbEFmOThjeWpjNG5DM2lvbkxHSnBJeU1WcEdRR3VHOUFWZXdmRkt1QXYxeU5VSXVaaU5ITUtJT0JCb0hZUjlINWpNaW9qMmZRQ2EteEZIMmttRGdkb1pJX0xqckN6ZlU0bFNHbnpZRmdoR1RVMklRMW9oMkhoaVBR?oc=5",
    "source": "Read Crystal Palace",
@@ -1061,6 +1130,28 @@
    "firstSeen": "2026-12-16T08:04:09Z"
   },
   {
+   "title": "Crystal Palace sign Japanese defender Takehiro Tomiyasu",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSlVLMVo0UnNZZ294Q2NaV3lVQ1N4QkRRVThzeHBTR0VmWENRX0UtODA5N1FGT2ZsRUVQUDZ4S21tV2F6NGhDNk0xX2sxNUlENWNZMXNuSTk5N0JqWjd3MTVVWmhXQlRhdHFNZHhyMndYZVFwcl82aG40NFZJN3VyZFY3VjVScTl3U094S1R6aVRBWUpWaGNrbWpJWUxSc2RQU3pN?oc=5",
+   "source": "Premier League",
+   "summary": "",
+   "published": "2026-12-03T22:44:04Z",
+   "id": "d680d9f6ccec6d",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T12:07:30Z"
+  },
+  {
+   "title": "Maxence Lacroix departs Crystal Palace",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUUc4cEJDbkc0MUVOS18wNFNQUHNjcjBjOG51Z05yS0dkdHhkV0FJbjVKTVdZNFhOWWRNOGt4YzNjbmtRU2h2T1VrOEwxMmZfNjFsTDFwSmt2a0Y3OXZkSlJrbm5jbU8zQWtSNGhBX2QwZ01wYVlOVjFMSU1wanZFcHFqeW40TUhLbjRPRw?oc=5",
+   "source": "Premier League",
+   "summary": "",
+   "published": "2026-12-03T22:40:19Z",
+   "id": "d4aa36b6fcee2d",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T12:07:30Z"
+  },
+  {
    "title": "McBurnie on target again for Hull to give Crystal Palace and Frank sinking feeling",
    "link": "https://www.theguardian.com/football/2026/nov/29/crystal-palace-hull-premier-league-match-report",
    "source": "The Guardian",
@@ -1070,6 +1161,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Shop now, for less: the best Crystal Palace Black Friday discounts this year",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd1d6dDVMcUJGNDZiWGhzbzY1SndEYmhaRFh4TFRaamF2bzhRRWNveE1OSzJlUm5aWXBYTzRUT0RfcG1Fb2lyWUFkb2VpZjJhVk1YRTg5T0Y2Vk44bWwyOWFJWHYzWDBNREowS2xkYXdfTHpJbTk4V2hDYlNTTkNEdjkwQVNCTmJnRzFjYjBZUTVhSXNvOGpVbExKbjhEQ2FOaVI4UHlNUmdnOTlIZkM2ZQ?oc=5",
+   "source": "Crystal Palace F.C.",
+   "summary": "",
+   "published": "2026-11-27T08:00:00Z",
+   "id": "5cfeee6c990ca0",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T12:07:30Z"
   }
  ]
 }
