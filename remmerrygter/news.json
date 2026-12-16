@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:14:58Z",
+ "updated": "2026-12-16T08:36:47Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -85,12 +85,12 @@
    "fetched": 30,
    "kept": 1,
    "skipped": [
+    "Fenerbahce afviser hekseri på stadion",
+    "Cagliari får amerikanske ejere",
     "Viborg-træner trives i skyggen: Har ikke behov for at fylde mest",
     "Don Ø: Kristjaan Speakman er en fejlansættelse",
     "Klubhuset: Sydkystens favoritter",
-    "Rygtetid: Frank og Palace lurer på Andersen",
-    "Planen er lagt: Sønderjyske tester mod svensk mester",
-    "Billedarkiv: Flyulykken i Kastrup 1960"
+    "Rygtetid: Frank og Palace lurer på Andersen"
    ]
   },
   {
@@ -99,26 +99,26 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
+    "EM i håndbold – dag 14",
+    "Seneste nyt om tennis og de danske spillere",
+    "Seneste nyt fra dansk og international fodbold",
     "Omdiskuteret bokser vinder første kamp som professionel",
     "FCN drømmer om et rekordsalg og en dansk landsholdsspiller",
-    "Lidl-chefer slår fast: - Mads P. er klassikerkaptajn",
-    "Seneste nyt fra dansk og international fodbold",
-    "EM i håndbold – dag 14",
-    "Finalisterne til Årets Sportsnavn er fundet"
+    "Lidl-chefer slår hierarkiet fast efter opsigtsvækkende interview"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 50,
+   "kept": 58,
    "skipped": [
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
-    "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
-    "Crystal Palace face 'difficult' task to keep Tyrick Mitchell - Sources",
+    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac",
+    "Chris Richards will have the elite queuing up, his Crystal Palace data is outstanding",
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
-    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac"
+    "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
+    "Fan Focus: Does Crystal Palace fan Luke feel like they missed out on Malick Fofana?"
    ]
   },
   {
@@ -130,8 +130,8 @@
     "Advarer Manchester United: –⁠ De er i nedrykkskamp",
     "Vill Chelsea-vending etter kriseperiode – slo Crystal Palace etter to overtidsmål",
     "Crystal Palace U21 vs Burnley U21 Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
-    "(+) 12 på rad for Pochettino?",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
+    "(+) 12 på rad for Pochettino?",
     "Alisson åpner opp om fremtiden"
    ]
   },
@@ -846,6 +846,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Crystal Palace close to triggering £25m Dario Osorio transfer clause",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOODlNLUc0dE0tX3IwV1F6cUZmelpiaV9hSWVJTGhHd3otbURRM2Z3M1FHNUpCd0N1dDhuUFowZV9RdzBKYnkyWnp2dTF3bmxlLXcyTjFweVpkYUZ3UnVaYkhqWEdIOE1DUjdrR21GaHVHcV9DajdVUXhoZ2Zhc1VrUkJaOXZoVGhPQXpv?oc=5",
+   "source": "Yahoo",
+   "summary": "",
+   "published": "2026-12-08T15:59:39Z",
+   "id": "dcfd1ff4e178b2",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:36:47Z"
   },
   {
    "title": "Man United not targeting Richarlison as Fulham, Crystal Palace and Sunderland show interest",
