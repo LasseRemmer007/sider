@@ -44,6 +44,11 @@ TEAMS = {
             gnews('(FCK OR "FC København") site:bold.dk when:14d', "en"),
             gnews('(FCK OR "FC København") (site:bt.dk OR site:ekstrabladet.dk OR site:tv2.dk OR site:dr.dk OR site:jyllands-posten.dk OR site:politiken.dk) when:14d', "en"),
             gnews('(FCK OR "FC København") site:fck.dk when:30d', "en"),
+            gnews('("FC København" OR FCK OR "FC Copenhagen") tipsbladet when:14d', "en"),
+            gnews('("FC Copenhagen" OR "FC København" OR FCK) "Fabrizio Romano" when:30d', "en"),
+            gnews('"FC Copenhagen" site:skysports.com when:30d', "en"),
+            "https://www.tipsbladet.dk/rss.xml",
+            "https://www.tipsbladet.dk/feed",
             gnews('"FC Copenhagen" (transfer OR signing OR bid OR loan OR deal OR contract) when:14d', "en"),
             "https://www.dr.dk/nyheder/service/feeds/sporten",
             "https://bold.dk/feed/rss.xml",
@@ -56,6 +61,9 @@ TEAMS = {
         "feeds": [
             gnews('"Crystal Palace" (transfer OR signing OR bid OR loan OR deal OR contract OR target OR fee) when:14d', "en"),
             gnews('"Crystal Palace" (transfer OR køb OR salg OR skifter OR kontrakt OR leje) when:14d', "da"),
+            gnews('"Crystal Palace" "Fabrizio Romano" when:14d', "en"),
+            gnews('"Crystal Palace" site:skysports.com when:14d', "en"),
+            "https://www.skysports.com/rss/11095",
             "https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml",
             "https://www.theguardian.com/football/crystalpalace/rss",
         ],
@@ -135,6 +143,8 @@ def parse_feed(raw, feed_url):
             desc = ""  # beskrivelsen er bare links
         elif "bbc" in host:
             source = "BBC Sport"
+        elif "skysports" in host:
+            source = "Sky Sports"
         elif "guardian" in host:
             source = "The Guardian"
         elif not source:
@@ -258,6 +268,8 @@ def main():
         if ts(it) < cutoff or not relevant(it["team"], it):
             continue
         it["tag"] = classify(it["title"])
+        if re.search(r"romano|here we go", it["title"] + " " + (it.get("summary") or "") + " " + it.get("source", ""), re.I):
+            it["romano"] = True
         items.append(it)
     items.sort(key=ts, reverse=True)
     items = items[:MAX_ITEMS]
