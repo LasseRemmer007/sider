@@ -44,6 +44,10 @@ TEAMS = {
             gnews('"FC Copenhagen" (transfer OR signing OR bid OR loan OR deal OR contract) when:14d', "en"),
             gnews('FCK when:7d', "da"),
             gnews('"FC København" when:7d', "da"),
+            "https://www.dr.dk/nyheder/service/feeds/sporten",
+            "https://feeds.tv2.dk/sport/rss",
+            "https://www.bold.dk/rss/",
+            "https://www.tipsbladet.dk/rss",
         ],
         "names": [r"\bFCK\b", r"FC København", r"FC Copenhagen", r"\bKøbenhavn", r"\bCopenhagen", r"Parken"],
     },
@@ -133,6 +137,8 @@ def parse_feed(raw, feed_url):
             source = "BBC Sport"
         elif "guardian" in host:
             source = "The Guardian"
+        elif not source:
+            source = {"www.dr.dk": "DR", "feeds.tv2.dk": "TV 2 Sport", "www.bold.dk": "bold.dk", "www.tipsbladet.dk": "Tipsbladet"}.get(host, host)
         if not title or not link:
             continue
         items.append({
@@ -219,6 +225,8 @@ def main():
                 continue
             for it in items:
                 if not relevant(key, it):
+                    if len(fs.setdefault("skipped", [])) < 6:
+                        fs["skipped"].append(it["title"][:120])
                     continue
                 fs["kept"] += 1
                 nt = norm_title(it["title"])
