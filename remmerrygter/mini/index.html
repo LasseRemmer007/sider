@@ -97,10 +97,17 @@ body.mini .empty{margin:14px 0;font-size:16px}
 #tiny{display:none}
 body.tiny #tv>*{display:none!important}
 body.tiny #tv{padding:0}
-body.tiny #tv>#tiny{display:flex!important}
-#tiny{align-items:center;gap:6px;height:100vh;min-height:30px;padding:0 8px;cursor:pointer;white-space:nowrap;font-size:17px;overflow:hidden}
-#tiny .mlogo{display:inline}
-#tiny .tt{flex:1;overflow:hidden;text-overflow:ellipsis;color:#bbb;font-size:15px}
+body.tiny #tv>#tiny{display:block!important}
+#tiny{padding:3px 8px;cursor:pointer;white-space:nowrap;font-size:15px;line-height:1.18;overflow:hidden}
+#tiny .l{display:flex;gap:6px;align-items:baseline;overflow:hidden}
+#tiny .mlogo{display:inline;font-size:15px}
+#tiny .mlogo span{padding:0 2px}
+#tiny .st{flex:1;color:var(--g)}
+#tiny .st.hot{color:var(--r)}
+#tiny .ck{color:#bbb}
+#tiny .tm{flex:none;width:3.6em}
+#tiny .tm.f{color:var(--c)}#tiny .tm.p{color:var(--r)}
+#tiny .tx{overflow:hidden;text-overflow:ellipsis;color:#ddd}
 #tiny .snd{color:var(--c);text-decoration:none}
 body.mini .mtools{display:inline-flex;gap:6px}
 .mtools{display:none}
@@ -120,7 +127,11 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
 </head>
 <body>
 <div id="tv">
-  <div id="tiny" title="Klik for at se rygterne"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="tt" id="tinyTxt">INTET NYT</span><a class="snd" id="snd2" href="#" title="Slå lyd til">🔇</a></div>
+  <div id="tiny" title="Klik for at se rygterne">
+    <div class="l"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="st" id="tinySt">INTET NYT</span><span class="ck" id="tinyCk"></span><a class="snd" id="snd2" href="#" title="Slå lyd til">🔇</a></div>
+    <div class="l"><span class="tm f">🦁 FCK</span><span class="tx" id="tinyF">…</span></div>
+    <div class="l"><span class="tm p">🦅 CPFC</span><span class="tx" id="tinyP">…</span></div>
+  </div>
   <div class="row hdr"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="p">P311</span><span class="p2">RYGTE-TV</span><span class="sp" id="ticker">REMMER RYGTER</span><span class="clk" id="clk">--:--:--</span><span class="mtools"><a href="#" id="snd" title="Slå lyd til">🔇</a><a href="#" id="small" title="Gør vinduet lille">▁</a></span><a class="mbig" href="./" target="_blank" rel="noopener" title="Åbn den store udgave">⤢</a></div>
   <div class="logo">
     <h1><span class="a">REMMER</span><span class="b">RYGTER</span></h1>
@@ -285,7 +296,7 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
     toast(p === 'granted' ? 'BESKEDER SLÅET TIL' : 'BESKEDER BLEV AFVIST');
   };
 
-  setInterval(() => { const d = new Date(); $('#clk').textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; }, 1000);
+  setInterval(() => { const d = new Date(); $('#clk').textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; if ($('#tinyCk')) $('#tinyCk').textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}`; }, 1000);
   setInterval(() => load(false), 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
@@ -329,7 +340,7 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
   });
   // ---- Mini: lille når der er stille, stor + lyd når der er nyt ----
   const isMini = document.body.classList.contains('mini');
-  const BIG = { w: 380, h: 620 }, SMALL = { w: 320, h: 34 };
+  const BIG = { w: 380, h: 620 }, SMALL = { w: 340, h: 62 };
   let unread = 0, actx = null, idleT = null;
   function fit(sz) {
     try {
@@ -354,40 +365,85 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
   function armIdle() { clearTimeout(idleT); idleT = setTimeout(() => { if (!document.body.matches(':hover')) shrink(); else armIdle(); }, 3 * 60 * 1000); }
   function tinyText() {
     if (!isMini || !data) return;
-    const last = data.items[0];
-    const d = new Date(data.updated);
-    $('#tinyTxt').textContent = unread ? unread + ' NYE!' : 'INTET NYT · ' + (last ? TEAMS[last.team] + ': ' + last.title : '');
+    const f = data.items.find(i => i.team === 'fck'), p = data.items.find(i => i.team === 'palace');
+    const st = $('#tinySt');
+    st.textContent = unread ? unread + ' NYE!' : 'INTET NYT'; st.classList.toggle('hot', !!unread);
+    const c = new Date(); $('#tinyCk').textContent = pad(c.getHours()) + ':' + pad(c.getMinutes());
+    $('#tinyF').textContent = f ? f.title : '–';
+    $('#tinyP').textContent = p ? p.title : '–';
   }
-  function sound() {
-    if (!actx) return;
-    const t0 = actx.currentTime;
-    [[660, 0], [880, .14], [1320, .28]].forEach(([f, dt]) => {
-      const o = actx.createOscillator(), g = actx.createGain();
-      o.type = 'square'; o.frequency.value = f;
-      g.gain.setValueAtTime(.0001, t0 + dt); g.gain.exponentialRampToValueAtTime(.18, t0 + dt + .01); g.gain.exponentialRampToValueAtTime(.0001, t0 + dt + .13);
-      o.connect(g).connect(actx.destination); o.start(t0 + dt); o.stop(t0 + dt + .14);
+  // Syntetiseret tilskuerlyd: brøl + klap (FCK) eller brøl + horn (Palace). Ingen optagelser.
+  let noiseBuf = null;
+  function noise() {
+    if (!noiseBuf) {
+      noiseBuf = actx.createBuffer(1, actx.sampleRate * 3, actx.sampleRate);
+      const d = noiseBuf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+    }
+    const n = actx.createBufferSource(); n.buffer = noiseBuf; n.loop = true; return n;
+  }
+  function roar(t0, dur, vol) {
+    const out = actx.createGain(); out.connect(actx.destination);
+    out.gain.setValueAtTime(.0001, t0);
+    out.gain.exponentialRampToValueAtTime(vol, t0 + .45);
+    out.gain.setValueAtTime(vol, t0 + dur - .9);
+    out.gain.exponentialRampToValueAtTime(.0001, t0 + dur);
+    // tre "stemmegrupper" der svæver lidt i tonehøjde
+    [[420, .9], [950, 1.4], [2100, 2.2]].forEach(([fq, q], k) => {
+      const n = noise(), bp = actx.createBiquadFilter(), g = actx.createGain(), lfo = actx.createOscillator(), lg = actx.createGain();
+      bp.type = 'bandpass'; bp.frequency.value = fq; bp.Q.value = q;
+      lfo.frequency.value = 3 + k * 1.7; lg.gain.value = fq * .12; lfo.connect(lg).connect(bp.frequency);
+      g.gain.value = [1, .7, .35][k];
+      n.connect(bp).connect(g).connect(out);
+      n.start(t0, Math.random() * 2); n.stop(t0 + dur); lfo.start(t0); lfo.stop(t0 + dur);
     });
+  }
+  function clap(t, vol) {
+    for (let k = 0; k < 3; k++) {          // et klap = tre små bursts
+      const n = noise(), hp = actx.createBiquadFilter(), bp = actx.createBiquadFilter(), g = actx.createGain(), tt = t + k * .012;
+      hp.type = 'highpass'; hp.frequency.value = 900; bp.type = 'bandpass'; bp.frequency.value = 1600; bp.Q.value = .8;
+      g.gain.setValueAtTime(vol, tt); g.gain.exponentialRampToValueAtTime(.0001, tt + (k === 2 ? .12 : .02));
+      n.connect(hp).connect(bp).connect(g).connect(actx.destination); n.start(tt, Math.random()); n.stop(tt + .15);
+    }
+  }
+  function horn(t, len, vol) {
+    const g = actx.createGain(), lp = actx.createBiquadFilter();
+    lp.type = 'lowpass'; lp.frequency.value = 1400; g.connect(actx.destination); lp.connect(g);
+    g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + .03); g.gain.setValueAtTime(vol, t + len - .05); g.gain.exponentialRampToValueAtTime(.0001, t + len);
+    [233, 236.5, 466].forEach(f => { const o = actx.createOscillator(); o.type = 'sawtooth'; o.frequency.value = f; o.connect(lp); o.start(t); o.stop(t + len); });
+  }
+  function sound(team) {
+    if (!actx) return;
+    const t0 = actx.currentTime + .05;
+    roar(t0, 3.2, .7);
+    if (team === 'palace') {
+      [[0, .22], [.32, .22], [.64, .9]].forEach(([dt, l]) => horn(t0 + .5 + dt, l, .17));
+    } else {
+      // "klap-klap · klap-klap-klap"
+      [0, .28, .75, .95, 1.15].forEach(dt => clap(t0 + .5 + dt, 1.2));
+    }
   }
   function unlockSound(beep) {
     try {
       actx = actx || new (window.AudioContext || window.webkitAudioContext)();
-      actx.resume().then(() => { if (actx.state === 'running') { $('#snd').textContent = $('#snd2').textContent = '🔊'; if (beep) sound(); } });
+      actx.resume().then(() => { if (actx.state === 'running') { $('#snd').textContent = $('#snd2').textContent = '🔊'; if (beep) sound(beep === 'palace' ? 'palace' : 'fck'); } });
     } catch (e) {}
   }
   function onFresh(list) {
     unread += list.length;
-    sound(); expand(true); tinyText();
+    sound(list.some(i => i.team === 'fck') ? 'fck' : 'palace'); expand(true); tinyText();
   }
   if (isMini) {
     // prøv at tænde lyden med det samme (virker i installerede apps), ellers ved første klik
     unlockSound(false);
     addEventListener('pointerdown', () => unlockSound(false), { once: true });
-    $('#snd').onclick = $('#snd2').onclick = e => { e.preventDefault(); e.stopPropagation(); unlockSound(true); };
+    let tog = 'palace';
+    $('#snd').onclick = $('#snd2').onclick = e => { e.preventDefault(); e.stopPropagation(); tog = tog === 'fck' ? 'palace' : 'fck'; unlockSound(tog); };
     $('#small').onclick = e => { e.preventDefault(); shrink(); };
     $('#tiny').onclick = () => { unread = 0; expand(false); };
     document.addEventListener('mouseenter', armIdle);
   }
-  window.__RR = { fakeNews() { const i = { id: 'test' + Date.now(), team: 'fck', tag: 'rygte', title: 'TEST: FCK jagter ny angriber', source: 'REMMER RYGTER', link: './', published: new Date().toISOString(), firstSeen: '9999' }; data.items.unshift(i); knownIds.add(i.id); render(); onFresh([i]); }, shrink, expand };
+  window.__RR = { fakeNews() { const i = { id: 'test' + Date.now(), team: 'fck', tag: 'rygte', title: 'TEST: FCK jagter ny angriber', source: 'REMMER RYGTER', link: './', published: new Date().toISOString(), firstSeen: '9999' }; data.items.unshift(i); knownIds.add(i.id); render(); onFresh([i]); }, shrink, expand,
+    async render(team) { const real = actx; actx = new OfflineAudioContext(1, 44100 * 4, 44100); noiseBuf = null; sound(team); const buf = await actx.startRendering(); actx = real; noiseBuf = null; const d = buf.getChannelData(0); let pk = 0; for (const v of d) pk = Math.max(pk, Math.abs(v)); const a = new Int16Array(d.length); for (let i = 0; i < d.length; i++) a[i] = Math.max(-1, Math.min(1, d[i])) * 32767; let bin = ''; const u = new Uint8Array(a.buffer); for (let i = 0; i < u.length; i++) bin += String.fromCharCode(u[i]); return { pk, b64: btoa(bin) }; } };
   render(); load(true);
 })();
 </script>
