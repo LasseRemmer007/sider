@@ -42,6 +42,8 @@ TEAMS = {
             gnews('"FC København" (transfer OR køb OR salg OR skifter OR kontrakt OR leje OR rygte OR interesse OR bud OR henter OR sælger) when:14d', "da"),
             gnews('FCK (transfer OR køber OR sælger OR skifter OR kontrakt OR lejeaftale OR rygter OR henter) when:14d', "da"),
             gnews('"FC Copenhagen" (transfer OR signing OR bid OR loan OR deal OR contract) when:14d', "en"),
+            gnews('FCK when:7d', "da"),
+            gnews('"FC København" when:7d', "da"),
         ],
         "names": [r"\bFCK\b", r"FC København", r"FC Copenhagen", r"\bKøbenhavn", r"\bCopenhagen", r"Parken"],
     },
@@ -59,9 +61,9 @@ TEAMS = {
 
 TRANSFER = re.compile(
     r"transfer|skift|\bkøb(?!enhavn)|\bsolgt|\bsalg|\bsælg|kontrakt|\blej|rygte|\bhent|interesse|\bbud\b|underskr|forlæng|"
-    r"afløser|prøvetræn|tilbud|vinduet|klubskifte|millioner|"
+    r"afløser|prøvetræn|tilbud|vinduet|klubskifte|millioner|jagt|på vej|farvel|frikøb|prisskilt|clause|\bpay|price|valued|-rated|discount|indkøb|afgiv|udlej|ny mand|vil have|ankom|"
     r"\bsign|\bdeal|\bbid\b|\bloan|\bfee\b|target|contract|\bmove\b|\bagree|interest|linked|swoop|rumou?r|medical|"
-    r"window|\boffer|\btalks\b|pursu|chase|approach|\bexit|depart|\bsell|\bsale\b|\bbuy|extension|scout|£|€|\d+m\b|"
+    r"window|\boffer|\btalks\b|pursu|chase|approach|\bexit|depart|\bsell|\bsale\b|\bbuy|extension|scout|"
     r"here we go|wanted|race for|in for|close in|nears?\b|set to join|joins?\b|leaves?\b",
     re.I,
 )
@@ -71,6 +73,14 @@ OFFICIAL = re.compile(
     re.I,
 )
 RUMOUR = re.compile(r"rygte|interesse|\bbud\b|forhandl|ønske|kig|rumou?r|linked|target|interest|talks|eye|monitor|consider|\bbid\b|race for|weigh", re.I)
+
+# støj: kampreferater, billetter, byggeri m.m.
+NOISE = re.compile(
+    r"housing|affordable|construction|ticket|billet|\bwomen|kvinde|\bu1[789]\b|\bu2[13]\b|player ratings|spillerkarakter|"
+    r"highlights|live:|\blive\b blog|preview|predicted line|prediction|odds|betting|signs of life|vejret|"
+    r"carabao cup quarter|kamprapport|match report",
+    re.I,
+)
 
 UA = "Mozilla/5.0 (compatible; RemmerRygter/1.0; +" + PAGE_URL + ")"
 
@@ -135,6 +145,12 @@ def parse_feed(raw, feed_url):
     return items
 
 
+def relevant(team_key, it):
+    names = re.compile("|".join(TEAMS[team_key]["names"]), re.I)
+    text = it["title"] + " " + (it.get("summary") or "")
+    return bool(names.search(text) and TRANSFER.search(text) and not NOISE.search(it["title"]))
+
+
 def classify(text):
     if OFFICIAL.search(text):
         return "officielt"
@@ -188,7 +204,6 @@ def main():
     fresh = []
     status = {}
     for key, team in TEAMS.items():
-        names = re.compile("|".join(team["names"]), re.I)
         got = 0
         for url in team["feeds"]:
             try:
@@ -198,8 +213,7 @@ def main():
                 print(f"[{key}] feed fejlede: {url[:90]} -> {e}", file=sys.stderr)
                 continue
             for it in items:
-                text = it["title"] + " " + it["summary"]
-                if not names.search(text) or not TRANSFER.search(text):
+                if not relevant(key, it):
                     continue
                 nt = norm_title(it["title"])
                 if (key, nt) in known_titles:
@@ -207,7 +221,7 @@ def main():
                 iid = hashlib.sha1((key + "|" + nt).encode("utf-8")).hexdigest()[:14]
                 if iid in known:
                     continue
-                it.update(id=iid, team=key, tag=classify(text), firstSeen=now_s)
+                it.update(id=iid, team=key, tag=classify(it["title"]), firstSeen=now_s)
                 if not it["published"]:
                     it["published"] = now_s
                 known[iid] = it
@@ -224,12 +238,19 @@ def main():
             return datetime.strptime(it["published"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).timestamp()
         except Exception:
             return now.timestamp()
-    items = [it for it in known.values() if ts(it) >= cutoff]
+    # gamle historier vurderes igen med de nuværende filtre
+    items = []
+    for it in known.values():
+        if ts(it) < cutoff or not relevant(it["team"], it):
+            continue
+        it["tag"] = classify(it["title"])
+        items.append(it)
     items.sort(key=ts, reverse=True)
     items = items[:MAX_ITEMS]
 
+    changed = bool(fresh) or len(items) != len(old.get("items", []))
     data = {
-        "updated": now_s if (fresh or first_run) else old.get("updated", now_s),
+        "updated": now_s if (changed or first_run) else old.get("updated", now_s),
         "teams": {k: {"name": v["name"]} for k, v in TEAMS.items()},
         "ntfyTopic": NTFY_TOPIC,
         "items": items,
