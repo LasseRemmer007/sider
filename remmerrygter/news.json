@@ -40,7 +40,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 28,
+   "fetched": 27,
    "kept": 1,
    "skipped": [
     "Beijmo: I'll struggle to sleep tonight",
@@ -57,12 +57,12 @@
    "fetched": 19,
    "kept": 3,
    "skipped": [
-    "Gabriel Pereira",
-    "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
-    "‘Enormous’ transfer battle brewing for 23-goal Celtic target as prolific striker drops hint on January future",
     "The best and worst January transfer windows in Premier League history",
-    "Transfer rumour: Amar Memić from FC Viktoria Plzen to Manchester United"
+    "Jamie Webber: Thapelo Maseko Told Me He Wanted Europe Before Sundowns Move",
+    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha",
+    "Bregenz - Liefering 1-5",
+    "Rosenborg's Amin Chiakha draws Chelsea and Celtic interest as GM says \"interest is enormous\""
    ]
   },
   {
@@ -108,31 +108,17 @@
    ]
   },
   {
-   "team": "fck",
-   "url": "https://ekstrabladet.dk/rssfeed/sport/",
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 404: Unknown Error"
-  },
-  {
-   "team": "fck",
-   "url": "https://ekstrabladet.dk/rssfeed/sport/fodbold/",
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 404: Unknown Error"
-  },
-  {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 51,
+   "kept": 50,
    "skipped": [
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
     "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
-    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
     "Crystal Palace face 'difficult' task to keep Tyrick Mitchell - Sources",
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Mauricio Pochettino points finger at Man Utd stars and reveals January transfer talks"
+    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
+    "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac"
    ]
   },
   {
