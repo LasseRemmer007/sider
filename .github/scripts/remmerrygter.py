@@ -39,15 +39,13 @@ TEAMS = {
     "fck": {
         "name": "FC København",
         "feeds": [
-            gnews('"FC København" (transfer OR køb OR salg OR skifter OR kontrakt OR leje OR rygte OR interesse OR bud OR henter OR sælger) when:14d', "da"),
-            gnews('FCK (transfer OR køber OR sælger OR skifter OR kontrakt OR lejeaftale OR rygter OR henter) when:14d', "da"),
+            # Google News har ingen dansk udgave, så danske medier hentes via site:-søgning
+            gnews('(FCK OR "FC København") site:tipsbladet.dk when:14d', "en"),
+            gnews('(FCK OR "FC København") site:bold.dk when:14d', "en"),
+            gnews('(FCK OR "FC København") (site:bt.dk OR site:ekstrabladet.dk OR site:tv2.dk OR site:dr.dk OR site:jyllands-posten.dk OR site:politiken.dk) when:14d', "en"),
+            gnews('(FCK OR "FC København") site:fck.dk when:30d', "en"),
             gnews('"FC Copenhagen" (transfer OR signing OR bid OR loan OR deal OR contract) when:14d', "en"),
-            gnews('FCK when:7d', "da"),
-            gnews('"FC København" when:7d', "da"),
             "https://www.dr.dk/nyheder/service/feeds/sporten",
-            "https://feeds.tv2.dk/sport/rss",
-            "https://www.bold.dk/rss/",
-            "https://www.tipsbladet.dk/rss",
         ],
         "names": [r"\bFCK\b", r"FC København", r"FC Copenhagen", r"\bKøbenhavn", r"\bCopenhagen", r"Parken"],
     },
@@ -82,7 +80,7 @@ RUMOUR = re.compile(r"rygte|interesse|\bbud\b|forhandl|ønske|kig|rumou?r|linked
 NOISE = re.compile(
     r"housing|affordable|construction|ticket|billet|\bwomen|kvinde|\bu1[789]\b|\bu2[13]\b|player ratings|spillerkarakter|"
     r"highlights|live:|\blive\b blog|preview|predicted line|prediction|odds|betting|signs of life|vejret|"
-    r"carabao cup quarter|kamprapport|match report",
+    r"carabao cup quarter|kamprapport|match report|tabel|statisti|prediks|livestream|lagoppstilling|holdopstilling|resultat",
     re.I,
 )
 
