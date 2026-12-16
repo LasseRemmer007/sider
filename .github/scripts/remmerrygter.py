@@ -203,18 +203,24 @@ def main():
 
     fresh = []
     status = {}
+    feed_status = []
     for key, team in TEAMS.items():
         got = 0
         for url in team["feeds"]:
+            fs = {"team": key, "url": url, "fetched": 0, "kept": 0}
+            feed_status.append(fs)
             try:
                 raw = fetch(url)
                 items = parse_feed(raw, url)
+                fs["fetched"] = len(items)
             except Exception as e:
                 print(f"[{key}] feed fejlede: {url[:90]} -> {e}", file=sys.stderr)
+                fs["error"] = str(e)[:200]
                 continue
             for it in items:
                 if not relevant(key, it):
                     continue
+                fs["kept"] += 1
                 nt = norm_title(it["title"])
                 if (key, nt) in known_titles:
                     continue
@@ -253,6 +259,7 @@ def main():
         "updated": now_s if (changed or first_run) else old.get("updated", now_s),
         "teams": {k: {"name": v["name"]} for k, v in TEAMS.items()},
         "ntfyTopic": NTFY_TOPIC,
+        "feeds": feed_status,
         "items": items,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
