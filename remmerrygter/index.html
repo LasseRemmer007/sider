@@ -72,7 +72,7 @@ input[type=search]::placeholder{color:#666}
 /* MINI: til et lille vindue i hjørnet */
 body.mini{font-size:17px;line-height:1.08}
 body.mini #tv{padding:4px 8px 10px}
-body.mini .logo,body.mini .bar,body.mini #notif,body.mini .ftr,body.mini .foot,body.mini .hdr .p,body.mini .hdr .p2,body.mini .corner,body.mini .it .sum{display:none}
+body.mini .pinbtn,body.mini .logo,body.mini .bar,body.mini #notif,body.mini .ftr,body.mini .foot,body.mini .hdr .p,body.mini .hdr .p2,body.mini .corner,body.mini .it .sum{display:none}
 body.mini .mlogo{display:inline;font-size:19px}
 body.mini .mlogo .a{background:var(--w);color:var(--b);padding:0 3px}
 body.mini .mlogo .b{background:var(--r);color:var(--w);padding:0 3px}
@@ -116,7 +116,8 @@ body.mini .empty{margin:14px 0;font-size:16px}
     <button class="k yel on" data-team="all">ALLE</button>
     <button class="k cya" data-team="fck">FCK</button>
     <button class="k red" data-team="palace">PALACE</button>
-    <button class="k cya act corner" id="corner" title="Åbn et lille vindue, der ligger øverst i hjørnet">📌 MINI-VINDUE</button>
+    <button class="k cya act corner" id="corner" title="Åbn et lille vindue for sig selv, der bliver ved, når du lukker denne fane">▣ MINI-VINDUE</button>
+    <button class="k cya act pinbtn" id="pin" title="Svævende vindue, der altid ligger øverst. Lukker, hvis du lukker denne fane">📌 ØVERST</button>
   </div>
   <div class="ctl" id="tagBtns">
     <button class="k grn on" data-tag="all">ALT</button>
@@ -265,24 +266,32 @@ body.mini .empty{margin:14px 0;font-size:16px}
   document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
   const MINI_URL = location.pathname + '?mini=1';
-  $('#corner').onclick = async () => {
-    const w = 380, h = 620;
-    if ('documentPictureInPicture' in window) {
-      try {
-        const pip = await documentPictureInPicture.requestWindow({ width: w, height: h });
-        pip.document.title = 'REMMER RYGTER';
-        pip.document.body.style.cssText = 'margin:0;background:#000;overflow:hidden';
-        const f = pip.document.createElement('iframe');
-        f.src = MINI_URL; f.style.cssText = 'border:0;width:100vw;height:100vh;display:block;background:#000';
-        pip.document.body.append(f);
-        toast('MINI-VINDUET LIGGER ØVERST · TRÆK DET HEN I HJØRNET');
-        return;
-      } catch (e) {}
-    }
-    const left = (screen.availLeft || 0) + screen.availWidth - w - 16, top = (screen.availTop || 0) + 40;
-    const win = window.open(MINI_URL, 'remmerrygter-mini', `popup=yes,width=${w},height=${h},left=${left},top=${top}`);
+  const W = 380, H = 620;
+  // Selvstændigt vindue: lever videre, selvom denne fane lukkes
+  $('#corner').onclick = () => {
+    const left = (screen.availLeft || 0) + screen.availWidth - W - 16, top = (screen.availTop || 0) + 40;
+    const win = window.open(MINI_URL, 'remmerrygter-mini', `popup=yes,width=${W},height=${H},left=${left},top=${top}`);
     if (!win) location.href = MINI_URL;
   };
+  // Altid øverst (Chrome Picture-in-Picture): hører til fanen, der åbnede det
+  $('#pin').onclick = async () => {
+    if (!('documentPictureInPicture' in window)) { toast('KUN I CHROME · BRUG MINI-VINDUE'); return; }
+    try {
+      const pip = await documentPictureInPicture.requestWindow({ width: W, height: H });
+      pip.document.title = 'REMMER RYGTER';
+      pip.document.body.style.cssText = 'margin:0;background:#000;overflow:hidden';
+      const f = pip.document.createElement('iframe');
+      f.src = MINI_URL; f.style.cssText = 'border:0;width:100vw;height:100vh;display:block;background:#000';
+      pip.document.body.append(f);
+      toast(document.body.classList.contains('mini') ? 'LIGGER ØVERST · LAD DETTE VINDUE STÅ' : 'LIGGER ØVERST · LUK IKKE DENNE FANE');
+    } catch (e) { toast('KUNNE IKKE ÅBNE'); }
+  };
+  // I mini-vinduet: vis knappen til "altid øverst", hvis vinduet ikke selv er et PiP-vindue
+  if (document.body.classList.contains('mini') && window.top === window && 'documentPictureInPicture' in window) {
+    const b = document.createElement('a'); b.textContent = '📌'; b.title = 'Læg dette vindue øverst'; b.className = 'mbig'; b.href = '#';
+    b.onclick = e => { e.preventDefault(); $('#pin').onclick(); };
+    $('.hdr').append(b);
+  }
   render(); load(true);
 })();
 </script>
