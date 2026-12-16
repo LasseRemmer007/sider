@@ -48,8 +48,6 @@ TEAMS = {
             "https://www.dr.dk/nyheder/service/feeds/sporten",
             "https://bold.dk/feed/rss.xml",
             "https://feeds.services.tv2.dk/api/feeds/sport/rss",
-            "https://ekstrabladet.dk/rssfeed/sport/",
-            "https://ekstrabladet.dk/rssfeed/sport/fodbold/",
         ],
         "names": [r"\bFCK\b", r"FC København", r"FC Copenhagen", r"\bKøbenhavn", r"\bCopenhagen", r"Parken"],
     },
