@@ -2,12 +2,13 @@
 <html lang="da">
 <head>
 <meta charset="utf-8">
+<script>if (/\/mini\/$/.test(location.pathname)) document.write('<base href="../">');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>REMMER RYGTER – transferbørsen for FCK og Palace</title>
 <meta name="description" content="Transferrygter og -nyheder om FC København og Crystal Palace, opdateret hele dagen.">
 <meta name="theme-color" content="#000000">
 <link rel="manifest" href="manifest.webmanifest" id="mf">
-<script>if (new URLSearchParams(location.search).has("mini")) document.getElementById("mf").href = "mini.webmanifest";</script>
+<script>if (/\/mini\/$/.test(location.pathname) || new URLSearchParams(location.search).has("mini")) document.getElementById("mf").href = "mini.webmanifest";</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -153,6 +154,7 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
       <li>Færdig. Telefonen bipper, når der dukker noget op om FCK eller Palace.</li>
     </ol>
     <p><a class="k yel" id="openNtfy" href="#" target="_blank" rel="noopener" style="text-decoration:none">ÅBN I NTFY</a> <button class="k grn" id="browserNotif">BESKED I BROWSEREN</button></p>
+    <p><b>Mini-app til computeren:</b> <a href="mini/" target="_blank" rel="noopener">åbn mini-udgaven i en ny fane</a> og tryk på ⬇APP øverst eller på installér-ikonet i adresselinjen. Så får du "Rygter Mini" som sin egen app.</p>
     <p style="color:var(--dim);font-size:19px">Browserbeskeder virker kun, mens siden er åben (fx som app på hjemmeskærmen). ntfy virker altid.</p>
   </div>
 
@@ -167,7 +169,7 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
 <div id="toast"></div>
 <script>
 (() => {
-  if (new URLSearchParams(location.search).has('mini')) document.body.classList.add('mini');
+  if (/\/mini\/$/.test(location.pathname) || new URLSearchParams(location.search).has('mini')) document.body.classList.add('mini');
   const TEAMS = { fck: 'FCK', palace: 'PALACE' };
   const TAGTXT = { officielt: 'OFFICIELT', rygte: 'RYGTE', nyhed: 'NYHED' };
   const LS = 'remmerrygter.v1';
@@ -287,7 +289,7 @@ body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
   setInterval(() => load(false), 60 * 1000);
   document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
-  const MINI_URL = location.pathname + '?mini=1';
+  const MINI_URL = new URL('mini/', document.baseURI).href;
   const W = 380, H = 620;
   // Selvstændigt vindue: lever videre, selvom denne fane lukkes
   $('#corner').onclick = () => {

@@ -2,8 +2,8 @@
   "name": "REMMER RYGTER MINI",
   "short_name": "Rygter Mini",
   "description": "Transferrygter om FC København og Crystal Palace",
-  "start_url": "./?mini=1",
-  "scope": "./",
+  "start_url": "./mini/",
+  "scope": "./mini/",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
@@ -26,5 +26,5 @@
       "type": "image/svg+xml"
     }
   ],
-  "id": "./?mini=1"
+  "id": "./mini/"
 }

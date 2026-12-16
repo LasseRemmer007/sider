@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<script>if (/\/mini\/$/.test(location.pathname)) document.write('<base href="../">');</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>REMMER RYGTER – transferbørsen for FCK og Palace</title>
+<meta name="description" content="Transferrygter og -nyheder om FC København og Crystal Palace, opdateret hele dagen.">
+<meta name="theme-color" content="#000000">
+<link rel="manifest" href="manifest.webmanifest" id="mf">
+<script>if (/\/mini\/$/.test(location.pathname) || new URLSearchParams(location.search).has("mini")) document.getElementById("mf").href = "mini.webmanifest";</script>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Remmer Rygter">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{--k:#000;--w:#fff;--y:#ffffff;--c:#00f0ff;--g:#00e53a;--r:#ff2b2b;--b:#1e3cff;--m:#ff3cf0;--dim:#9a9a9a}
+*{box-sizing:border-box}
+html,body{margin:0;background:#000;color:var(--w)}
+body{font-family:'VT323',ui-monospace,Menlo,Consolas,monospace;font-size:22px;line-height:1.12;-webkit-text-size-adjust:100%;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#tv{max-width:780px;margin:0 auto;padding:10px 12px 40px;position:relative}
+#tv::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(rgba(0,0,0,0) 0 2px,rgba(0,0,0,.22) 2px 3px);z-index:9}
+a{color:inherit}
+.row{display:flex;gap:10px;align-items:baseline;white-space:nowrap}
+.hdr{color:var(--w)}
+.hdr .p{color:var(--y)}
+.hdr .sp{flex:1;overflow:hidden;text-overflow:ellipsis}
+.hdr .clk{color:var(--y)}
+.logo{margin:8px 0 2px;display:grid;grid-template-columns:1fr auto;align-items:end;gap:8px}
+.logo h1{margin:0;font-weight:normal;font-size:56px;line-height:.85;letter-spacing:2px;transform:scaleY(1.25);transform-origin:bottom left;padding-top:10px}
+.logo h1 .a{background:var(--w);color:var(--b);padding:0 8px}
+.logo h1 .b{background:var(--r);color:var(--w);padding:0 8px}
+.logo .tag{color:var(--c);text-align:right;font-size:20px}
+.bar{height:8px;margin:10px 0 8px;background:linear-gradient(90deg,var(--b) 0 25%,var(--w) 25% 50%,var(--r) 50% 75%,var(--b) 75%)}
+.sub{color:var(--g);margin:0 0 10px}
+.ctl{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.k{font:inherit;font-size:22px;border:0;padding:2px 10px;cursor:pointer;color:#000;background:var(--dim)}
+.k.on{outline:2px solid var(--w);outline-offset:-2px}
+.k.red{background:var(--r);color:#fff}.k.grn{background:var(--g)}.k.yel{background:var(--y)}.k.cya{background:var(--c)}.k.blu{background:var(--b);color:#fff}.k.mag{background:var(--m)}
+.k:not(.on){opacity:.55}
+.k.act{opacity:1}
+input[type=search]{font:inherit;font-size:22px;background:#000;color:var(--y);border:2px solid var(--dim);padding:1px 8px;flex:1;min-width:150px}
+input[type=search]::placeholder{color:#666}
+.day{margin:16px 0 4px;color:#000;background:var(--c);padding:0 8px;display:flex;justify-content:space-between}
+.it{display:grid;grid-template-columns:62px 1fr;gap:2px 10px;padding:7px 0;border-bottom:1px dotted #333}
+.it .t{color:var(--c)}
+.it .badge{font-size:18px;padding:0 4px;display:inline-block;margin-bottom:2px}
+.b-fck{background:var(--w);color:var(--b)}
+.b-palace{background:var(--r);color:#fff}
+.it a.h{text-decoration:none;color:var(--w);font-size:23px}
+.it a.h:hover{color:var(--y);text-decoration:underline}
+.it .meta{grid-column:2;color:var(--dim);font-size:19px}
+.it .meta .officielt{color:var(--g)}.it .meta .rygte{color:var(--m)}.it .meta .nyhed{color:var(--c)}
+.it .meta .new{background:var(--r);color:#fff;padding:0 4px;margin-right:4px}
+.it .sum{grid-column:2;color:#bbb;font-size:19px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.empty{color:var(--m);margin:30px 0;text-align:center}
+.box{border:2px solid var(--y);padding:8px 12px;margin:14px 0}
+.box h2{margin:0 0 6px;font-weight:normal;font-size:26px;color:var(--y)}
+.box p{margin:0 0 8px}
+.box ol{margin:0 0 8px;padding-left:24px}
+.box code{color:var(--c);word-break:break-all}
+.box .k{opacity:1;margin:2px 6px 2px 0}
+.ftr{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}
+.ftr button{font:inherit;font-size:20px;border:0;padding:3px 0;cursor:pointer;opacity:1}
+.foot{color:var(--dim);font-size:18px;margin-top:14px}
+.blink{animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--y);color:#000;padding:4px 14px;display:none;z-index:20}
+.mlogo,.mbig{display:none}
+.corner{margin-left:auto}
+/* MINI: til et lille vindue i hjørnet */
+body.mini{font-size:17px;line-height:1.08}
+body.mini #tv{padding:4px 8px 10px}
+body.mini .pinbtn,body.mini .logo,body.mini .bar,body.mini #notif,body.mini .ftr,body.mini .foot,body.mini .hdr .p,body.mini .hdr .p2,body.mini .corner,body.mini .it .sum{display:none}
+body.mini .mlogo{display:inline;font-size:19px}
+body.mini .mlogo .a{background:var(--w);color:var(--b);padding:0 3px}
+body.mini .mlogo .b{background:var(--r);color:var(--w);padding:0 3px}
+body.mini .mbig{display:inline;color:var(--c);text-decoration:none}
+body.mini .hdr{gap:6px}
+body.mini .hdr .sp{color:#bbb;font-size:15px}
+body.mini .hdr .clk{font-size:16px}
+body.mini .sub{font-size:15px;margin:3px 0 4px}
+body.mini .ctl{gap:4px;margin:3px 0}
+body.mini .k{font-size:16px;padding:0 6px}
+body.mini input[type=search]{font-size:16px;min-width:80px;padding:0 6px}
+body.mini .day{margin:8px 0 2px;font-size:15px}
+body.mini .it{grid-template-columns:44px 1fr;gap:0 7px;padding:4px 0}
+body.mini .it .badge{font-size:14px;padding:0 3px}
+body.mini .it .t{font-size:15px}
+body.mini .it a.h{font-size:17px}
+body.mini .it .meta{font-size:14px}
+body.mini .empty{margin:14px 0;font-size:16px}
+/* TINY: mini-vinduet når der er stille */
+#tiny{display:none}
+body.tiny #tv>*{display:none!important}
+body.tiny #tv{padding:0}
+body.tiny #tv>#tiny{display:flex!important}
+#tiny{align-items:center;gap:6px;height:100vh;min-height:30px;padding:0 8px;cursor:pointer;white-space:nowrap;font-size:17px;overflow:hidden}
+#tiny .mlogo{display:inline}
+#tiny .tt{flex:1;overflow:hidden;text-overflow:ellipsis;color:#bbb;font-size:15px}
+#tiny .snd{color:var(--c);text-decoration:none}
+body.mini .mtools{display:inline-flex;gap:6px}
+.mtools{display:none}
+.mtools a{color:var(--c);text-decoration:none}
+body.alert .hdr{background:var(--r);animation:fl .5s steps(2) 6}
+@keyframes fl{50%{background:var(--w);color:var(--b)}}
+@media (max-width:520px){
+  body{font-size:20px}
+  .logo{grid-template-columns:1fr}
+  .logo h1{font-size:40px}
+  .logo .tag{text-align:left}
+  .it{grid-template-columns:52px 1fr}
+  .it a.h{font-size:21px}
+  .hdr .p2{display:none}
+}
+</style>
+</head>
+<body>
+<div id="tv">
+  <div id="tiny" title="Klik for at se rygterne"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="tt" id="tinyTxt">INTET NYT</span><a class="snd" id="snd2" href="#" title="Slå lyd til">🔇</a></div>
+  <div class="row hdr"><span class="mlogo"><span class="a">REMMER</span><span class="b">RYGTER</span></span><span class="p">P311</span><span class="p2">RYGTE-TV</span><span class="sp" id="ticker">REMMER RYGTER</span><span class="clk" id="clk">--:--:--</span><span class="mtools"><a href="#" id="snd" title="Slå lyd til">🔇</a><a href="#" id="small" title="Gør vinduet lille">▁</a></span><a class="mbig" href="./" target="_blank" rel="noopener" title="Åbn den store udgave">⤢</a></div>
+  <div class="logo">
+    <h1><span class="a">REMMER</span><span class="b">RYGTER</span></h1>
+    <div class="tag">FCK 🦁 · 🦅 PALACE<br>TRANSFERBØRSEN</div>
+  </div>
+  <div class="bar"></div>
+  <p class="sub" id="status">Henter rygter fra hele verden<span class="blink">_</span></p>
+
+  <div class="ctl" id="teamBtns">
+    <button class="k yel on" data-team="all">ALLE</button>
+    <button class="k cya" data-team="fck">FCK</button>
+    <button class="k red" data-team="palace">PALACE</button>
+    <button class="k cya act corner" id="corner" title="Åbn et lille vindue for sig selv, der bliver ved, når du lukker denne fane">▣ MINI-VINDUE</button>
+    <button class="k cya act pinbtn" id="pin" title="Svævende vindue, der altid ligger øverst. Lukker, hvis du lukker denne fane">📌 ØVERST</button>
+  </div>
+  <div class="ctl" id="tagBtns">
+    <button class="k grn on" data-tag="all">ALT</button>
+    <button class="k mag" data-tag="rygte">RYGTER</button>
+    <button class="k grn" data-tag="officielt">OFFICIELT</button>
+    <input type="search" id="q" placeholder="Søg spiller…" autocomplete="off">
+  </div>
+
+  <div id="list"></div>
+
+  <div class="box" id="notif">
+    <h2>📣 FÅ BESKED PÅ TELEFONEN</h2>
+    <p>Nye historier bliver sendt som push-beskeder gennem den gratis app <b>ntfy</b>. Ingen konto, ingen reklamer.</p>
+    <ol>
+      <li>Hent ntfy: <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy" target="_blank" rel="noopener">Android</a> · <a href="https://apps.apple.com/app/ntfy/id1625396347" target="_blank" rel="noopener">iPhone</a></li>
+      <li>Tryk <b>+</b> i appen og abonnér på emnet:<br><code id="topic">…</code> <button class="k cya" id="copyTopic">KOPIÉR</button></li>
+      <li>Færdig. Telefonen bipper, når der dukker noget op om FCK eller Palace.</li>
+    </ol>
+    <p><a class="k yel" id="openNtfy" href="#" target="_blank" rel="noopener" style="text-decoration:none">ÅBN I NTFY</a> <button class="k grn" id="browserNotif">BESKED I BROWSEREN</button></p>
+    <p><b>Mini-app til computeren:</b> <a href="mini/" target="_blank" rel="noopener">åbn mini-udgaven i en ny fane</a> og tryk på ⬇APP øverst eller på installér-ikonet i adresselinjen. Så får du "Rygter Mini" som sin egen app.</p>
+    <p style="color:var(--dim);font-size:19px">Browserbeskeder virker kun, mens siden er åben (fx som app på hjemmeskærmen). ntfy virker altid.</p>
+  </div>
+
+  <div class="ftr">
+    <button class="k red act" data-team="fck">FCK</button>
+    <button class="k grn act" data-tag="officielt">OFFICIELT</button>
+    <button class="k yel act" id="ftrNotif">BESKEDER</button>
+    <button class="k cya act" id="ftrTop">TOP</button>
+  </div>
+  <p class="foot">Opdateres automatisk ca. hver 5. minut fra Google Nyheder, BBC Sport og The Guardian. Rygter er rygter: kilden står ved hver historie. Lavet til Lasse Remmer · <a href="/">alle sider</a></p>
+</div>
+<div id="toast"></div>
+<script>
+(() => {
+  if (/\/mini\/$/.test(location.pathname) || new URLSearchParams(location.search).has('mini')) document.body.classList.add('mini');
+  const TEAMS = { fck: 'FCK', palace: 'PALACE' };
+  const TAGTXT = { officielt: 'OFFICIELT', rygte: 'RYGTE', nyhed: 'NYHED' };
+  const LS = 'remmerrygter.v1';
+  const st = Object.assign({ team: 'all', tag: 'all', lastSeen: null }, JSON.parse(localStorage.getItem(LS) || '{}'));
+  const prevSeen = st.lastSeen;
+  let data = null, knownIds = null, q = '';
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const save = () => localStorage.setItem(LS, JSON.stringify({ team: st.team, tag: st.tag, lastSeen: st.lastSeen }));
+  const pad = n => String(n).padStart(2, '0');
+
+  function toast(t) { const el = $('#toast'); el.textContent = t; el.style.display = 'block'; clearTimeout(toast.h); toast.h = setTimeout(() => el.style.display = 'none', 2200); }
+
+  function dayLabel(d) {
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const x = new Date(d); x.setHours(0, 0, 0, 0);
+    const diff = Math.round((today - x) / 864e5);
+    if (diff === 0) return 'I DAG';
+    if (diff === 1) return 'I GÅR';
+    return x.toLocaleDateString('da-DK', { weekday: 'long', day: 'numeric', month: 'long' }).toUpperCase();
+  }
+  function ago(d) {
+    const m = Math.round((Date.now() - d) / 6e4);
+    if (m < 1) return 'lige nu';
+    if (m < 60) return m + ' min siden';
+    const h = Math.round(m / 60);
+    if (h < 24) return h + ' t siden';
+    const dd = Math.round(h / 24); return dd + (dd === 1 ? ' dag' : ' dage') + ' siden';
+  }
+
+  function render() {
+    document.querySelectorAll('#teamBtns .k').forEach(b => b.classList.toggle('on', b.dataset.team === st.team));
+    document.querySelectorAll('#tagBtns .k').forEach(b => b.classList.toggle('on', b.dataset.tag === st.tag));
+    const list = $('#list');
+    if (!data) return;
+    const qq = q.trim().toLowerCase();
+    const items = data.items.filter(it => (st.team === 'all' || it.team === st.team) && (st.tag === 'all' || it.tag === st.tag) && (!qq || (it.title + ' ' + it.source + ' ' + (it.summary || '')).toLowerCase().includes(qq)));
+    if (!items.length) { list.innerHTML = '<p class="empty">INGEN RYGTER LIGE NU · TRANSFERVINDUET SOVER</p>'; return; }
+    let html = '', lastDay = '', counts = {};
+    items.forEach(it => { const l = dayLabel(new Date(it.published)); counts[l] = (counts[l] || 0) + 1; });
+    for (const it of items.slice(0, 150)) {
+      const d = new Date(it.published);
+      const l = dayLabel(d);
+      if (l !== lastDay) { html += `<div class="day"><span>${esc(l)}</span><span>${counts[l]} ${counts[l] === 1 ? "HISTORIE" : "HISTORIER"}</span></div>`; lastDay = l; }
+      const isNew = prevSeen && it.firstSeen > prevSeen;
+      html += `<div class="it">
+        <div><span class="badge b-${it.team}">${TEAMS[it.team]}</span><br><span class="t">${pad(d.getHours())}:${pad(d.getMinutes())}</span></div>
+        <div><a class="h" href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+        <div class="meta">${isNew ? '<span class="new">NY</span>' : ''}<span class="${it.tag}">${TAGTXT[it.tag] || ''}</span> · ${esc(it.source)} · ${ago(d)}</div>
+        ${it.summary ? `<div class="sum">${esc(it.summary)}</div>` : ''}
+      </div>`;
+    }
+    list.innerHTML = html;
+  }
+
+  function setStatus() {
+    if (!data) return;
+    const n = data.items.length;
+    const fck = data.items.filter(i => i.team === 'fck').length;
+    const u = new Date(data.updated);
+    const newCount = prevSeen ? data.items.filter(i => i.firstSeen > prevSeen).length : 0;
+    $('#status').innerHTML = `${n} HISTORIER · FCK ${fck} · PALACE ${n - fck} · SENEST NYT ${ago(u).toUpperCase()}` + (newCount ? ` · <span style="color:var(--r)">${newCount} NYE SIDEN SIDST</span>` : '');
+    const top = data.items.slice(0, 6).map(i => TEAMS[i.team] + ': ' + i.title).join('  ···  ');
+    $('#ticker').textContent = top || 'REMMER RYGTER';
+  }
+
+  async function load(initial) {
+    try {
+      const r = await fetch('news.json?_=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) throw new Error(r.status);
+      const d = await r.json();
+      if (knownIds && 'Notification' in window && Notification.permission === 'granted') {
+        const fresh = d.items.filter(i => !knownIds.has(i.id)).slice(0, 5);
+        for (const i of fresh) {
+          try {
+            const reg = await navigator.serviceWorker?.getRegistration();
+            const opts = { body: i.title + ' (' + i.source + ')', icon: 'icon-192.png', tag: i.id, data: { url: i.link } };
+            if (reg) reg.showNotification((i.team === 'fck' ? '🦁 FCK' : '🦅 Palace') + ' · ' + (TAGTXT[i.tag] || ''), opts);
+            else new Notification((i.team === 'fck' ? '🦁 FCK' : '🦅 Palace'), opts);
+          } catch (e) {}
+        }
+      }
+      const freshAll = knownIds ? d.items.filter(i => !knownIds.has(i.id)) : [];
+      data = d;
+      knownIds = new Set(d.items.map(i => i.id));
+      if (freshAll.length) onFresh(freshAll);
+      if (initial && isMini) {
+        const backlog = prevSeen ? d.items.filter(i => i.firstSeen > prevSeen).length : 0;
+        backlog ? (unread = backlog, expand(false)) : shrink();
+      }
+      const topic = d.ntfyTopic || '';
+      $('#topic').textContent = topic || '(ikke sat op endnu)';
+      $('#openNtfy').href = topic ? 'https://ntfy.sh/' + topic : '#';
+      setStatus(); render(); tinyText();
+      if (initial) { st.lastSeen = new Date().toISOString().replace(/\.\d+Z$/, 'Z'); save(); }
+    } catch (e) {
+      if (!data) {
+        $('#status').textContent = 'INGEN FORBINDELSE TIL RYGTEBØRSEN · PRØVER IGEN';
+        $('#list').innerHTML = '<p class="empty">SIDE 311 IKKE FUNDET · VENT VENLIGST</p>';
+      }
+    }
+  }
+
+  document.querySelectorAll('[data-team]').forEach(b => b.onclick = () => { st.team = (b.closest('.ftr') && st.team === b.dataset.team) ? 'all' : b.dataset.team; save(); render(); scrollTo({ top: 0, behavior: 'smooth' }); });
+  document.querySelectorAll('[data-tag]').forEach(b => b.onclick = () => { st.tag = (b.closest('.ftr') && st.tag === b.dataset.tag) ? 'all' : b.dataset.tag; save(); render(); });
+  $('#q').oninput = e => { q = e.target.value; render(); };
+  $('#ftrTop').onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
+  $('#ftrNotif').onclick = () => $('#notif').scrollIntoView({ behavior: 'smooth' });
+  $('#copyTopic').onclick = async () => { try { await navigator.clipboard.writeText($('#topic').textContent); toast('EMNET ER KOPIERET'); } catch (e) { toast('KUNNE IKKE KOPIERE'); } };
+  $('#browserNotif').onclick = async () => {
+    if (!('Notification' in window)) { toast('BROWSEREN KAN IKKE VISE BESKEDER'); return; }
+    const p = await Notification.requestPermission();
+    toast(p === 'granted' ? 'BESKEDER SLÅET TIL' : 'BESKEDER BLEV AFVIST');
+  };
+
+  setInterval(() => { const d = new Date(); $('#clk').textContent = `${pad(d.getHours())}:${pad(d.getMinutes())}:${pad(d.getSeconds())}`; }, 1000);
+  setInterval(() => load(false), 60 * 1000);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  const MINI_URL = new URL('mini/', document.baseURI).href;
+  const W = 380, H = 620;
+  // Selvstændigt vindue: lever videre, selvom denne fane lukkes
+  $('#corner').onclick = () => {
+    const left = (screen.availLeft || 0) + screen.availWidth - W - 16, top = (screen.availTop || 0) + 40;
+    const win = window.open(MINI_URL, 'remmerrygter-mini', `popup=yes,width=${W},height=${H},left=${left},top=${top}`);
+    if (!win) location.href = MINI_URL;
+  };
+  // Altid øverst (Chrome Picture-in-Picture): hører til fanen, der åbnede det
+  $('#pin').onclick = async () => {
+    if (!('documentPictureInPicture' in window)) { toast('KUN I CHROME · BRUG MINI-VINDUE'); return; }
+    try {
+      const pip = await documentPictureInPicture.requestWindow({ width: W, height: H });
+      pip.document.title = 'REMMER RYGTER';
+      pip.document.body.style.cssText = 'margin:0;background:#000;overflow:hidden';
+      const f = pip.document.createElement('iframe');
+      f.src = MINI_URL; f.style.cssText = 'border:0;width:100vw;height:100vh;display:block;background:#000';
+      pip.document.body.append(f);
+      toast(document.body.classList.contains('mini') ? 'LIGGER ØVERST · LAD DETTE VINDUE STÅ' : 'LIGGER ØVERST · LUK IKKE DENNE FANE');
+    } catch (e) { toast('KUNNE IKKE ÅBNE'); }
+  };
+  // I mini-vinduet: vis knappen til "altid øverst", hvis vinduet ikke selv er et PiP-vindue
+  if (document.body.classList.contains('mini') && window.top === window && 'documentPictureInPicture' in window) {
+    const b = document.createElement('a'); b.textContent = '📌'; b.title = 'Læg dette vindue øverst'; b.className = 'mbig'; b.href = '#';
+    b.onclick = e => { e.preventDefault(); $('#pin').onclick(); };
+    $('.hdr').append(b);
+  }
+  // Installér som selvstændig app (Chrome): mini-vinduet får sin egen app i Dock
+  let installEvt = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); installEvt = e;
+    if ($('#inst')) return;
+    const b = document.createElement('a'); b.id = 'inst'; b.href = '#'; b.className = 'mbig';
+    b.style.display = 'inline'; b.textContent = document.body.classList.contains('mini') ? '⬇APP' : '⬇ INSTALLÉR APP';
+    b.title = 'Installér som app, så vinduet lever for sig selv';
+    b.onclick = async ev => { ev.preventDefault(); installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === 'accepted') { toast('INSTALLERET · FIND DEN I DOCK'); b.remove(); } };
+    $('.hdr').append(b);
+  });
+  // ---- Mini: lille når der er stille, stor + lyd når der er nyt ----
+  const isMini = document.body.classList.contains('mini');
+  const BIG = { w: 380, h: 620 }, SMALL = { w: 320, h: 34 };
+  let unread = 0, actx = null, idleT = null;
+  function fit(sz) {
+    try {
+      const extraW = outerWidth - innerWidth, extraH = outerHeight - innerHeight;
+      const right = screenX + outerWidth, top = screenY;
+      const w = sz.w + extraW, h = sz.h + extraH;
+      resizeTo(w, h); moveTo(right - w, top);
+    } catch (e) {}
+  }
+  function shrink() {
+    if (!isMini) return;
+    unread = 0; document.body.classList.add('tiny'); document.body.classList.remove('alert');
+    tinyText(); fit(SMALL);
+  }
+  function expand(alert) {
+    if (!isMini) return;
+    document.body.classList.remove('tiny'); fit(BIG);
+    if (alert) { document.body.classList.remove('alert'); void document.body.offsetWidth; document.body.classList.add('alert'); try { focus(); } catch (e) {} }
+    armIdle();
+  }
+  // gå tilbage til lille efter 3 min uden musen i vinduet
+  function armIdle() { clearTimeout(idleT); idleT = setTimeout(() => { if (!document.body.matches(':hover')) shrink(); else armIdle(); }, 3 * 60 * 1000); }
+  function tinyText() {
+    if (!isMini || !data) return;
+    const last = data.items[0];
+    const d = new Date(data.updated);
+    $('#tinyTxt').textContent = unread ? unread + ' NYE!' : 'INTET NYT · ' + (last ? TEAMS[last.team] + ': ' + last.title : '');
+  }
+  function sound() {
+    if (!actx) return;
+    const t0 = actx.currentTime;
+    [[660, 0], [880, .14], [1320, .28]].forEach(([f, dt]) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'square'; o.frequency.value = f;
+      g.gain.setValueAtTime(.0001, t0 + dt); g.gain.exponentialRampToValueAtTime(.18, t0 + dt + .01); g.gain.exponentialRampToValueAtTime(.0001, t0 + dt + .13);
+      o.connect(g).connect(actx.destination); o.start(t0 + dt); o.stop(t0 + dt + .14);
+    });
+  }
+  function unlockSound(beep) {
+    try {
+      actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+      actx.resume().then(() => { if (actx.state === 'running') { $('#snd').textContent = $('#snd2').textContent = '🔊'; if (beep) sound(); } });
+    } catch (e) {}
+  }
+  function onFresh(list) {
+    unread += list.length;
+    sound(); expand(true); tinyText();
+  }
+  if (isMini) {
+    // prøv at tænde lyden med det samme (virker i installerede apps), ellers ved første klik
+    unlockSound(false);
+    addEventListener('pointerdown', () => unlockSound(false), { once: true });
+    $('#snd').onclick = $('#snd2').onclick = e => { e.preventDefault(); e.stopPropagation(); unlockSound(true); };
+    $('#small').onclick = e => { e.preventDefault(); shrink(); };
+    $('#tiny').onclick = () => { unread = 0; expand(false); };
+    document.addEventListener('mouseenter', armIdle);
+  }
+  window.__RR = { fakeNews() { const i = { id: 'test' + Date.now(), team: 'fck', tag: 'rygte', title: 'TEST: FCK jagter ny angriber', source: 'REMMER RYGTER', link: './', published: new Date().toISOString(), firstSeen: '9999' }; data.items.unshift(i); knownIds.add(i.id); render(); onFresh([i]); }, shrink, expand };
+  render(); load(true);
+})();
+</script>
+</body>
+</html>
