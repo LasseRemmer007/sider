@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:06:58Z",
+ "updated": "2026-12-16T08:08:56Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -9,6 +9,62 @@
   }
  },
  "ntfyTopic": "remmerrygter-4bd080d0",
+ "feeds": [
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%22FC%20K%C3%B8benhavn%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%20OR%20rygte%20OR%20interesse%20OR%20bud%20OR%20henter%20OR%20s%C3%A6lger%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
+   "fetched": 9,
+   "kept": 0
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=FCK%20%28transfer%20OR%20k%C3%B8ber%20OR%20s%C3%A6lger%20OR%20skifter%20OR%20kontrakt%20OR%20lejeaftale%20OR%20rygter%20OR%20henter%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 19,
+   "kept": 3
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=FCK%20when%3A7d&hl=da&gl=DK&ceid=DK:da",
+   "fetched": 3,
+   "kept": 0
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%22FC%20K%C3%B8benhavn%22%20when%3A7d&hl=da&gl=DK&ceid=DK:da",
+   "fetched": 11,
+   "kept": 0
+  },
+  {
+   "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 100,
+   "kept": 58
+  },
+  {
+   "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
+   "fetched": 16,
+   "kept": 0
+  },
+  {
+   "team": "palace",
+   "url": "https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml",
+   "fetched": 15,
+   "kept": 1
+  },
+  {
+   "team": "palace",
+   "url": "https://www.theguardian.com/football/crystalpalace/rss",
+   "fetched": 20,
+   "kept": 3
+  }
+ ],
  "items": [
   {
    "title": "Six Manchester United January signings to weaken relegation rivals includes Crystal Palace double deal",
@@ -119,6 +175,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Sources: Crystal Palace ready to trigger Tyrick Mitchell clause",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWhTaThOVUF3UFoybW5OaTNmOVlFNS1uZmtLSVlzNTYxUEFhNTRaMHhfMnRzZ3phU2l6ZXZPWVdBV0pRNk9GM2k1U1ZPNjN2OWJvaDQ1TmZOMDBpQkJRNGV0b3c3YmFPYzNYanAzWnNZM2hlWThTNThDSXlmQWJOak9jVDZIUnUtdEFNcHpVWUpUSVAwVEdiNjMwZk5IdXpuejkzeGJzS0M0WWd3QjZFSjVJdTU3ZGFINHNVV3lWZkdna2s?oc=5",
+   "source": "Football Insider",
+   "summary": "",
+   "published": "2026-12-14T16:00:00Z",
+   "id": "be01f0f58e54bb",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:08:56Z"
   },
   {
    "title": "Thomas Frank issues Jean-Philippe Mateta January transfer update with Palace striker's deal up in summer",
@@ -526,6 +593,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Crystal Palace must trigger Dario Osorio clause, 9.06 and 2.83 stats show why",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeWFYVUtTcHloSndSdnRweE4wZk5XQWppUGQtTFd3MXBORWFuUFd5by1ZWDlvN1ZLQjF4YjJBWnJ6MjhNY2lIN3RIME1Nd1Y5a3d6WHNrQm50VGZvTVgyYklPWUFuQWRBWksyRU5RRVRlTGFWa29VT3NvVWJnLXhEOTZUOGljaC14ekFPYV9nNV9zRWJ3UnNieVdFaUlpdkI2TmtlODFlVlZqT1lrQVZFbm56OWpMNUFkZXYtWVZ0QXZHaVoyR0E?oc=5",
+   "source": "Football Insider",
+   "summary": "",
+   "published": "2026-12-09T08:00:00Z",
+   "id": "978e20d088e322",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T08:08:56Z"
   },
   {
    "title": "Crystal Palace lead chase for Botafogo's Danilo and Álvaro Montoro double deal",
