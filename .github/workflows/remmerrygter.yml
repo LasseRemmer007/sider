@@ -1,0 +1,43 @@
+name: REMMER RYGTER – hent transfernyheder
+
+on:
+  schedule:
+    - cron: "7,27,47 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/remmerrygter.py"
+      - ".github/workflows/remmerrygter.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: remmerrygter
+  cancel-in-progress: false
+
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hent nyheder og send notifikationer
+        env:
+          NTFY_TOPIC: remmerrygter-4bd080d0
+        run: python3 .github/scripts/remmerrygter.py
+      - name: Gem news.json
+        run: |
+          if git diff --quiet -- remmerrygter/news.json && git ls-files --error-unmatch remmerrygter/news.json >/dev/null 2>&1; then
+            echo "Ingen ændringer"; exit 0
+          fi
+          git config user.name "remmerrygter-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add remmerrygter/news.json
+          git commit -m "REMMER RYGTER: nye transferhistorier"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
