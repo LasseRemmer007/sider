@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:36:47Z",
+ "updated": "2026-12-16T12:05:16Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -29,18 +29,16 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Apolitiken.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 3,
+   "fetched": 1,
    "kept": 0,
    "skipped": [
-    "Mette Frederiksen mødes med Macron i dag",
-    "Vindmøllevinge knækkede på Vestas-mølle, og dele løsrev sig",
     "Here is the city’s best skating rink, according to the expert"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 27,
+   "fetched": 25,
    "kept": 1,
    "skipped": [
     "Beijmo: I'll struggle to sleep tonight",
@@ -53,16 +51,56 @@
   },
   {
    "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%28%22FC%20Copenhagen%22%20OR%20%22FC%20K%C3%B8benhavn%22%20OR%20FCK%29%20%22Fabrizio%20Romano%22%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 0,
+   "kept": 0
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 71,
+   "kept": 0,
+   "skipped": [
+    "Danish Superligaen Table - Football League Tables & Standings",
+    "Danish Superligaen Table - Football League Tables & Standings",
+    "Danish Superligaen Table - Football League Tables & Standings",
+    "Danish Superligaen Table - Football League Tables & Standings",
+    "UEFA Conference League",
+    "UEFA Conference League"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://www.tipsbladet.dk/rss.xml",
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTP Error 404: Not Found"
+  },
+  {
+   "team": "fck",
+   "url": "https://www.tipsbladet.dk/feed",
+   "fetched": 0,
+   "kept": 0,
+   "error": "not well-formed (invalid token): line 5, column 63"
+  },
+  {
+   "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 19,
+   "fetched": 18,
    "kept": 3,
    "skipped": [
+    "How to get Universitatea Craiova vs FC Koebenhavn tickets: Conference League prices, fixture information, last-minute sa",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
     "The best and worst January transfer windows in Premier League history",
     "Jamie Webber: Thapelo Maseko Told Me He Wanted Europe Before Sundowns Move",
-    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha",
     "Bregenz - Liefering 1-5",
-    "Rosenborg's Amin Chiakha draws Chelsea and Celtic interest as GM says \"interest is enormous\""
+    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha"
    ]
   },
   {
@@ -71,26 +109,26 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Laudrup-Dufour frygter for sin sports fremtid",
+    "'Betyder det så, at Pogacar i virkeligheden kører sin sidste Tour næste år?'",
+    "Mads Pedersen viser, hvor skabet skal stå efter opsigtsvækkende interview",
     "Vind eller forsvind-kamp får Nadim til at slikke sig om munden",
     "Har du været syg og vil i gang med at træne igen? Så husk denne tommelfingerregel",
-    "To ishockeystjerner blandt finalisterne til Årets Sportsnavn",
-    "Ehlers på tavlen i NHL",
-    "Her er Danmarks mulige modstandere i sidste EM-kamp",
-    "Skuffelsen over misset semifinale overskygger sejr"
+    "To ishockeystjerner blandt finalisterne til Årets Sportsnavn"
    ]
   },
   {
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 1,
+   "kept": 2,
    "skipped": [
-    "Fenerbahce afviser hekseri på stadion",
-    "Cagliari får amerikanske ejere",
-    "Viborg-træner trives i skyggen: Har ikke behov for at fylde mest",
-    "Don Ø: Kristjaan Speakman er en fejlansættelse",
-    "Klubhuset: Sydkystens favoritter",
-    "Rygtetid: Frank og Palace lurer på Andersen"
+    "Kaos i Getafe: Træner og direktør måtte skilles af politiet",
+    "Avis: Napoli freder Allegri",
+    "Medie: FIFA dropper undersøgelse af omstridt salgsplan",
+    "Liverpool-reserve drømmer om trofæ",
+    "Monaco forlænger med angriber",
+    "Jakob Busk opereret - lang pause venter"
    ]
   },
   {
@@ -100,25 +138,25 @@
    "kept": 0,
    "skipped": [
     "EM i håndbold – dag 14",
-    "Seneste nyt om tennis og de danske spillere",
     "Seneste nyt fra dansk og international fodbold",
-    "Omdiskuteret bokser vinder første kamp som professionel",
-    "FCN drømmer om et rekordsalg og en dansk landsholdsspiller",
-    "Lidl-chefer slår hierarkiet fast efter opsigtsvækkende interview"
+    "Seneste nyt om tennis og de danske spillere",
+    "Seneste nyt fra dansk og international cykling",
+    "Seneste nyt fra dansk og international håndbold",
+    "Infantino og FIFA i massiv modvind"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 58,
+   "kept": 57,
    "skipped": [
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
+    "Fan Focus: Does Crystal Palace fan Luke feel like they missed out on Malick Fofana?",
     "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac",
-    "Chris Richards will have the elite queuing up, his Crystal Palace data is outstanding",
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Caicedo reveals reason for dismal Chelsea form: ‘We knew’",
-    "Fan Focus: Does Crystal Palace fan Luke feel like they missed out on Malick Fofana?"
+    "Crystal Palace survive snow to snatch draw with Jagiellonia Bialystok",
+    "JJ Rhatigan bags £62m Crystal Palace affordable housing job"
    ]
   },
   {
@@ -128,11 +166,53 @@
    "kept": 0,
    "skipped": [
     "Advarer Manchester United: –⁠ De er i nedrykkskamp",
+    "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Vill Chelsea-vending etter kriseperiode – slo Crystal Palace etter to overtidsmål",
     "Crystal Palace U21 vs Burnley U21 Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
-    "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "(+) 12 på rad for Pochettino?",
     "Alisson åpner opp om fremtiden"
+   ]
+  },
+  {
+   "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 48,
+   "kept": 1,
+   "skipped": [
+    "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
+    "Fabrizio Romano delivers double Man Utd transfer verdict",
+    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
+    "Chelsea’s transfer strategy ahead of January 2027 explained",
+    "Man Utd January targets: Romano explains transfer stance",
+    "Fabrizio Romano: Estevao decision, Man Utd latest, Kroupi plan"
+   ]
+  },
+  {
+   "team": "palace",
+   "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20site%3Askysports.com%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 100,
+   "kept": 0,
+   "skipped": [
+    "Thomas Frank opens up on Crystal Palace's 'emotional' result vs Manchester United - 'It's crazy what a win does!'",
+    "Crystal Palace 2-1 Manchester United | Premier League highlights",
+    "Crystal Palace 2-2 Manchester City | WSL highlights",
+    "Crystal Palace's Abbie Larkin punishes Aoba Fujino's error to equalise against Manchester City!",
+    "Manchester United worse under Mauricio Pochettino? Key stats declining as problems ramp up after Crystal Palace defeat",
+    "Crystal Palace 2-2 Man City: As it happened"
+   ]
+  },
+  {
+   "team": "palace",
+   "url": "https://www.skysports.com/rss/11095",
+   "fetched": 20,
+   "kept": 0,
+   "skipped": [
+    "Newcastle to explore development of new 'world-class' stadium",
+    "'We're not at our top yet' - Timber signs new Arsenal contract",
+    "Transfer Centre LIVE! Nusa 'top of list' for Arsenal so will January move happen?",
+    "Chelsea and Man Utd monitor Quansah",
+    "Carra: Man Utd must stop trying to play like a top team away from home",
+    "Papers: Man Utd ponder £70m move for Championship striker"
    ]
   },
   {
@@ -166,6 +246,17 @@
  ],
  "items": [
   {
+   "title": "FCK skifter sæder på Sektion 12 - kapacitet øges",
+   "link": "https://bold.dk/fodbold/klubber/fc-koebenhavn/nyheder/fck-skifter-saeder-pa-sektion-12-kapacitet-oges",
+   "source": "bold.dk",
+   "summary": "FC København udskifter i løbet af foråret sæderne på Nedre Sektion 12 til såkaldte Safe Standing-sæder, og der vil samtidig være plads til flere tilskuere. FC København får plads til 300 flere tilskuere på Nedre Sektion 12 og får samtidig sikrere ståpladser. Klubben går i slutnin",
+   "published": "2026-12-16T08:38:27Z",
+   "id": "d34e183a7c212e",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-16T12:05:16Z"
+  },
+  {
    "title": "Crystal Palace transfer rumours: Joachim Andersen, Tyrick Mitchell",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSDgyZUo0VUNxSEZkRUJCSWRmWURmNFlWQTZxSHpkemRkXzR6a2VIQzBPdEVVRXMtb1hSOHFMNEQ0SE0xWmFpWUJJVXo0bmFnUUZrWTJwRW9Saks0T0c1bmpweFhPRjhBMnByU1dZX3psVm9LQ2lRLVNUYXNUekNBVFlsVWxRTmE1clJQS25paHI1eFlhdG1ueVhTY2t1ejRZalJrcllhRkdOY3paQUptTVV5Z2l0bFF0bHhqMmlnaE92WmlvYi1CUXhiU2NtWVdhZXU0UzIzeVFaX3hIVGFNajZhYW9YVHpHdjlZVGRlRnBSUQ?oc=5",
    "source": "BBC",
@@ -196,7 +287,8 @@
    "id": "03bcc8df470bb5",
    "team": "fck",
    "tag": "nyhed",
-   "firstSeen": "2026-12-16T08:14:58Z"
+   "firstSeen": "2026-12-16T08:14:58Z",
+   "romano": true
   },
   {
    "title": "Man Utd target Tyrick Mitchell for January transfer and immediately learn Crystal Palace response",
@@ -461,6 +553,17 @@
    "team": "palace",
    "tag": "officielt",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Manchester United Targets January Reinforcements After Palace Defeat",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tZm0xcGJ4NnVGRG41M0lCZWhLcE1LbDJmVWZFX1ktajdfNjdjaW41cUVsSHZVcFl3Zm1FZE9uSWVDcV9XMHpNRlU4UzFfbktpQ2VPcm9NaHhsc25lV3lIU1lFaDU3eU5kTUo4OWtNRk11UkhFRnIyX1F4Ykk?oc=5",
+   "source": "BeritaJejaring.co.id",
+   "summary": "",
+   "published": "2026-12-14T10:25:55Z",
+   "id": "f582ced0cfbd40",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-16T12:05:16Z"
   },
   {
    "title": "Mauricio Pochettino drops January transfer hint as Man Utd crisis deepens following Crystal Palace defeat",
