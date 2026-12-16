@@ -6,7 +6,8 @@
 <title>REMMER RYGTER – transferbørsen for FCK og Palace</title>
 <meta name="description" content="Transferrygter og -nyheder om FC København og Crystal Palace, opdateret hele dagen.">
 <meta name="theme-color" content="#000000">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="manifest" href="manifest.webmanifest" id="mf">
+<script>if (new URLSearchParams(location.search).has("mini")) document.getElementById("mf").href = "mini.webmanifest";</script>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -292,6 +293,17 @@ body.mini .empty{margin:14px 0;font-size:16px}
     b.onclick = e => { e.preventDefault(); $('#pin').onclick(); };
     $('.hdr').append(b);
   }
+  // Installér som selvstændig app (Chrome): mini-vinduet får sin egen app i Dock
+  let installEvt = null;
+  window.addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); installEvt = e;
+    if ($('#inst')) return;
+    const b = document.createElement('a'); b.id = 'inst'; b.href = '#'; b.className = 'mbig';
+    b.style.display = 'inline'; b.textContent = document.body.classList.contains('mini') ? '⬇APP' : '⬇ INSTALLÉR APP';
+    b.title = 'Installér som app, så vinduet lever for sig selv';
+    b.onclick = async ev => { ev.preventDefault(); installEvt.prompt(); const r = await installEvt.userChoice; if (r.outcome === 'accepted') { toast('INSTALLERET · FIND DEN I DOCK'); b.remove(); } };
+    $('.hdr').append(b);
+  });
   render(); load(true);
 })();
 </script>
