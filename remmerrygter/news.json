@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:53:14Z",
+ "updated": "2026-12-17T06:43:02Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -13,11 +13,12 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Atipsbladet.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 3,
+   "fetched": 4,
    "kept": 0,
    "skipped": [
     "Sætter ord på Brøndby-exit",
     "Afsløring: Man. United i dialog med Hammarby om Chido Obi",
+    "FC Midtjylland – Hajduk Split",
     "Brøndby IF"
    ]
   },
@@ -35,16 +36,16 @@
    "skipped": [
     "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
     "Anja Andersen tager ni spillere med",
+    "FCK og Brøndby skal spille om en tur til Haderslev",
     "Politiet klar til første derby i to år med fans fra begge hold i Parken",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
-    "AGF-spiller scorede årets mål",
-    "Midtjysk dødbold afgjorde grim pokalfinale"
+    "AGF-spiller scorede årets mål"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 27,
+   "fetched": 28,
    "kept": 1,
    "skipped": [
     "Beijmo: I'll struggle to sleep tonight",
@@ -73,7 +74,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 73,
+   "fetched": 74,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -92,18 +93,25 @@
    "skipped": [
     "Robin Olsen",
     "Andreas Cornelius",
-    "Andreas Cornelius - Player profile 26/27",
     "Inter Club d'Escaldes - FC Copenhagen, 26/11/2026 - UEFA Conference League - Match sheet",
     "Thomas Jørgensen - Squad number history",
-    "Junnosuke Suzuki"
+    "Junnosuke Suzuki",
+    "Rodrigo Huescas"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "fetched": 17,
+   "kept": 3,
+   "skipped": [
+    "Copenhagen fall again as Midtjylland reach Danish Cup semis",
+    "Jamie Webber: Thapelo Maseko Told Me He Wanted Europe Before Sundowns Move",
+    "Bregenz - Liefering 1-5",
+    "Rosenborg's Amin Chiakha draws Chelsea and Celtic interest as GM says \"interest is enormous\"",
+    "Tottenham and Everton send scouts to watch Rosenborg's Amin Chiakha",
+    "Gabriel Pereira"
+   ]
   },
   {
    "team": "fck",
@@ -111,26 +119,26 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Her går det galt for HB Køge i overtiden",
+    "Fodboldkvinderne vender tilbage til Parken",
     "Nadim efter smertefuldt CL-exit: 'Jeg elsker fodbold, men hold kæft det kan være grusomt nogle gange'",
     "Se målene fra HB Køges vanvittige Champions League-exit",
     "Benfica scorer i overtiden og sender HB Køge ud i mørket",
-    "HB Køges Champions League-drømme blev slukket i overtiden",
-    "Danmark får Holland i kampen om femtepladsen",
-    "Svensk stjerne utilfreds efter manglende VM-udtagelse: 'Jeg ved ikke rigtig, hvad jeg skal sige'"
+    "Danmark får Holland i kampen om femtepladsen"
    ]
   },
   {
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 1,
+   "kept": 0,
    "skipped": [
-    "Pandev bliver landstræner for Nordmakedonien",
-    "Silas Andersen fik minutter i Sporting-storsejr",
-    "Frank om Carabao Cup: Vi går efter at vinde",
-    "Mourinho kritiserer Real Madrids Copa del Rey-mentalitet",
-    "Røde kort og stort drama: Fiorentina sendte Napoli ud",
-    "Ny Copa del Rey-sensation: Osasuna slået ud af Majadahonda"
+    "Saksespark gik galt: Orsolini indlagt på hospitalet",
+    "Viktor Gyökeres kåret til årets spiller i Sverige",
+    "Berørt Tullberg: Bare glad for at Djabi er i live",
+    "For fjerde gang: Kvindelandsholdet skal spille i Parken",
+    "Medie: Jorginho får fire måneders karantæne for doping",
+    "Infantino får endnu en vigtig støtteerklæring"
    ]
   },
   {
@@ -139,54 +147,54 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Eriksen taler ud efter karrierestop",
+    "EM i håndbold – dag 15",
+    "Infantino kæmper for genvalg i FIFA",
+    "Sådan går alle danske hold videre i Europa",
     "Seneste nyt fra dansk og international fodbold",
-    "HB Køges drøm knust i tillægstiden",
-    "Seneste nyt fra dansk og international cykling",
-    "EM i håndbold – dag 14",
-    "Seneste nyt fra dansk og international håndbold"
+    "Danskere vil kunne se sig selv i spejlet: - Vil betyde alt",
+    "Hvem bliver farligst, hvis de kommer med?"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 49,
+   "kept": 46,
    "skipped": [
     "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
     "Crystal Palace 1 Sunderland 0: Quinten Timber scores as Eagles book semi spot",
     "Sources: Crystal Palace face 'difficult' task to keep Tyrick Mitchell",
-    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
     "Manchester United: Mauricio Pochettino says squad 'good enough' to avoid Premier League relegation despite Crystal Palac"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 18,
+   "fetched": 13,
    "kept": 0,
    "skipped": [
-    "Gjorde åtte endringer før United-kampen",
     "Advarer Manchester United: –⁠ De er i nedrykkskamp",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Crystal Palace U21 vs Burnley U21 Prediksjonsmarked – Rettferdig Ja/Nei-Pris & Strategi | All Football",
-    "Mandagens Premier League-rykter",
-    "Alisson åpner opp om fremtiden"
+    "Overgangsrykter",
+    "- To klare favoritter til å erstatte Wilcox",
+    "Direktestrømmingslenke for Crystal Palace mot Man United, kl. 02.00 den 14. desember – Premier League 2026/27"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 50,
+   "fetched": 49,
    "kept": 1,
    "skipped": [
-    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
-    "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "Fabrizio Romano delivers double Man Utd transfer verdict",
     "Man Utd January targets: Romano explains transfer stance",
-    "Chelsea’s transfer strategy ahead of January 2027 explained",
-    "Fabrizio Romano: Estevao decision, Man Utd latest, Kroupi plan"
+    "Chelsea Will Not Sell or Loan Estevao in January, Romano Says",
+    "Fabrizio Romano reveals Man Utd chances of hijacking Arsenal to sign Antonio Nusa in January",
+    "🚨 Arsenal make enquiry for versatile attacker, Chelsea track €100m striker, Man United clear forward to leave, Liverpool",
+    "Marcus Rashford: Man United ace’s chances of joining PSG in January assessed by Fabrizio Romano"
    ]
   },
   {
@@ -197,16 +205,16 @@
    "skipped": [
     "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
     "Crystal Palace 1-0 Sunderland | Carabao Cup highlights",
-    "Thomas Frank opens up on Crystal Palace's 'emotional' result vs Manchester United - 'It's crazy what a win does!'",
+    "Live Commentary - C Palace vs Sunderland | 16.12.2026",
     "Crystal Palace 2-1 Manchester United | Premier League highlights",
     "Crystal Palace 2-2 Manchester City | WSL highlights",
-    "Crystal Palace 1-0 Sunderland highlights"
+    "Thomas Frank opens up on Crystal Palace's 'emotional' result vs Manchester United - 'It's crazy what a win does!'"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 43,
+   "fetched": 42,
    "kept": 0,
    "skipped": [
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
@@ -224,10 +232,10 @@
    "kept": 2,
    "skipped": [
     "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
-    "How bad are Man United? The damning stats after Crystal Palace defeat",
+    "C Palace 1-0 Sunderland (16 Dec, 2026) Game Analysis",
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
     "Frank dubs Carabao Cup test a ‘win-win’ amid Crystal Palace injury update",
-    "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
+    "The staggering relegation stat that will terrify Man Utd",
     "Pochettino explains surprise Heaven decision after Man Utd criticism"
    ]
   },
@@ -238,11 +246,11 @@
    "kept": 3,
    "skipped": [
     "Team news: Your Palace XI for tonight's quarter-final",
-    "When is the draw for the Carabao Cup semi-finals?",
     "Report: Palace reach another semi-final after seeing off Sunderland",
+    "When is the draw for the Carabao Cup semi-finals?",
     "Frank on Carabao Cup glory, team news and Sunderland double-header",
-    "Key talking points from Sunday's matches",
-    "Report & Highlights: Palace earn precious win over Manchester United"
+    "The opposite view: Sunderland boss on injuries ahead of double-header",
+    "Key talking points from Sunday's matches"
    ]
   },
   {
@@ -1191,6 +1199,17 @@
    "team": "fck",
    "tag": "rygte",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Darío Osorio's Crystal Palace buy clause hinges on Premier League starts",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83ZXBRNkVlYWF1ZTRhUWpWQ3lCOWJXcjM2RDQ1aExxNW83WmIyTHhwbWVJdFQzT1FNdWxuM0YxQXh4UTdmTFZLVlJiaTFSa28?oc=5",
+   "source": "懂球帝",
+   "summary": "",
+   "published": "2026-12-04T08:00:00Z",
+   "id": "41e60d959743fc",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-17T06:43:02Z"
   },
   {
    "title": "Crystal Palace sign Japanese defender Takehiro Tomiyasu",
