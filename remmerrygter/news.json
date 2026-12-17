@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:41:07Z",
+ "updated": "2026-12-17T22:28:51Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -26,29 +26,41 @@
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Abold.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "kept": 0
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
+   "fetched": 91,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
+    "Anja Andersen tager ni spillere med",
+    "FCK og Brøndby skal spille om en tur til Haderslev",
+    "Politiet klar til første derby i to år med fans fra begge hold i Parken",
+    "Guldfest i Herning: FC Midtjylland er dansk mester",
+    "Midtjysk dødbold afgjorde grim pokalfinale"
+   ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
+   "fetched": 26,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "Beijmo: I'll struggle to sleep tonight",
+    "Beijmo: Now we have to finish the job in Romania",
+    "Svensson reflects on cup exit at FC Midtjylland",
+    "Second half: FCK 1-1 FC Lugano",
+    "Safe standing for F.C. Copenhagen games in Lower Sektion 12",
+    "FCK squad to face Universitatea Craiova"
+   ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "kept": 0
   },
   {
    "team": "fck",
@@ -59,7 +71,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 73,
+   "fetched": 67,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -73,21 +85,28 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20%22FC%20Copenhagen%22%29%20%28site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%20OR%20site%3Atransfermarkt.de%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
+   "fetched": 100,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "Robin Olsen",
+    "Andreas Cornelius",
+    "Andreas Cornelius - Player profile 26/27",
+    "Thomas Jørgensen - Squad number history",
+    "Junnosuke Suzuki",
+    "Rodrigo Huescas"
+   ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 22,
+   "fetched": 30,
    "kept": 3,
    "skipped": [
     "Gabriel Pereira",
-    "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
-    "Copenhagen fall again as Midtjylland reach Danish Cup semis",
     "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
-    "‘Enormous’ transfer battle brewing for 23-goal Celtic target as prolific striker drops hint on January future",
+    "Copenhagen fall again as Midtjylland reach Danish Cup semis",
+    "CS Universitatea Craiova vs FC Copenhagen: First Team to Score",
+    "Watch FC Koebenhavn vs Lugano live today: Who is broadcasting the match on TV and via live stream?",
     "Transfer rumour: Amar Memić from FC Viktoria Plzen to Manchester United"
    ]
   },
@@ -95,7 +114,7 @@
    "team": "fck",
    "url": "https://www.dr.dk/nyheder/service/feeds/sporten",
    "fetched": 20,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
     "Island!? Ja, du hørte rigtigt. Landstræneren er sikker på, at de går hele vejen",
     "Vingegaard gav interessant indrømmelse",
@@ -111,12 +130,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Rangers-profil ude i otte uger efter operation",
-    "Hull og Brentford meldes i dialog om Carvalho",
-    "Avis: United har budt 300 millioner på Provstgaard",
-    "Barca-boost: Pedri meldes klar til Sociedad-kamp",
-    "Danmarks modstander får ny landstræner",
-    "Lygtepælsdrama: Mand har sendt kærlighedsbreve til Kimmich"
+    "Svensson glæder sig over reaktion: Får kastet en masse i hovedet",
+    "Real Madrid cruisede videre i pokalen",
+    "Kyniske Everton slukkede Fleetwood-drømmen i ligapokalen",
+    "Dansk overblik: FCM kan brage ind i Neestrup",
+    "Neestrup og co. delte med Brighton",
+    "5 i fokus: Kedeligt punktum for FCM"
    ]
   },
   {
@@ -127,32 +146,39 @@
    "skipped": [
     "Seneste nyt fra dansk og international fodbold",
     "Seneste nyt fra dansk og international cykling",
+    "Alle danske hold videre i Europa – FCN tæt på stor bedrift",
+    "Hvem kan de danske hold møde? Her er overblikket",
     "EM i håndbold – dag 15",
-    "Vingegaards program afsløret – prøver noget helt nyt",
-    "- Irriterende at kigge på dem, siger dansk profil",
-    "Axelgaard svarede på jeres spørgsmål"
+    "Vingegaards program afsløret – prøver noget helt nyt"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 45,
+   "kept": 49,
    "skipped": [
+    "Jean-Philippe Mateta ‘hopeful’ of sealing dream January move to Man Utd – Exclusive",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
     "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
-    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
-    "Sources: Crystal Palace face 'difficult' task to keep Tyrick Mitchell"
+    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 0,
+   "fetched": 17,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "Jean-Philippe Mateta ønsker seg til United, men...",
+    "Unggutt med marerittkamp for United: – Fryktelig å se på",
+    "Overgangsrykter",
+    "Gjorde åtte endringer før United-kampen",
+    "Vinterens overgangsvindu 2027",
+    "Etter å ha slått Sunderland, brøt Crystal Palace kvartfinale-forliset i ligacupen."
+   ]
   },
   {
    "team": "palace",
@@ -171,22 +197,29 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20site%3Askysports.com%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
+   "fetched": 100,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
+    "Live Commentary - C Palace vs Sunderland | 16.12.2026",
+    "SCORE PREDICTION: 1-1 | JONES KNOWS' BEST BET: Lewis Hall to be carded (4/1 with Sky Bet)",
+    "Crystal Palace 1-0 Sunderland | Carabao Cup highlights",
+    "Crystal Palace 2-1 Manchester United | Premier League highlights",
+    "Quinten Timber fires Crystal Palace into the lead against Sunderland"
+   ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 38,
+   "fetched": 33,
    "kept": 0,
    "skipped": [
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Havertz, Haaland or Calvert-Lewin? Ranking the 10 best Fantasy Premier League strikers - The Athletic",
     "Arsenal clicked, Villa hit six and Hull humiliated Tottenham. Who won the Premier League weekend?",
+    "Havertz, Haaland or Calvert-Lewin? Ranking the 10 best Fantasy Premier League strikers - The Athletic",
     "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
-    "Wayne Rooney urges Manchester United leadership to speak with fans, says players ‘like big babies’",
-    "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic"
+    "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic",
+    "Goodbye to one of the Premier League’s most iconic stadiums? Plus: Witchcraft claims in Turkey - The Athletic"
    ]
   },
   {
@@ -207,14 +240,14 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 2,
+   "kept": 1,
    "skipped": [
     "Frank: We played with great intensity",
     "When is the draw for the Carabao Cup semi-finals?",
-    "Team news: Your Palace XI for tonight's quarter-final",
     "Brentford and Leeds (A) tickets on sale from Thursday",
     "Report: Palace reach another semi-final after seeing off Sunderland",
-    "Timber: It was a perfect night"
+    "Timber: It was a perfect night",
+    "Team news: Your Palace XI for tonight's quarter-final"
    ]
   },
   {
@@ -223,12 +256,12 @@
    "fetched": 20,
    "kept": 1,
    "skipped": [
+    "Carabao Cup semi-finals draw confirmed LIVE!",
     "Man Utd make contact with Al Nassr over defender Simakan",
+    "Barry scores twice as Everton cruise into Carabao Cup semi-finals",
     "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
-    "Fleetwood vs Everton team news LIVE!",
-    "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson",
-    "Chelsea latest: Alonso optimistic Joao Pedro is back fit",
-    "PL Predictions: How will your team fare this weekend?"
+    "Brighton into Conference League last 16 after draw at Panathinaikos",
+    "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson"
    ]
   },
   {
@@ -251,16 +284,49 @@
    "fetched": 20,
    "kept": 4,
    "skipped": [
+    "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
     "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
     "Premier League: 10 talking points from the weekend’s action",
     "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
     "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
-    "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson",
-    "Premier League: 10 things to look out for this weekend"
+    "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson"
    ]
   }
  ],
  "items": [
+  {
+   "title": "Man Utd Transfer News: Crystal Palace Reach Decision on Selling Mateta in January",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ1BFb016VS13bmw0OWZzdzU5LTFrWDU2V3g5VFJZZC1pODVPcks4enM4Q1QxU3dyVUtIU0FUTEs4dmtiQk1lNWY2a1dLSGZVRGlzRDVzNmpVNUpaRlBZU09iNmNLTW1LV1MxSFlhWk9PbDJJRWxqRzJEN3ZuSURpQ085MjdHQUd2RVJvSy0zVGdMbjZa?oc=5",
+   "source": "GiveMeSport",
+   "summary": "",
+   "published": "2026-12-17T20:15:14Z",
+   "id": "aff6f79d845106",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-17T22:28:51Z"
+  },
+  {
+   "title": "Jean-Philippe Mateta keen on Man Utd move but Crystal Palace unwilling to sell this winter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnN0RHJqR1pvSXpuLW80U3NyRzdsdk1hdVFyR2lSN3BEWkdteENKbTZYdF9WSHAtTUJ6SDhiQ29PbmZRVVBlaUp0T2NWZnUzZUlFVXdseEZrS3dBeF9NbDRQMi02dGhaQ1h2Z0IzUVlyZWtHQWZwbGxZSEJGQmp0c1ZWcWxXU0RUbDRqQ293?oc=5",
+   "source": "Yahoo Sports",
+   "summary": "",
+   "published": "2026-12-17T19:32:00Z",
+   "id": "a3455e1c8013e7",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-17T22:28:51Z"
+  },
+  {
+   "title": "FCM fuldender dansk kvartet i Europa",
+   "link": "https://www.dr.dk/sporten/fodbold/conference-league/bliver-det-fire-ud-af-fire-i-conference-league",
+   "source": "DR",
+   "summary": "AGF, FCK og FC Nordsjælland er allerede videre i Conference League, men jagter stadig den bedst mulige placering. FC Midtjylland spiller om at sende fire ud af fire danske hold i knockoutfasen. Følg aftenens kampe her i bloggen og i LIGA på P4.",
+   "published": "2026-12-17T19:30:00Z",
+   "id": "3fbfa413decb4c",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-17T22:28:51Z"
+  },
   {
    "title": "Man Utd linked with shock Ivan Toney deal as Crystal Palace rule out Mateta sale",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHBfQ0gzNlNBWm9VZVl3N3Uwc0lkZS1VcXE3VUVXVDRsNjZfWThrX0hSNmNJbUVIaHQwcjFmTXRSVmU4RHB2b0RfVVEzdElRQWRSQUdRdFd3bEhkN2FmcHY4azJwd25KZkg4NDZ3akxtazVnYTByeEFsZmFQUXUtR1loOW5lQkhjNHRkREhCd29KU2hDMFVBaUE0T0NwNndWUGM4?oc=5",
@@ -271,6 +337,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-17T18:41:07Z"
+  },
+  {
+   "title": "Man Utd linked with shock Ivan Toney transfer as Crystal Palace rule out Mateta sale",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHBfQ0gzNlNBWm9VZVl3N3Uwc0lkZS1VcXE3VUVXVDRsNjZfWThrX0hSNmNJbUVIaHQwcjFmTXRSVmU4RHB2b0RfVVEzdElRQWRSQUdRdFd3bEhkN2FmcHY4azJwd25KZkg4NDZ3akxtazVnYTByeEFsZmFQUXUtR1loOW5lQkhjNHRkREhCd29KU2hDMFVBaUE0T0NwNndWUGM4?oc=5",
+   "source": "The Sun",
+   "summary": "",
+   "published": "2026-12-17T16:17:00Z",
+   "id": "adb04ff1e1796d",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-17T22:28:51Z"
   },
   {
    "title": "Crystal Palace reach decision on selling Jean-Philippe Mateta to Man Utd in January",
@@ -1119,6 +1196,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-16T08:08:56Z"
+  },
+  {
+   "title": "Talks Held: Crystal Palace Frontrunners to Sign South American Duo for Thomas Frank",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQa1JGWktYc181SU9KQWNyc3RhZFVFekk5SHVTdDZUZzhyZGxFQVRWNmlNS2l6dWhJZ2FjM1hjbXBWTEVvSzA1YXBUSmdPWlU0bkRqTU91V3kzYkFHanF1ejZTLVhvbUM0TElhZjdvQ2tfY1hUajlpVDNybmVDWV9iaE13TFlXUHZmSmlHNlZQUkhocjVuNFh6VEk4b0JNMTFP?oc=5",
+   "source": "GiveMeSport",
+   "summary": "",
+   "published": "2026-12-09T08:00:00Z",
+   "id": "4070c932d52149",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-17T22:28:51Z"
   },
   {
    "title": "Crystal Palace lead chase for Botafogo's Danilo and Álvaro Montoro double deal",
