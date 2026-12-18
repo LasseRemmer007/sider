@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:28:51Z",
+ "updated": "2026-12-18T01:38:44Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -31,7 +31,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 91,
+   "fetched": 100,
    "kept": 0,
    "skipped": [
     "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
@@ -45,13 +45,13 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 26,
+   "fetched": 28,
    "kept": 0,
    "skipped": [
     "Beijmo: I'll struggle to sleep tonight",
     "Beijmo: Now we have to finish the job in Romania",
     "Svensson reflects on cup exit at FC Midtjylland",
-    "Second half: FCK 1-1 FC Lugano",
+    "Moi, Maseko and Robert! Get up close to the goals in Romania",
     "Safe standing for F.C. Copenhagen games in Lower Sektion 12",
     "FCK squad to face Universitatea Craiova"
    ]
@@ -71,7 +71,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 67,
+   "fetched": 75,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -91,8 +91,8 @@
     "Robin Olsen",
     "Andreas Cornelius",
     "Andreas Cornelius - Player profile 26/27",
-    "Thomas Jørgensen - Squad number history",
     "Junnosuke Suzuki",
+    "Thomas Jørgensen - Squad number history",
     "Rodrigo Huescas"
    ]
   },
@@ -103,11 +103,11 @@
    "kept": 3,
    "skipped": [
     "Gabriel Pereira",
-    "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
+    "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
-    "CS Universitatea Craiova vs FC Copenhagen: First Team to Score",
-    "Watch FC Koebenhavn vs Lugano live today: Who is broadcasting the match on TV and via live stream?",
-    "Transfer rumour: Amar Memić from FC Viktoria Plzen to Manchester United"
+    "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
+    "‘Enormous’ transfer battle brewing for 23-goal Celtic target as prolific striker drops hint on January future",
+    "CS Universitatea Craiova vs FC Copenhagen: First Team to Score"
    ]
   },
   {
@@ -128,14 +128,14 @@
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
-    "Svensson glæder sig over reaktion: Får kastet en masse i hovedet",
-    "Real Madrid cruisede videre i pokalen",
-    "Kyniske Everton slukkede Fleetwood-drømmen i ligapokalen",
-    "Dansk overblik: FCM kan brage ind i Neestrup",
-    "Neestrup og co. delte med Brighton",
-    "5 i fokus: Kedeligt punktum for FCM"
+    "Mentalt træt og berørt AGF’er: Skal passe på, hvad jeg siger",
+    "Stor FCK-lettelse: Vi har været selvkritiske",
+    "Tullberg var rasende på dommer: Tragikomisk til sidst",
+    "FCN møder Getafe eller Hearts: To hold vi kan slå",
+    "AGF skuffede i Andorra: Vi var 60 gange i deres felt",
+    "Tullberg håber på Neestrup-gensyn: Gav gode råd om eksperter"
    ]
   },
   {
@@ -156,14 +156,14 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 49,
+   "kept": 46,
    "skipped": [
-    "Jean-Philippe Mateta ‘hopeful’ of sealing dream January move to Man Utd – Exclusive",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
+    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
     "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
-    "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
-    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert"
+    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
+    "Sources: Crystal Palace face 'difficult' task to keep Tyrick Mitchell"
    ]
   },
   {
@@ -183,7 +183,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 50,
+   "fetched": 51,
    "kept": 1,
    "skipped": [
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
@@ -200,9 +200,9 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
+    "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
     "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
     "Live Commentary - C Palace vs Sunderland | 16.12.2026",
-    "SCORE PREDICTION: 1-1 | JONES KNOWS' BEST BET: Lewis Hall to be carded (4/1 with Sky Bet)",
     "Crystal Palace 1-0 Sunderland | Carabao Cup highlights",
     "Crystal Palace 2-1 Manchester United | Premier League highlights",
     "Quinten Timber fires Crystal Palace into the lead against Sunderland"
@@ -211,15 +211,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 33,
+   "fetched": 36,
    "kept": 0,
    "skipped": [
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Arsenal clicked, Villa hit six and Hull humiliated Tottenham. Who won the Premier League weekend?",
     "Havertz, Haaland or Calvert-Lewin? Ranking the 10 best Fantasy Premier League strikers - The Athletic",
+    "Arsenal clicked, Villa hit six and Hull humiliated Tottenham. Who won the Premier League weekend?",
     "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
-    "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic",
-    "Goodbye to one of the Premier League’s most iconic stadiums? Plus: Witchcraft claims in Turkey - The Athletic"
+    "Wayne Rooney urges Manchester United leadership to speak with fans, says players ‘like big babies’",
+    "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic"
    ]
   },
   {
@@ -256,12 +256,12 @@
    "fetched": 20,
    "kept": 1,
    "skipped": [
-    "Carabao Cup semi-finals draw confirmed LIVE!",
+    "Carabao Cup semis confirmed with a possible Merseyside derby final!",
+    "Barry scores twice as Everton ease into Carabao Cup semi-finals",
     "Man Utd make contact with Al Nassr over defender Simakan",
-    "Barry scores twice as Everton cruise into Carabao Cup semi-finals",
     "Man Utd transfer Q&A: January ins, outs and Fernandes' future analysed",
     "Brighton into Conference League last 16 after draw at Panathinaikos",
-    "Alonso: Chelsea don't need a new striker - and I don't regret selling Jackson"
+    "Brighton latest: Hurzeler delighted as they ‘finish the job’ in Conference League"
    ]
   },
   {
@@ -270,12 +270,12 @@
    "fetched": 16,
    "kept": 1,
    "skipped": [
+    "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
     "When is the EFL Cup semi-final draw?",
     "'We couldn't win the League Cup... could we?' - Palace fan",
     "Crystal Palace fan hails 'real star of the show'",
     "'They're in a relegation fight' - Rooney's warning to Man Utd",
-    "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-    "Palace fan thinks 'big point' could be watershed moment"
+    "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd"
    ]
   },
   {
@@ -284,16 +284,27 @@
    "fetched": 20,
    "kept": 4,
    "skipped": [
+    "Premier League: 10 things to look out for this weekend",
     "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
     "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
     "Premier League: 10 talking points from the weekend’s action",
     "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy | Ed Aarons",
-    "Crystal Palace 2-1 Manchester United: Premier League – as it happened",
-    "Ghosts of 1972 are knocking as spooked United face a Palace side showing signs of life | Jonathan Wilson"
+    "Crystal Palace 2-1 Manchester United: Premier League – as it happened"
    ]
   }
  ],
  "items": [
+  {
+   "title": "Speakman afviser Don Ø-kritik: Tror på mig selv",
+   "link": "https://bold.dk/fodbold/klubber/fc-koebenhavn/nyheder/speakman-afviser-don-o-kritik-tror-pa-mig-selv",
+   "source": "bold.dk",
+   "summary": "Kristjaan Speakman køber ikke Flemming Østergaards hårde kritik af hans ansættelse i FC København, men fodbolddirektøren understreger, at alle har ret til deres egen mening. Flemming Østergaard lagde ikke fingrene imellem, da han forleden svarede på en række spørgsmål fra Viaplay",
+   "published": "2026-12-18T00:41:46Z",
+   "id": "6eb5f2db954b8b",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-18T01:38:44Z"
+  },
   {
    "title": "Man Utd Transfer News: Crystal Palace Reach Decision on Selling Mateta in January",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQ1BFb016VS13bmw0OWZzdzU5LTFrWDU2V3g5VFJZZC1pODVPcks4enM4Q1QxU3dyVUtIU0FUTEs4dmtiQk1lNWY2a1dLSGZVRGlzRDVzNmpVNUpaRlBZU09iNmNLTW1LV1MxSFlhWk9PbDJJRWxqRzJEN3ZuSURpQ085MjdHQUd2RVJvSy0zVGdMbjZa?oc=5",
