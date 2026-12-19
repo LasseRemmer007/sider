@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:18:22Z",
+ "updated": "2026-12-19T23:08:29Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -13,14 +13,9 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Atipsbladet.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 4,
+   "fetched": 0,
    "kept": 0,
-   "skipped": [
-    "Afsløring: Man. United i dialog med Hammarby om Chido Obi",
-    "Sætter ord på Brøndby-exit",
-    "FC Midtjylland – Hajduk Split",
-    "Brøndby IF"
-   ]
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
@@ -45,7 +40,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 24,
+   "fetched": 25,
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
@@ -59,8 +54,11 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
-   "kept": 0
+   "fetched": 1,
+   "kept": 0,
+   "skipped": [
+    "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
+   ]
   },
   {
    "team": "fck",
@@ -71,7 +69,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 88,
+   "fetched": 89,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -90,10 +88,10 @@
    "skipped": [
     "Robin Olsen",
     "Andreas Cornelius",
+    "FC Copenhagen U19 - Squad statistics",
     "Neo Jönsson - Squad number history",
     "Junnosuke Suzuki",
-    "Rodrigo Huescas",
-    "Mohamed Elyounoussi - Squad number history"
+    "Rodrigo Huescas"
    ]
   },
   {
@@ -113,22 +111,29 @@
   {
    "team": "fck",
    "url": "https://www.dr.dk/nyheder/service/feeds/sporten",
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "fetched": 20,
+   "kept": 1,
+   "skipped": [
+    "FC Barcelona så tidligt rødt, men uddelte stadig klø",
+    "Mathias Gidsel brager løs kort før VM",
+    "Sang og dans skal hjælpe Frankrig mod EM-guld",
+    "Pogacar skamroser Vingegaard: 'Bedste klatrer nogensinde'",
+    "Curling-VM udskudt efter værtsnation trækker sig",
+    "Pytlick om fan-konflikt: 'Irriterede mig grænseløst'"
+   ]
   },
   {
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
-    "Amorim knust over skrækskade til Milan-stopper",
-    "Lettet Gakpo: Vi havde brug for sejren",
-    "Juventus-boss afviser tvivl om Spalletti",
-    "Gakpo sikrede tiltrængt Liverpool-sejr",
-    "Nkunku straffede Dortmunds ni mand",
-    "Ementa leverede to assist i målrigt drama"
+    "Botman åbner for Newcastle-brud",
+    "Farke efter ny sejr: Vi skal fortsætte",
+    "Leipzig-anfører holder fremtiden åben",
+    "Barcelona tromlede videre",
+    "Juventus knuste Roma",
+    "Rasmussen nettede i sen Bochum-nedtur"
    ]
   },
   {
@@ -137,11 +142,11 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Voldsom skade overskygger topkamp",
-    "Jacobsen varsler ændring: - Det bliver noget nyt",
     "Seneste nyt fra dansk og international fodbold",
-    "EM i håndbold – dag 17",
     "Seneste nyt fra dansk og international håndbold",
+    "Voldsom skade overskygger topkamp",
+    "Jacobsens nye projekt giver ikke ekspert ro i maven",
+    "EM i håndbold – dag 17",
     "Seneste nyt fra dansk og international cykling"
    ]
   },
@@ -149,14 +154,14 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 52,
+   "kept": 50,
    "skipped": [
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
-    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
     "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
-    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa"
+    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa",
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?"
    ]
   },
   {
@@ -181,10 +186,10 @@
    "skipped": [
     "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
     "Chelsea’s transfer strategy ahead of January 2027 explained",
+    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
     "Fabrizio Romano delivers double Man Utd transfer verdict",
-    "“I wouldn’t be surprised…” – Fabrizio Romano makes major Chelsea transfer claim"
+    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal"
    ]
   },
   {
@@ -209,10 +214,10 @@
    "skipped": [
     "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
     "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
-    "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic",
     "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
+    "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic",
     "The 10 most underrated players in the Premier League - The Athletic",
-    "Tim Howard’s endorsement of Roberto Martínez for USMNT coach: The ‘most brilliant football mind’"
+    "Aston Villa’s 2026: Europa League glory, summer exodus and the ending of Emery’s first era - The Athletic"
    ]
   },
   {
@@ -225,8 +230,8 @@
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
     "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
     "The staggering relegation stat that will terrify Man Utd",
-    "C Palace 1-0 Sunderland (16 Dec, 2026) Game Analysis",
-    "Pochettino explains surprise Heaven decision after Man Utd criticism"
+    "Pochettino explains surprise Heaven decision after Man Utd criticism",
+    "Carabao Cup draw: Liverpool discover semi-final opponents"
    ]
   },
   {
@@ -239,8 +244,8 @@
     "Leeds (A) tickets now on sale; Brentford (A) now sold out",
     "The Manager on how he approaches part two of Sunderland double-header",
     "Predicted line-ups for Premier League teams in Matchweek 16",
-    "Frank: We played with great intensity",
-    "Report & Highlights: Palace reach another semi-final after seeing off Sunderland"
+    "Our Carabao Cup semi-final opponents - revealed!",
+    "Frank: We played with great intensity"
    ]
   },
   {
@@ -249,12 +254,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Gakpo hits double to haunt Spurs again as Liverpool go third",
     "Gakpo double sees Liverpool jump to third in PL table",
-    "Maresca admits he was 'shaking' after Donnarumma error",
-    "Donnarumma HOWLER gifts Hull late goal!",
-    "Haaland sees off Hull despite scare after Donnarumma error",
-    "Man City latest: 'Donnarumma problem looms over Maresca'"
+    "Gakpo hits double to haunt Spurs again as Liverpool go third",
+    "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
+    "'It's a clear foul!' - Maddison and Redknapp agree on Spurs' penalty appeal",
+    "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+    "Maresca admits he was 'shaking' after Donnarumma error"
    ]
   },
   {
@@ -287,6 +292,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Medie: Deadline for bud på FC København er ovre",
+   "link": "https://bold.dk/fodbold/klubber/fc-koebenhavn/nyheder/medie-deadline-for-bud-pa-fc-kobenhavn-er-ovre",
+   "source": "bold.dk",
+   "summary": "Tipsbladet skriver lørdag aften, at et salg af Parken Sport &amp; Entertainment et gået ind i en ny fase, da deadline for bud fredag udløb. Sagen om et potentielt salg Parken Sport &amp; Entertainment er gået ind i en ny fase. Fredag d 18. december skal nemlig have været en deadl",
+   "published": "2026-12-19T21:38:02Z",
+   "id": "b15bfc0be2657e",
+   "team": "fck",
+   "tag": "rygte",
+   "firstSeen": "2026-12-19T23:08:29Z"
+  },
   {
    "title": "Man Utd react after learning Crystal Palace will NOT sell Jean-Philippe Mateta",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTzRQdi1uMFEyeTFnN21pSXFTSmNuZnFkNXFVbU1QcDF0M3Z0Ynk4WnFELWhwcFBDVldUNWNwaTRYTld0cGhEM3VnTmVoejRaRUVqY1JyeDNFYmhSeXNlY0dJcERlTWREY051REYzUS16dEg3d2xMakRlN2lpMVc3cEdtRXdFN09SZ01kSjNFRTVlcVNXMmpLY0RoZUdfbVNtclhfdlVkU3ZjN2psTnZMcFNCaDZ2MFRwYjJSWThMdHY0c1VMRm41M0hpMmlMdw?oc=5",
