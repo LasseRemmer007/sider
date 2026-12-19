@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:16:30Z",
+ "updated": "2026-12-19T20:18:22Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -16,8 +16,8 @@
    "fetched": 4,
    "kept": 0,
    "skipped": [
-    "Sætter ord på Brøndby-exit",
     "Afsløring: Man. United i dialog med Hammarby om Chido Obi",
+    "Sætter ord på Brøndby-exit",
     "FC Midtjylland – Hajduk Split",
     "Brøndby IF"
    ]
@@ -31,7 +31,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 98,
+   "fetched": 96,
    "kept": 2,
    "skipped": [
     "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
@@ -71,7 +71,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 84,
+   "fetched": 88,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -90,21 +90,21 @@
    "skipped": [
     "Robin Olsen",
     "Andreas Cornelius",
-    "FC Copenhagen U19 - Squad statistics",
     "Neo Jönsson - Squad number history",
     "Junnosuke Suzuki",
-    "Rodrigo Huescas"
+    "Rodrigo Huescas",
+    "Mohamed Elyounoussi - Squad number history"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 33,
+   "fetched": 30,
    "kept": 2,
    "skipped": [
     "Gabriel Pereira",
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
-    "Watch FC Koebenhavn vs Lugano live today: Who is broadcasting the match on TV and via live stream?",
+    "Watch Universitatea Craiova vs FC Koebenhavn live today: Who is broadcasting the match on TV and via live stream?",
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
     "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis"
@@ -113,16 +113,9 @@
   {
    "team": "fck",
    "url": "https://www.dr.dk/nyheder/service/feeds/sporten",
-   "fetched": 20,
-   "kept": 1,
-   "skipped": [
-    "Albert Grønbæk på tavlen i Poulsen-comeback",
-    "Hollandsk stjerne sæsondebuterer med ny cykelcross-triumf",
-    "Curling-VM udskudt efter værtsnation trækker sig",
-    "Pytlick om fan-konflikt: 'Irriterede mig grænseløst'",
-    "Norsk profil efter misset finale: 'Vi er ikke maskiner'",
-    "Da fansene så Pytlick som 'forræder', tog han en alvorlig samtale med sig selv"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "team": "fck",
@@ -130,12 +123,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Kvistgaarden stjal showet på godt og ondt",
-    "Leeds satte Andersen og Fulham til vægs",
-    "Haaland gjorde det onde ved Hull",
-    "Coventry snød Bournemouth til sidst",
-    "Pimpong scorede forgæves: Leverkusen til tops",
-    "Isak tilbage på toppen for Liverpool"
+    "Amorim knust over skrækskade til Milan-stopper",
+    "Lettet Gakpo: Vi havde brug for sejren",
+    "Juventus-boss afviser tvivl om Spalletti",
+    "Gakpo sikrede tiltrængt Liverpool-sejr",
+    "Nkunku straffede Dortmunds ni mand",
+    "Ementa leverede to assist i målrigt drama"
    ]
   },
   {
@@ -144,19 +137,19 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "AC Milan - Como",
+    "Voldsom skade overskygger topkamp",
+    "Jacobsen varsler ændring: - Det bliver noget nyt",
     "Seneste nyt fra dansk og international fodbold",
-    "Seneste nyt fra dansk og international håndbold",
-    "Seneste nyt fra dansk og international cykling",
     "EM i håndbold – dag 17",
-    "Er norsk nederlag godt for håndbolden? Nordmænd er splittede"
+    "Seneste nyt fra dansk og international håndbold",
+    "Seneste nyt fra dansk og international cykling"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 51,
+   "kept": 52,
    "skipped": [
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
@@ -169,7 +162,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 10,
+   "fetched": 13,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -183,9 +176,16 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "fetched": 54,
+   "kept": 1,
+   "skipped": [
+    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
+    "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
+    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
+    "Chelsea’s transfer strategy ahead of January 2027 explained",
+    "Fabrizio Romano delivers double Man Utd transfer verdict",
+    "“I wouldn’t be surprised…” – Fabrizio Romano makes major Chelsea transfer claim"
+   ]
   },
   {
    "team": "palace",
@@ -196,23 +196,23 @@
     "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
     "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score",
     "Crystal Palace 2-1 Manchester United | Premier League highlights",
-    "Crystal Palace 2-2 Manchester City | WSL highlights",
     "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
-    "Crystal Palace's Abbie Larkin punishes Aoba Fujino's error to equalise against Manchester City!"
+    "Crystal Palace's Abbie Larkin punishes Aoba Fujino's error to equalise against Manchester City!",
+    "Crystal Palace 1-0 Sunderland highlights"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 51,
+   "fetched": 48,
    "kept": 0,
    "skipped": [
     "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
     "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
     "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic",
     "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
-    "Mauricio Pochettino, Mikel Arteta and their 25-year friendship: ‘They were like brothers’",
-    "The 10 most underrated players in the Premier League - The Athletic"
+    "The 10 most underrated players in the Premier League - The Athletic",
+    "Tim Howard’s endorsement of Roberto Martínez for USMNT coach: The ‘most brilliant football mind’"
    ]
   },
   {
@@ -233,7 +233,7 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 2,
+   "kept": 3,
    "skipped": [
     "Team news: Frank updates ahead of Sunderland test",
     "Leeds (A) tickets now on sale; Brentford (A) now sold out",
@@ -249,12 +249,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Liverpool vs Tottenham: Szoboszlai at RB, Fernandes starts LIVE!",
-    "Coventry score late to earn first away point of season at Bournemouth",
-    "Donnarumma howler but Man City hang on against Hull LIVE!",
-    "Leeds up to fourth after late goals to beat Fulham LIVE!",
-    "Sakamoto's late header earns Coventry crucial point at Bournemouth",
-    "Middlesbrough stay top after edging past Portsmouth LIVE!"
+    "Gakpo hits double to haunt Spurs again as Liverpool go third",
+    "Gakpo double sees Liverpool jump to third in PL table",
+    "Maresca admits he was 'shaking' after Donnarumma error",
+    "Donnarumma HOWLER gifts Hull late goal!",
+    "Haaland sees off Hull despite scare after Donnarumma error",
+    "Man City latest: 'Donnarumma problem looms over Maresca'"
    ]
   },
   {
@@ -288,6 +288,17 @@
  ],
  "items": [
   {
+   "title": "Man Utd react after learning Crystal Palace will NOT sell Jean-Philippe Mateta",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTzRQdi1uMFEyeTFnN21pSXFTSmNuZnFkNXFVbU1QcDF0M3Z0Ynk4WnFELWhwcFBDVldUNWNwaTRYTld0cGhEM3VnTmVoejRaRUVqY1JyeDNFYmhSeXNlY0dJcERlTWREY051REYzUS16dEg3d2xMakRlN2lpMVc3cEdtRXdFN09SZ01kSjNFRTVlcVNXMmpLY0RoZUdfbVNtclhfdlVkU3ZjN2psTnZMcFNCaDZ2MFRwYjJSWThMdHY0c1VMRm41M0hpMmlMdw?oc=5",
+   "source": "TEAMtalk",
+   "summary": "",
+   "published": "2026-12-19T19:49:09Z",
+   "id": "4c4cc1f2225c00",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-19T20:18:22Z"
+  },
+  {
    "title": "Brentford U21s 2 Crystal Palace U21s 2: Furo and Nwosu on target as Bees share points in Saunders' final game in charge",
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPREd2eTM5Uk1nTUMyTXd6Mm5ER1RhTEJiT212WnpjeDVKdS1OT2h4aUtMTmFEeGZPS1M4VjlMOXpTc1BQYkxqMjJmSUF3X3podnQ2bUpJYzZzVkJ0RVpWQmxUR05SeHBxbEZTWFhaYmxiU1JfQXZrSS1tQXBIZmJpMldsaWw1ZEc2dXZ1Q0IxS1d4Q05VLUNQQXNNeHVyYVdZbFM2Y0g0cEtMeGNlUXZ5aWFrQ3JWVTZkeV84SmN1TERYT3R0bFEwOVNXRDRJV3hiUnI0T0Nnbm9meHQxR1E?oc=5",
    "source": "Brentford FC",
@@ -297,6 +308,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-19T17:16:30Z"
+  },
+  {
+   "title": "Guehi departs Crystal Palace to join Man City",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmlLRkQzdmVpNW5uamUteVZ2d2xVN3pYT29naVdOcmVJRmZ3b2I4aml4Z0g0RVQ5UHhkOEJ4TUVlWVBUQy1yZ3VwME0wWXJ6UWNaVnh4SkdabERaQTU0TS0wZ3IySWFwZndqWjZBdF8ybzdJT2p6ZGxSZTBHRVluXzQzN2hNQmtZQ3R1UXYtLTVDeWdoS2JKRnFfLTQxM3hEQlJuOEJn?oc=5",
+   "source": "Premier League",
+   "summary": "",
+   "published": "2026-12-19T16:57:58Z",
+   "id": "e35b289ad36abd",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-19T20:18:22Z"
   },
   {
    "title": "Crystal Palace have avoided Aston Villa trap after new signing agreed",
