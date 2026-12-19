@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:21:25Z",
+ "updated": "2026-12-19T06:30:30Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -36,8 +36,8 @@
    "skipped": [
     "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
     "Anja Andersen tager ni spillere med",
-    "FCK og Brøndby skal spille om en tur til Haderslev",
     "Politiet klar til første derby i to år med fans fra begge hold i Parken",
+    "FCK og Brøndby skal spille om en tur til Haderslev",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
     "Midtjysk dødbold afgjorde grim pokalfinale"
    ]
@@ -71,13 +71,13 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 76,
+   "fetched": 73,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
-    "Danish Superligaen Table - Football League Tables & Standings",
+    "UEFA Champions League",
     "Danish Superligaen Table - Football League Tables & Standings",
     "UEFA Conference League"
    ]
@@ -99,7 +99,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 31,
+   "fetched": 33,
    "kept": 2,
    "skipped": [
     "Gabriel Pereira",
@@ -130,12 +130,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
+    "New York City henter træner i søsterklub",
+    "Flemming P. skiftede spor på SL-toppen: Fortryder ikke",
+    "Jesper Sørensen skriver historie med Vancouver",
     "Clement Bischoff vil blive i Holland",
     "Medie: Liverpool arbejder på Chiesa-exit",
-    "De Zerbi har Spurs-italiener klar til Liverpool-brag",
-    "HB Køge-chef jubler: Elsker at være her",
-    "Inter holdt snor i Isaksen og co.",
-    "Woltemade udelukker ikke Juventus-aftale: Er meget glad her"
+    "De Zerbi har Spurs-italiener klar til Liverpool-brag"
    ]
   },
   {
@@ -144,47 +144,47 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Frankrig slår Norge i vildt drama og er i EM-finalen",
     "Seneste nyt fra dansk og international fodbold",
+    "Skuffelse og irritation i norsk lejr over atypisk afslutning",
     "Seneste nyt fra dansk og international cykling",
-    "”Det skriger til himlen” – oprykkere vil reagere i januar",
-    "Seneste nyt fra dansk og international håndbold",
-    "Danmark slutter EM med uskøn sejr"
+    "EM i håndbold – dag 17",
+    "Dansker hyldes trods minimal spilletid",
+    "Frankrig slår Norge i vildt drama og er i EM-finalen"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 47,
+   "kept": 49,
    "skipped": [
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
-    "Premier League: Crystal Palace 2-1 Manchester United - Thomas Frank post-match interview",
-    "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
     "Arsenal accelerate shock £75m signing as club primed to sell with Gunners leading Liverpool, Man Utd",
-    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert"
+    "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
+    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
+    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 6,
+   "fetched": 7,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
     "Overgangsrykter",
+    "Aston Villa - Crystal Palace TV & Stream | TV-tid, kanal",
     "Vinterens overgangsvindu 2027",
     "Overgangsrykter",
-    "Etter å ha slått Sunderland, brøt Crystal Palace kvartfinale-forliset i ligacupen.",
-    "I sjokk over at klubben til Cristiano Ronaldo tilbyr hans sønn en gullkantet kontrakt"
+    "Sunderland - Crystal Palace Odds: Få Eksperttips til kampen"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 52,
-   "kept": 0,
+   "fetched": 50,
+   "kept": 1,
    "skipped": [
     "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
@@ -201,9 +201,9 @@
    "kept": 0,
    "skipped": [
     "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
-    "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
+    "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score",
     "Crystal Palace 2-1 Manchester United | Premier League highlights",
-    "Crystal Palace 2-2 Manchester City | WSL highlights",
+    "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
     "Crystal Palace 1-0 Sunderland highlights",
     "Crystal Palace's Abbie Larkin punishes Aoba Fujino's error to equalise against Manchester City!"
    ]
@@ -211,15 +211,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 43,
+   "fetched": 45,
    "kept": 0,
    "skipped": [
-    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
     "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
-    "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
     "Havertz, Haaland or Calvert-Lewin? Ranking the 10 best Fantasy Premier League strikers - The Athletic",
-    "Arsenal clicked, Villa hit six and Hull humiliated Tottenham. Who won the Premier League weekend?",
-    "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic"
+    "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
+    "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic",
+    "Everton, a search for success and a staggering stat among England’s 92 league clubs - The Athletic",
+    "The 10 most underrated players in the Premier League - The Athletic"
    ]
   },
   {
@@ -240,7 +240,7 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 2,
+   "kept": 3,
    "skipped": [
     "Team news: Frank updates ahead of Sunderland test",
     "The Manager on how he approaches part two of Sunderland double-header",
@@ -294,6 +294,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Grace Williams departs Crystal Palace",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRmE5T3Z2RkhwWXlZV2FPMXlVbWRuWGtCQlpWUGNxZGVWYnFNbk9IZnZWb3VzQkU0dFJIelZsWW5ONk9ZaDd5YmFuSlZLTzR2TWF0SEVWOW4yN0FLamxSbklqZW9NdVI3aWRjd2ppdk9hdFE2NjY4a3lRZm9GWndlRkJKcWhZZFlxMjhJ?oc=5",
+   "source": "Premier League",
+   "summary": "",
+   "published": "2026-12-18T19:54:19Z",
+   "id": "5ce54df9a623b7",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-19T06:30:30Z"
+  },
   {
    "title": "Stefan Borson reveals Jean-Philippe Mateta's likely price if he leaves Crystal Palace in January",
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORnBGS1cwYUNQa29KelQ2SXQzUVhrWllWOE94eHRuV0VNZk5vTGY1ZmM4Qm9BUVJmYmVON3lCT21xelVGbmlabzNFRl9qa3VmMURZSHBheEFCaC1hUjAzeG9OcThHeFBnZmRpUGlybkdtNUdGTGd3WmViSGZ3TXQ4TFhBYXJ5cHlxWDhWYnRwZnJ3RGRZVmR6WUhxVmlSaDEtbG1ZQ3dCWEFIeDZucFFid0ZTSE5xeHo1V2dfUjFQTkpTa0F2a2g1eU44Q29kNDdDSEU2cmdZTlpTRjVDTk5CN1h3?oc=5",
@@ -943,6 +954,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-16T08:04:09Z"
+  },
+  {
+   "title": "Report: Crystal Palace set to confirm £25m signing",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd0hwVkZKYlVKNm9rQU1qd2FXaWUyX2hXdUxHQ3BQQ3E0WjRYcmlIc2FUbHoyY1liS2NLbWEtZ0MtYjNmYkh5V3NocDdQMG80ZkJZRzMyd292Q0VPY0Z0dXQxZ3JzZE1oUDI3ejM1MVdfWEdFOGY2Y0RLNmpyX2NTX3dwMVVWLUxoYVItRXF2Ni10NWs?oc=5",
+   "source": "Yahoo Sports",
+   "summary": "",
+   "published": "2026-12-14T10:50:00Z",
+   "id": "a95b6c1306cc65",
+   "team": "palace",
+   "tag": "officielt",
+   "firstSeen": "2026-12-19T06:30:30Z"
   },
   {
    "title": "Dario Osorio Crystal Palace: Fifth Start Triggers £25m Clause (14 December)",
