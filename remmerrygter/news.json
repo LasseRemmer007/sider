@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:47:25Z",
+ "updated": "2026-12-20T23:56:32Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -43,15 +43,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 24,
+   "fetched": 26,
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
     "Frederik Abrahamsen",
     "Beijmo: Now we have to finish the job in Romania",
-    "Safe standing for F.C. Copenhagen games in Lower Sektion 12",
     "FCK squad to face Universitatea Craiova",
-    "FCK draw 1-1 against FC Lugano"
+    "FCK draw 1-1 against FC Lugano",
+    "Bo Svensson on 3-0 win at Craiova: Great to head into the break like this"
    ]
   },
   {
@@ -69,7 +69,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 88,
+   "fetched": 84,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -88,10 +88,10 @@
    "skipped": [
     "Robin Olsen",
     "Andreas Cornelius",
+    "FC Copenhagen U19 - Squad statistics",
     "Neo Jönsson - Squad number history",
     "Junnosuke Suzuki",
-    "Rodrigo Huescas",
-    "Rúnar Alex Rúnarsson - Player profile 26/27"
+    "Rodrigo Huescas"
    ]
   },
   {
@@ -114,10 +114,10 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Højlund scorede mod sin gamle klub, men det var ikke nok for Napoli",
     "'Vi rykker ikke ned': Grum nedrykningsstatistik preller af på United",
-    "31 gange har 'Rekord-Robert' sat dansk svømmerekord",
+    "30 gange har 'Rekord-Robert' sat dansk svømmerekord",
     "Frankrig er europamestre efter magtdemonstration mod Tyskland",
-    "Storklub i frit fald: Manchester United på sidstepladsen efter nyt nederlag",
     "Bronze-dramaet fortsætter: Norge nedlægger protest over 'absurd' dommerkendelse",
     "Norge raser på dommerne: 'En fuldstændig katastrofe'"
    ]
@@ -128,12 +128,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Schalke 04 brød vild måltørke og vandt i sidste sekund",
-    "Westerlo holdt stand trods hektisk slutning",
-    "Arteta raser over dommeren: Aldrig et straffe",
-    "Ipswich fyrer Gary O'Neil",
-    "Pochettino efter nyt nederlag: Vi var bedre end Arsenal",
-    "De Bruyne vraget: Til ingen nytte for os"
+    "Napoli-præsident slår fast: Allegri bliver",
+    "Vanløses sportschef stopper i klubben.",
+    "Mbappé strålede i Real-sejr",
+    "Højlund-scoring på gammel hjemmebane var ikke nok for Napoli",
+    "Medie: Vitor Pereira på blokken i Ipswich",
+    "AC's fremtid i Barcelona meldes usikker"
    ]
   },
   {
@@ -142,32 +142,32 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Serie A: Atalanta - Napoli",
+    "Seneste nyt fra dansk og international fodbold",
+    "Højlund scorede i danskeropgør",
+    "EM-situation ryster eksperter: - Det er håbløst",
     "EM's finaledag",
     "Suveræne Frankrig vinder EM-guld",
-    "Seneste nyt fra dansk og international fodbold",
-    "Norge misser medalje efter vild afgørelse",
-    "\"Helt vanvittigt\" – norske stjerner forstår intet af afgørende kendelse"
+    "Norge misser medalje efter vild afgørelse"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 54,
+   "kept": 53,
    "skipped": [
-    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
+    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
     "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa"
+    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 17,
+   "fetched": 19,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -175,13 +175,13 @@
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Vinterens overgangsvindu 2027",
     "Overgangsrykter",
-    "Overgangsrykter"
+    "Torsdagens Premier League-rykter"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 57,
+   "fetched": 56,
    "kept": 2,
    "skipped": [
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
@@ -209,15 +209,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 33,
+   "fetched": 32,
    "kept": 0,
    "skipped": [
+    "Gary O’Neil sacked by Ipswich Town - The Athletic",
     "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
-    "Gary O’Neil sacked by Ipswich Town",
+    "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job",
     "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
     "Premier League Forum: Is the title race over already? Was picking Donnarumma over Trafford an error?",
-    "Bruno Fernandes says bottom-placed Manchester United will not be relegated – ‘It won’t happen to us’",
-    "Mauricio Pochettino, Mikel Arteta and their 25-year friendship: ‘They were like brothers’"
+    "Bruno Fernandes says bottom-placed Manchester United will not be relegated – ‘It won’t happen to us’ - The Athletic"
    ]
   },
   {
@@ -226,12 +226,12 @@
    "fetched": 100,
    "kept": 2,
    "skipped": [
+    "Crystal Palace miss chance to escape relegation zone after blowing lead",
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
     "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
     "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
     "The staggering relegation stat that will terrify Man Utd",
-    "Pochettino explains surprise Heaven decision after Man Utd criticism",
-    "Carabao Cup draw: Liverpool discover semi-final opponents"
+    "Pochettino explains surprise Heaven decision after Man Utd criticism"
    ]
   },
   {
@@ -240,12 +240,12 @@
    "fetched": 100,
    "kept": 3,
    "skipped": [
-    "Goal: Sunderland 2-2 Palace",
     "Team news: Your Palace XI for today's game against Sunderland",
     "Frank on taking learnings and positives from draw at Sunderland",
     "Report: Palace held at Sunderland after Osorio double",
     "Team news: Frank updates ahead of Sunderland test",
-    "The Manager on how he approaches part two of Sunderland double-header"
+    "The Manager on how he approaches part two of Sunderland double-header",
+    "Predicted line-ups for Premier League teams in Matchweek 16"
    ]
   },
   {
@@ -254,19 +254,19 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Fernandes says relegation 'won't happen' to Man Utd",
-    "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
     "Arsenal hold on to beat Man Utd despite fightback from bottom side",
-    "Rashford debate: EVERY word of Keane and Richards' heated exchange",
-    "Ipswich sack manager O'Neil",
-    "Ipswich latest: Keane says Ipswich 'lost trust' in O'Neil"
+    "Arsenal edge thriller to leave Man Utd bottom at Christmas",
+    "Fernandes says relegation 'won't happen' to Man Utd",
+    "'Relegation WON'T happen to Man Utd' - Keane reacts to Bruno's bold statement",
+    "Stale, lacking control and disrespectful - what pundits said about Arsenal win",
+    "Ipswich sack manager O'Neil"
    ]
   },
   {
    "team": "palace",
    "url": "https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml",
-   "fetched": 19,
-   "kept": 2,
+   "fetched": 18,
+   "kept": 1,
    "skipped": [
     "Another collapse and a worrying injury - Palace rue latest costly finale",
     "Frank brings notes to fixture pile-up rant",
