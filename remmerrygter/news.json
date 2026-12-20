@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:51:01Z",
+ "updated": "2026-12-20T07:10:24Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -26,14 +26,13 @@
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Abold.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
-   "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "kept": 0
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 84,
-   "kept": 2,
+   "fetched": 77,
+   "kept": 1,
    "skipped": [
     "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
     "Anja Andersen tager ni spillere med",
@@ -60,9 +59,11 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
+   ]
   },
   {
    "team": "fck",
@@ -73,7 +74,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 84,
+   "fetched": 83,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -93,8 +94,8 @@
     "Robin Olsen",
     "Andreas Cornelius",
     "FC Copenhagen U19 - Squad statistics",
+    "Neo Jönsson - Squad number history",
     "Junnosuke Suzuki",
-    "Thomas Jørgensen - Squad number history",
     "Rodrigo Huescas"
    ]
   },
@@ -102,14 +103,14 @@
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 31,
-   "kept": 2,
+   "kept": 1,
    "skipped": [
     "Gabriel Pereira",
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
-    "Watch Universitatea Craiova vs FC Koebenhavn live today: Who is broadcasting the match on TV and via live stream?",
+    "CS Universitatea Craiova vs FC Copenhagen Box Score - December 17, 2026 - The Athletic",
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
-    "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
-    "Copenhagen fall again as Midtjylland reach Danish Cup semis"
+    "Watch Universitatea Craiova vs FC Koebenhavn live today: Who is broadcasting the match on TV and via live stream?",
+    "Preview: Copenhagen vs Lugano - prediction, team news, lineups"
    ]
   },
   {
@@ -118,12 +119,12 @@
    "fetched": 20,
    "kept": 1,
    "skipped": [
+    "For første gang i over fem år spilles en finale uden Norge",
     "FC Barcelona så tidligt rødt, men uddelte stadig klø",
     "Mathias Gidsel brager løs kort før VM",
     "Sang og dans skal hjælpe Frankrig mod EM-guld",
     "Pogacar skamroser Vingegaard: 'Bedste klatrer nogensinde'",
-    "Curling-VM udskudt efter værtsnation trækker sig",
-    "Pytlick om fan-konflikt: 'Irriterede mig grænseløst'"
+    "Curling-VM udskudt efter værtsnation trækker sig"
    ]
   },
   {
@@ -132,12 +133,12 @@
    "fetched": 30,
    "kept": 1,
    "skipped": [
-    "Botman åbner for Newcastle-brud",
-    "Farke efter ny sejr: Vi skal fortsætte",
-    "Leipzig-anfører holder fremtiden åben",
-    "Barcelona tromlede videre",
-    "Juventus knuste Roma",
-    "Rasmussen nettede i sen Bochum-nedtur"
+    "Interessen vokser for brandvarm Ementa",
+    "Julenostalgi: AGF's kvartfinale i Mesterholdenes Europa Cup",
+    "Kræftsyg Norwich-træner reagerer på hyldest: Jeg græd",
+    "Barca-keeper har brækket næsen",
+    "437 kampe og fire fyringer: Troels Bech har bare været Troels Bech",
+    "Botman åbner for Newcastle-brud"
    ]
   },
   {
@@ -147,31 +148,31 @@
    "kept": 0,
    "skipped": [
     "Seneste nyt fra dansk og international fodbold",
+    "Pogacar stoppet af politiet i rekordforsøg",
+    "\"En vanvittig finale\" – eksperter i ekstase",
     "Seneste nyt fra dansk og international håndbold",
     "Voldsom skade overskygger topkamp",
-    "Jacobsens nye projekt giver ikke ekspert ro i maven",
-    "EM i håndbold – dag 17",
-    "Seneste nyt fra dansk og international cykling"
+    "Jacobsens nye projekt giver ikke ekspert ro i maven"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 50,
+   "kept": 51,
    "skipped": [
-    "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
+    "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
     "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
-    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa",
-    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?"
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
+    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 14,
+   "fetched": 17,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -185,8 +186,8 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 54,
-   "kept": 2,
+   "fetched": 55,
+   "kept": 1,
    "skipped": [
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
@@ -213,13 +214,13 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 47,
+   "fetched": 51,
    "kept": 0,
    "skipped": [
     "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
     "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
     "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic",
-    "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
+    "Mauricio Pochettino, Mikel Arteta and their 25-year friendship: ‘They were like brothers’",
     "The 10 most underrated players in the Premier League - The Athletic",
     "Aston Villa’s 2026: Europa League glory, summer exodus and the ending of Emery’s first era - The Athletic"
    ]
