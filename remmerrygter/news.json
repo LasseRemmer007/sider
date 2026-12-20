@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:08:29Z",
+ "updated": "2026-12-20T01:51:01Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -13,20 +13,26 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Atipsbladet.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
+   "fetched": 4,
+   "kept": 0,
+   "skipped": [
+    "Afsløring: Man. United i dialog med Hammarby om Chido Obi",
+    "Sætter ord på Brøndby-exit",
+    "FC Midtjylland – Hajduk Split",
+    "Brøndby IF"
+   ]
+  },
+  {
+   "team": "fck",
+   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Abold.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
    "kept": 0,
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
-   "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Abold.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
-   "kept": 0
-  },
-  {
-   "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 96,
+   "fetched": 84,
    "kept": 2,
    "skipped": [
     "FCK showcases championship prowess just in the nick of time, yet grapples with an uncommon array of challenges",
@@ -54,11 +60,9 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 1,
+   "fetched": 0,
    "kept": 0,
-   "skipped": [
-    "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
-   ]
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
@@ -69,7 +73,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 89,
+   "fetched": 84,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -89,15 +93,15 @@
     "Robin Olsen",
     "Andreas Cornelius",
     "FC Copenhagen U19 - Squad statistics",
-    "Neo Jönsson - Squad number history",
     "Junnosuke Suzuki",
+    "Thomas Jørgensen - Squad number history",
     "Rodrigo Huescas"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 30,
+   "fetched": 31,
    "kept": 2,
    "skipped": [
     "Gabriel Pereira",
@@ -167,7 +171,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 13,
+   "fetched": 14,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -182,14 +186,14 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 54,
-   "kept": 1,
+   "kept": 2,
    "skipped": [
-    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Chelsea’s transfer strategy ahead of January 2027 explained",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
+    "Chelsea’s transfer strategy ahead of January 2027 explained",
     "Fabrizio Romano delivers double Man Utd transfer verdict",
-    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal"
+    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
+    "Chelsea Will Not Sell or Loan Estevao in January, Romano Says"
    ]
   },
   {
@@ -198,24 +202,24 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
+    "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
     "Carabao Cup semi-final draw: Everton play Man City, Liverpool draw Crystal Palace in last four",
     "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score",
     "Crystal Palace 2-1 Manchester United | Premier League highlights",
-    "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back",
     "Crystal Palace's Abbie Larkin punishes Aoba Fujino's error to equalise against Manchester City!",
-    "Crystal Palace 1-0 Sunderland highlights"
+    "Crystal Palace 1-0 Sunderland: Quinten Timber fires Eagles into Carabao Cup semi-finals as Thomas Frank's side earn back"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 48,
+   "fetched": 47,
    "kept": 0,
    "skipped": [
     "Carabao Cup semi-final draw: Everton to face Manchester City, Liverpool to play Crystal Palace",
     "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
-    "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
     "Fantasy Premier League traps to avoid: From rushing to sign Joao Pedro to abandoning Arsenal’s defence - The Athletic",
+    "‘It’s like he knows everything about you’: How Pochettino manages players – and gets so many to love him",
     "The 10 most underrated players in the Premier League - The Athletic",
     "Aston Villa’s 2026: Europa League glory, summer exodus and the ending of Emery’s first era - The Athletic"
    ]
@@ -226,9 +230,9 @@
    "fetched": 100,
    "kept": 2,
    "skipped": [
-    "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
     "Manchester United's relegation isn't certain ... yet. Plus: Lazio win Rome derby",
+    "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
     "The staggering relegation stat that will terrify Man Utd",
     "Pochettino explains surprise Heaven decision after Man Utd criticism",
     "Carabao Cup draw: Liverpool discover semi-final opponents"
@@ -241,11 +245,11 @@
    "kept": 3,
    "skipped": [
     "Team news: Frank updates ahead of Sunderland test",
-    "Leeds (A) tickets now on sale; Brentford (A) now sold out",
     "The Manager on how he approaches part two of Sunderland double-header",
     "Predicted line-ups for Premier League teams in Matchweek 16",
     "Our Carabao Cup semi-final opponents - revealed!",
-    "Frank: We played with great intensity"
+    "Frank: We played with great intensity",
+    "Report & Highlights: Palace reach another semi-final after seeing off Sunderland"
    ]
   },
   {
