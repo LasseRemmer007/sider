@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:56:32Z",
+ "updated": "2026-12-21T03:20:55Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -16,20 +16,21 @@
    "fetched": 2,
    "kept": 0,
    "skipped": [
-    "Afsløring: Man. United i dialog med Hammarby om Chido Obi",
-    "Brøndby IF"
+    "Brøndby IF",
+    "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Abold.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 66,
+   "fetched": 61,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
@@ -69,16 +70,9 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 84,
+   "fetched": 0,
    "kept": 0,
-   "skipped": [
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "Starting Lineups - Inter Club D'Escaldes vs FC Copenhagen | 26.11.2026",
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "UEFA Champions League",
-    "Danish Superligaen Table - Football League Tables & Standings"
-   ]
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
@@ -97,7 +91,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 32,
+   "fetched": 31,
    "kept": 1,
    "skipped": [
     "Gabriel Pereira",
@@ -129,7 +123,7 @@
    "kept": 0,
    "skipped": [
     "Napoli-præsident slår fast: Allegri bliver",
-    "Vanløses sportschef stopper i klubben.",
+    "Vanløses sportschef stopper i klubben",
     "Mbappé strålede i Real-sejr",
     "Højlund-scoring på gammel hjemmebane var ikke nok for Napoli",
     "Medie: Vitor Pereira på blokken i Ipswich",
@@ -159,37 +153,37 @@
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
     "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw"
+    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
+    "Evann Guessand is finished at Crystal Palace, he's surely heading back to Aston Villa"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 19,
+   "fetched": 22,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
     "Overgangsrykter",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
+    "Manchester United sist på Premier League-tabellen like før kamp mot Arsenal",
     "Vinterens overgangsvindu 2027",
-    "Overgangsrykter",
-    "Torsdagens Premier League-rykter"
+    "Tap i London - målforskjell unna jumboplass"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 56,
+   "fetched": 55,
    "kept": 2,
    "skipped": [
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
-    "Fabrizio Romano delivers double Man Utd transfer verdict",
-    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
     "Chelsea Will Not Sell or Loan Estevao in January, Romano Says",
-    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven"
+    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
+    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven",
+    "Man Utd: Romano reveals chances of Estupinan, Osimhen moves - 'There is a serious possibility'"
    ]
   },
   {
@@ -198,12 +192,12 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
     "Sunderland 2-2 Crystal Palace | Premier League highlights",
+    "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
     "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
     "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream",
-    "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!",
-    "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January"
+    "Liverpool 1-1 Crystal Palace | Women's Super League highlights",
+    "Premier League predictions & Jones Knows' best bets: Liverpool vs Tottenham, Arsenal vs Manchester United and more!"
    ]
   },
   {
@@ -216,8 +210,8 @@
     "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job",
     "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
-    "Premier League Forum: Is the title race over already? Was picking Donnarumma over Trafford an error?",
-    "Bruno Fernandes says bottom-placed Manchester United will not be relegated – ‘It won’t happen to us’ - The Athletic"
+    "Bruno Fernandes says bottom-placed Manchester United will not be relegated – ‘It won’t happen to us’ - The Athletic",
+    "Premier League Forum: Is the title race over already? Was picking Donnarumma over Trafford an error? - The Athletic"
    ]
   },
   {
@@ -302,6 +296,17 @@
    "team": "palace",
    "tag": "nyhed",
    "firstSeen": "2026-12-20T20:47:25Z"
+  },
+  {
+   "title": "Palace's survival bid not helped by 'throwing away points', says Wharton",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHBhN3ZxYWpaZldCMzZjUm9qNWM4eExXdDBpcFNDbkJEdVBwemlQVHB4Y1NHXzFlVXlydXpJVVhCM0l0T0RnbU4taVhrN3VWd01mZTZiQzZfYUhIbXZFaXhSYldJaGNRWlpOZUx5ak5yTGlSaUMycU43ajdwNXl4SUJ1SlJqcWtTTC1YWERzQzhIYjIyUVRtc3pJTmR3eEVWcnBob2VQaDBOZDRxejZSWVlWdjZkWjIzRXc?oc=5",
+   "source": "SportyTV",
+   "summary": "",
+   "published": "2026-12-20T17:37:30Z",
+   "id": "eeb44b8503cbee",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-21T03:20:55Z"
   },
   {
    "title": "Nottm Forest could go back in for Crystal Palace star",
