@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:53:50Z",
+ "updated": "2026-12-21T19:58:32Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -16,9 +16,9 @@
    "fetched": 3,
    "kept": 0,
    "skipped": [
+    "Sætter ord på Brøndby-exit",
     "Brøndby IF",
-    "Afsløring: Man. United i dialog med Hammarby om Chido Obi",
-    "Sætter ord på Brøndby-exit"
+    "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
    ]
   },
   {
@@ -30,7 +30,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 60,
+   "fetched": 58,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
@@ -48,18 +48,18 @@
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
-    "Frederik Abrahamsen",
-    "Beijmo: Now we have to finish the job in Romania",
-    "FCK squad to face Universitatea Craiova",
+    "Beijmo: I'll struggle to sleep tonight",
+    "Visiting guide for FC Lugano-fans",
     "FCK draw 1-1 against FC Lugano",
-    "Bo Svensson on 3-0 win at Craiova: Great to head into the break like this"
+    "Second half: Universitatea Craiova 0-3 FCK",
+    "Nadja Brahe Andersen"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 1,
-   "kept": 1
+   "fetched": 0,
+   "kept": 0
   },
   {
    "team": "fck",
@@ -70,7 +70,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 94,
+   "fetched": 97,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -91,20 +91,20 @@
     "Andreas Cornelius",
     "Neo Jönsson - Squad number history",
     "Junnosuke Suzuki",
-    "Rodrigo Huescas",
-    "Rúnar Alex Rúnarsson - Player profile 26/27"
+    "Gabriel Pereira",
+    "Rodrigo Huescas"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 29,
-   "kept": 2,
+   "fetched": 28,
+   "kept": 3,
    "skipped": [
     "Gabriel Pereira",
     "FC Copenhagen vs Lugano Box Score - December 10, 2026 - The Athletic",
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
-    "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
+    "Watch FC Koebenhavn vs Lugano live today: Who is broadcasting the match on TV and via live stream?",
     "Preview: Copenhagen vs Lugano - prediction, team news, lineups",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis"
    ]
@@ -115,26 +115,26 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Norge bekræfter EM-protest efter dommeres 'regelbrud'",
-    "Napoli-ejer langer ud efter Rasmus Højlunds holdkammerater",
-    "Holdkammerat hylder NHL-dansker efter debut",
-    "Da Bogere gav Aarhus det største adrenalinkick",
-    "Grønlands kvinder slår USA og kvalificerer sig til VM i håndbold",
-    "'Vi rykker ikke ned': Grum nedrykningsstatistik preller af på United"
+    "De jagtede den perfekte angriber - nu er deres lappeløsning i gang med historisk sæson",
+    "Roberto Martinez er ny landstræner i USA",
+    "Pogacar-chef undrer sig over Vingegaards seneste påfund",
+    "Kroatisk håndboldlegende stopper til sommer",
+    "Protest om dommeres 'regelbrud' bliver afvist",
+    "Holdkammerat hylder NHL-dansker efter debut"
    ]
   },
   {
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 0,
+   "kept": 2,
    "skipped": [
-    "Emery savner ikke Rogers og Martinez: Nyt kapitel",
-    "Sky: Trabzonspor og Spurs enige om Richarlison",
-    "Rygtetid: Jon Dahl misser Bristol-job",
-    "Union-anfører fik kedeligt jubilæum: Lægger en dæmper på",
-    "Ny FCM-sydkoreaner: Vil gå i Lees fodspor",
-    "Fremad Amager lejer angriber i AB"
+    "Bayern-boss raser: Det er skandaløst",
+    "Medie: Lazio står til transferforbud",
+    "Chelsea-stjerne tilbage",
+    "HamKam klarede skærene: Bliver i Eliteserien",
+    "Watkins afviser United: Jeg er glad her",
+    "Burnley ramt af transferforbud"
    ]
   },
   {
@@ -143,54 +143,54 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "EM – dagen derpå",
-    "Alle står i kø for at hylde stjerne",
-    "Transferdommen: Kan supertalenterne erstatte Roglic?",
     "Seneste nyt fra dansk og international fodbold",
-    "Napoli-ejer ringede til livestudie efter snak om trænerfyring",
-    "Seneste nyt om tennis og de danske spillere"
+    "Fløj overrasket over VM-plads – ekspert tror på stor fremtid",
+    "Seneste nyt fra dansk og international håndbold",
+    "Seneste nyt fra dansk og international cykling",
+    "UAE-komet med opsigtsvækkende beslutning: - Vil ikke brænde ud for tidligt",
+    "EM – dagen derpå"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 55,
+   "kept": 54,
    "skipped": [
     "Crystal Palace transfers, latest news, rumours and gossip: Live updates, goals and highlights",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-    "Jean-Philippe Mateta 'is leaving Crystal Palace' and there's nothing they can do - Expert",
-    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw"
+    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 24,
+   "fetched": 27,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
     "Overgangsrykter",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
+    "Spesialtilbud til semifinalen i ligacupen",
     "Nytt mareritt for Manchester United etter rystende bilder: – De skaller hverandre ned",
-    "Vinterens overgangsvindu 2027",
-    "Tap i London - målforskjell unna jumboplass"
+    "Overgangsrykter"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 54,
-   "kept": 2,
+   "fetched": 56,
+   "kept": 3,
    "skipped": [
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
     "Chelsea’s transfer strategy ahead of January 2027 explained",
-    "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan",
     "Fabrizio Romano delivers double Man Utd transfer verdict",
-    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal"
+    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
+    "Fabrizio Romano reveals Man Utd transfer call on Ayden Heaven"
    ]
   },
   {
@@ -199,26 +199,26 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Sunderland 2-2 Crystal Palace | Premier League highlights",
-    "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
+    "Ref Watch: Should Sunderland have been awarded the corner they scored from against Crystal Palace?",
     "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
-    "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream",
+    "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
+    "Sunderland 2-2 Crystal Palace | Premier League highlights",
     "Liverpool 1-1 Crystal Palace | Women's Super League highlights",
-    "Crystal Palace vs Manchester United LIVE! Premier League match updates, news and score"
+    "Sunderland vs Crystal Palace LIVE! Premier League match updates, news, score and how to watch and stream"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 34,
+   "fetched": 37,
    "kept": 0,
    "skipped": [
     "Gary O’Neil sacked by Ipswich Town - The Athletic",
     "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
-    "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job",
-    "Manchester United’s attack is too good for them to go down: Here’s why - The Athletic",
+    "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
     "Does being bottom of the Premier League at Christmas doom a team to relegation?",
-    "Premier League Forum: Is the title race over already? Was picking Donnarumma over Trafford an error? - The Athletic"
+    "Cody Gakpo’s Sliding Doors moment has worked out for him and Liverpool - The Athletic",
+    "Bruno Fernandes says bottom-placed Manchester United will not be relegated – ‘It won’t happen to us’ - The Athletic"
    ]
   },
   {
@@ -227,25 +227,25 @@
    "fetched": 100,
    "kept": 2,
    "skipped": [
+    "Why it is time for Man Utd to panic after Arsenal defeat",
     "Crystal Palace miss chance to escape relegation zone after blowing lead",
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
-    "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
-    "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
     "The staggering relegation stat that will terrify Man Utd",
-    "Pochettino explains surprise Heaven decision after Man Utd criticism"
+    "'Irritated' Thomas Frank brings receipts to rant about Palace fixture congestion",
+    "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 2,
+   "kept": 3,
    "skipped": [
-    "Team news: Your Palace XI for today's game against Sunderland",
-    "Frank on taking learnings and positives from draw at Sunderland",
     "Team news: Frank updates ahead of Sunderland test",
     "Report: Palace held at Sunderland after Osorio double",
+    "Frank on taking learnings and positives from draw at Sunderland",
     "Wharton: We keep working and stay together",
+    "Team news: Your Palace XI for today's game against Sunderland",
     "The Manager on how he approaches part two of Sunderland double-header"
    ]
   },
@@ -255,12 +255,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Arsenal hold on to beat Man Utd despite fightback from bottom side",
-    "Poch says 'bottom three a disaster' as Arteta fumes at Man Utd penalty",
-    "Fernandes says relegation 'won't happen' to Man Utd",
-    "'Relegation WON'T happen to Man Utd' - Keane reacts to Bruno's bold statement",
-    "'Cool your jets!' - Micah & Keane's HEATED debate over Rashford!",
-    "Rashford debate: EVERY word of Keane and Richards' heated exchange"
+    "Chelsea vs Aston Villa LIVE!",
+    "Man Utd's most significant transfer window ever - but can they spend?",
+    "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
+    "Transfer Centre LIVE! Watkins rules out PL return amid Man Utd links",
+    "Merson: Man Utd's next two games are their biggest in 20 years",
+    "Man Utd latest: Carra urges Poch to fix defence to avoid relegation"
    ]
   },
   {
@@ -293,6 +293,61 @@
   }
  ],
  "items": [
+  {
+   "title": "Maher Carrizo could leave Copenhagen: Ajax seeks new loan club",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0lDLXNuZl9WWkM3OFZrU2RDdUxwQ3B2NmtfUU1sOVliVUhBQ0RZUFVYVDhZTlNOZm91MENPMS1mSm9PV3k4T3ZzQkI5cXZoRHBhdGVDazVlZG84OXlMY0ZqR0x2czVIcGdScTZldGtaYjBIOVgwekdSendLOUVYZ3R1QUQySEplOWQ2dWRwbnVNeV90ZXQtdm9SNWhYSVJl?oc=5",
+   "source": "Tu Futbolero",
+   "summary": "",
+   "published": "2026-12-21T19:15:54Z",
+   "id": "e690d42a4318c4",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-21T19:58:32Z"
+  },
+  {
+   "title": "Dougie Freedman: Man United hold talks to appoint ex-Crystal Palace transfer genius",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNek5BbjVvdVJvaFFVMXdvXzctcm1ESzlSUVlOaFFfNDgySWtNVmI2WXZmdUpDaGtmMXZtT3RFbmFlN0g5VHNNX2h1RVpVR0FILTFVVnIzUFFEOUR4UWtybEJ4ZVJiSHpYWXFJVjdkXzN1S1lNVFQzMmF3SGZlVmRVekgtTFd3S3hxQXB4NmZ5VmhKbld2OWtUUkQxc0w?oc=5",
+   "source": "Yahoo Sports",
+   "summary": "",
+   "published": "2026-12-21T19:00:00Z",
+   "id": "1211256ea01415",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-21T19:58:32Z"
+  },
+  {
+   "title": "eROAMING eSIM signs Crystal Palace sponsorship deal",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbGhBNW5IMUlFZVA0UDd1Z2I4VlM0S2JLeDFkSE9Id0w3alJUSjZjbXlpRVY5NWVWZC04UFJVUE5Pd1FlSWJSWEVtMF91eGlMUE1TZTJpaDBQV3JUVWNLNG8tXzItT3NMNmxiZDh6Vm92WUtOek02cGVfZE54NVczWUxYNmJ1b1o1UGxiR090TXhTTFFUSGR0LQ?oc=5",
+   "source": "mobilenewscwp.co.uk",
+   "summary": "",
+   "published": "2026-12-21T14:18:30Z",
+   "id": "f8c6c5cb0c000e",
+   "team": "palace",
+   "tag": "officielt",
+   "firstSeen": "2026-12-21T19:58:32Z"
+  },
+  {
+   "title": "Helsingborg henter Marcus Allbäcks søn",
+   "link": "https://bold.dk/fodbold/stillinger/sverige-superettan/nyheder/helsingborg-henter-marcus-allbacks-son",
+   "source": "bold.dk",
+   "summary": "Helsingborg IF styrker forsvaret med Rasmus Allbäck, som er søn af FC København-legenden Marcus Allbäck. Helsingborg IF har mandag præsenteret Rasmus Allbäck som ny mand i klubben. Den 22-årige venstreback kommer til fra FC Stockholm Internazionale, som netop er rykket op i den n",
+   "published": "2026-12-21T14:04:33Z",
+   "id": "e165f906975c1c",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-21T19:58:32Z"
+  },
+  {
+   "title": "Knap 200 mio. kroner: Se de danske klubbers Europa-indtægt",
+   "link": "https://bold.dk/fodbold/stillinger/conference-league/nyheder/knap-200-mio-kroner-se-de-danske-klubbers-europa-indtaegt",
+   "source": "bold.dk",
+   "summary": "Bold giver dig her i artiklen et overblik over, hvor mange millioner kroner AGF, FC Nordsjælland, FC Midtjylland og FC København er sikret i indtægter fra UEFA's præmiepenge og bonusser. Fire for fire. Alle Superliga-klubberne formåede at avancere fra ligafasen i Conference Leagu",
+   "published": "2026-12-21T13:00:00Z",
+   "id": "efa27d8aee35b2",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-21T19:58:32Z"
+  },
   {
    "title": "Crystal Palace transfer rumours: John Stones",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RY1NSTldrbzFGUlN0SXJReklRTmhZR2hFdS1NcFozeXlJMENxX24xR0JSazdwRFR4d01TTDVWSS1ZTDZuOGk1aWJVWjZuajltV0ZIMUVtZWtHN3JBX3M4MXBxUXdyZG5r?oc=5",
