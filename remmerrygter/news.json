@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:59:22Z",
+ "updated": "2026-12-22T21:14:50Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -13,12 +13,11 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Atipsbladet.dk%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 5,
+   "fetched": 4,
    "kept": 0,
    "skipped": [
     "Nu er han FC Københavns dyreste",
     "Afsløring: Flere klubber jagter dansk mester i Sverige",
-    "Sætter ord på Brøndby-exit",
     "Brøndby IF",
     "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
    ]
@@ -46,7 +45,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
@@ -76,7 +75,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 98,
+   "fetched": 100,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -121,12 +120,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Kan kendte danskere slå landsholdet i tennis?",
-    "Dansk mesterklub flekser muskler med 'kæmpe transfer'",
-    "Dansk landsholdsspiller vender hjem",
-    "Kendt råd om ankelskader har skabt udbredt misforståelse",
-    "Danske dopingsager får nyt uafhængigt system fra 2027",
-    "Dansk landsholdsspiller på tavlen i portugisisk målfest"
+    "Gidsels vilde målform var ikke nok for Füchse",
+    "Jesper Hansens drop bragte guldet i fare",
+    "Tidligere spansk fodboldboss taber i højesteret i sag om VM-kys",
+    "'Rekord-Robert' er ikke på julekort med sit kælenavn: 'Mine ambitioner stopper ikke der'",
+    "Flere fra Maradonas sundhedsteam idømmes fængsel i sag om hans død",
+    "Kan kendte danskere slå landsholdet i tennis?"
    ]
   },
   {
@@ -135,12 +134,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Rygtetid: Buksa klar på Udinese-farvel",
-    "Nijmegen-træner meldes tæt på MLS",
-    "Maradonas personlige læge idømt 10 års fængsel",
-    "Vitus Friis er stolt over ny OB-aftale",
-    "Medie: Atletico jagter City-back",
-    "BBC: Chido kan ende på Uniteds U21-hold"
+    "Molde-dansker om forlængelse: Jeg nyder virkelig Molde",
+    "LIVE: Isaksen på pletten!",
+    "Spurs-boss: Niveauet har aldrig været højere",
+    "Luis Rubiales taber kyssesag i højesteret",
+    "Sky: Besiktas lurer på Chiesa",
+    "Molde belønner dansk midtbanespiller"
    ]
   },
   {
@@ -149,51 +148,51 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Læge idømt ti års fængsel i sag om Maradonas død",
+    "Super Cup-finale: Inter – Lazio",
+    "Seneste nyt fra dansk og international håndbold",
     "Seneste nyt fra dansk og international fodbold",
-    "- Det er hårdt, siger Bjerg om nyt Tour-fravalg",
-    "Seneste nyt fra dansk og international cykling",
-    "Stjerne i chok-exit – nu trækker han sig fra prestigefuld turnering",
-    "Seneste nyt fra dansk og international håndbold"
+    "Vingegaard kender nu sit comeback: - Kan kun være tilfreds",
+    "Læge idømt ti års fængsel i sag om Maradonas død",
+    "”Det siger jo noget om, hvem han er” – panel storroser Rune"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 50,
+   "kept": 51,
    "skipped": [
-    "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
+    "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
+    "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-    "Jean-Philippe Mateta ‘hopeful’ of sealing dream January move to Man Utd – Exclusive",
-    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?",
-    "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update"
+    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
+    "Crystal Palace 2 Man Utd 1 – Was this United’s worst result this season? Did clash of heads impact Heaven?"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Overgangsrykter",
     "Sjansesløseriet ble kostbart",
-    "Vinterens overgangsvindu 2027",
-    "Overgangsrykter"
+    "Strand Larsen-scoring ikke nok for Palace",
+    "Vinterens overgangsvindu 2027"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 58,
+   "fetched": 59,
    "kept": 5,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
+    "Romano Issues Man Utd Triple Transfer Update on Mateta, Bassey and Simakan",
     "Chelsea’s transfer strategy ahead of January 2027 explained",
     "Fabrizio Romano delivers double Man Utd transfer verdict",
     "Man Utd transfers: Romano gives huge update on five targets and three potential exits"
@@ -216,7 +215,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 39,
+   "fetched": 37,
    "kept": 0,
    "skipped": [
     "Gary O’Neil sacked by Ipswich Town - The Athletic",
@@ -224,7 +223,7 @@
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
     "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
     "Which Premier League players are at risk of a yellow card suspension over Christmas fixtures?",
-    "RB Leipzig plan to keep Antonio Nusa in January, executive Marcel Schafer says - The Athletic"
+    "Xabi Alonso’s Chelsea have quickly reached a tipping point"
    ]
   },
   {
@@ -235,10 +234,10 @@
    "skipped": [
     "Crystal Palace miss chance to escape relegation zone after blowing lead",
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
-    "The staggering relegation stat that will terrify Man Utd",
     "Carabao Cup semifinal draw: Liverpool to face Palace, holders Man City get Everton",
     "How Arsenal overcame record hardship to secure Premier League title",
-    "Anthony transfer reveals different trajectories between Fulham and flourishing rivals"
+    "Man Utd bottom of Premier League table at Christmas after Arsenal loss",
+    "Chelsea on alert for Scott swoop as two stars face uncertain futures"
    ]
   },
   {
@@ -248,11 +247,11 @@
    "kept": 3,
    "skipped": [
     "Sparta Prague (H) tickets now on sale",
+    "Mingueza on Osorio impact and sticking together",
     "Report: Palace held at Sunderland after Osorio double",
     "Team news: Your Palace XI for today's game against Sunderland",
     "Frank on taking learnings and positives from draw at Sunderland",
-    "Wharton: We keep working and stay together",
-    "Revealed: Your Player of the Match from Palace's draw at Sunderland"
+    "Wharton: We keep working and stay together"
    ]
   },
   {
@@ -262,11 +261,11 @@
    "kept": 0,
    "skipped": [
     "Every Premier League club's January transfer plans revealed",
-    "Transfer Centre LIVE! Send us your January transfer window questions",
+    "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
+    "Transfer Centre LIVE! Your January transfer window questions answered",
+    "Man Utd consider Toney move as January striker search intensifies",
     "The tactical tweak that could save Man Utd from relegation",
-    "Why Manzambi is such a fun addition to the Premier League",
-    "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
-    "Ten-man Villa earn win at Chelsea as two-goal hero Alysson escapes red"
+    "Ipswich latest: England assistant Barry frontrunner to take over"
    ]
   },
   {
@@ -299,6 +298,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Dean Henderson's stance on Crystal Palace exit amid Nottingham Forest 'whispers' - Expert",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWU9nUk5GWml5anNNaHBzUXFKUWZBV0tzcXNIc3ZjOTh3TVpwMU5EbERQNFdJdjJiOGtiN25kV2ZGSG4yaVlfazg5NUZmZDVORFhQbDZsNW8xd0U2OHdjdXJFbGthajNGOTJhVGg1VkJ5R3R5Y2d4VXZ3ZXRDQWZjQVJIbzd1ZjNEMzNpVjV2VW1Bd0xBUVpUMXU2MkdCa3hiR2c1cjBnTHBiQTNmdks3ZG53Z0dhbVJOeXlyRTRUT0c4NFVsZEo2S1g4Y2o4NzJ6RUZj?oc=5",
+   "source": "Football Insider",
+   "summary": "",
+   "published": "2026-12-22T17:30:00Z",
+   "id": "f4bb404d95905b",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-22T21:14:50Z"
+  },
   {
    "title": "Jean-Philippe Mateta open to joining Man United in January, but Crystal Palace reluctant to sell - Fabrizio Romano",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaEdMamdzODNLQWFHLVNydjY3cTk5WFEyNU42X1p1THhoVU9JYVNTSjFfM1dvc0dOTUhOa0lJWUVuWk15MFQtTUVid1pNS2k4M0FYT0VETHhRNXd5RXFBRmxBMUhiWEdtN2MwZzRvV0lWd0pNa1lvSElZaTlaZWY4bGJKQ3lxcmZkSGoyWDNTSk1xZW43Z2E4RV9JdkJwTWt3MUZ6aWhjX2pUUkF1dmJnbHBiQ053YzNPSjdLQUdRMGFJZjREcGFFVdIBzgFBVV95cUxNejY0azByR2dkX3FrMXdsQ3hlYllBbDg5bXZwZE5KOFJnYk5rSC1qdVI4QTZ1Q2hFODZqSjl3WFBqeWVrSG9iVXVrS2ROWE1kNEtzNTg5VDhaYTFCVDVsRk9GaWpmZHB1THZkOEdOMUN3TnY1M3lsOVJMYUl1TVRCSV9SODR4Rk1OOUotcHZzUjVpZ3dwSkJ0NnZSdEtYY1FnUHBITHJ4a0wyMEluVU5hcTBvYTcxWERuMV9wVnB1WU5KUzVDb05ZR2k3UThXdw?oc=5",
