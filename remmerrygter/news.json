@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:26:56Z",
+ "updated": "2026-12-23T15:02:06Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -32,29 +32,29 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 64,
+   "fetched": 63,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
     "FCK og Brøndby skal spille om en tur til Haderslev",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
-    "AGF-spiller scorede årets mål",
     "Midtjysk dødbold afgjorde grim pokalfinale",
-    "FCK i kæmpe pokal-ydmygelse"
+    "FCK i kæmpe pokal-ydmygelse",
+    "AGF får bronze trods nederlag til Brøndby"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 26,
+   "fetched": 24,
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
-    "Beijmo: I'll struggle to sleep tonight",
     "Visiting guide for FC Lugano-fans",
     "FCK draw 1-1 against FC Lugano",
     "F.C. København vs. Heart of Midlothian F.C. / Getafe CF 2027-02-25",
-    "Second half: Universitatea Craiova 0-3 FCK"
+    "Second half: Universitatea Craiova 0-3 FCK",
+    "Nadja Brahe Andersen"
    ]
   },
   {
@@ -76,14 +76,14 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 97,
+   "fetched": 96,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
     "Starting Lineups - Inter Club D'Escaldes vs FC Copenhagen | 26.11.2026",
-    "Danish Superligaen Table - Football League Tables & Standings",
     "UEFA Champions League",
+    "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings"
    ]
   },
@@ -104,15 +104,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 26,
+   "fetched": 25,
    "kept": 3,
    "skipped": [
-    "Gabriel Pereira",
     "FC Copenhagen vs Lugano Box Score - December 10, 2026 - The Athletic",
     "Copenhagen's automatic qualification hopes dented by Lugano",
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
     "Watch FC Koebenhavn vs Lugano live today: Who is broadcasting the match on TV and via live stream?",
-    "Ajax seek new loan club for forward"
+    "Ajax seek new loan club for forward",
+    "Copenhagen fall again as Midtjylland reach Danish Cup semis"
    ]
   },
   {
@@ -121,12 +121,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Danske sportsstjerner giver samme svar, når de bliver spurgt til julemaden",
-    "Berømt avis hylder Isaksens og sammenligner scoringer med Messi og billard",
-    "NBA udvider med nyt hold i Las Vegas i 2029",
-    "Isaksen var flyvende, da Lazio-danskere vandt første trofæ i Italien",
-    "Gidsels vilde målform var ikke nok for Füchse",
-    "Jesper Hansens drop bragte guldet i fare"
+    "Ikast snupper bagspiller fra Viborg",
+    "1363 kg kokain og stak sin fætter ned: Tidligere hollandsk landsholdsspiller idømt otte års fængsel",
+    "VM-beslutning kaldes forkastelig og hul i hovedet",
+    "Uefa-præsident stiller spørgsmål til Rusland-boykot",
+    "Samme svar går igen, når danske sportsstjerner får spørgsmål om julemad",
+    "NBA udvider med nyt hold i Las Vegas i 2029"
    ]
   },
   {
@@ -135,12 +135,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Inter-træner raser efter finale: Banen var katastrofal",
-    "Julenostalgi: Første kvindefodboldkamp i Idrætsparken",
-    "Efter blandet efterår: VSK Aarhus skal hente nye spillere",
-    "Dansker blev draftet som nummer to i MLS: Jeg er beæret",
-    "UEFA-boss sætter spørgsmålstegn ved Rusland-boykot",
-    "Medie: Thomas Frank har udset sig Everton-stopper"
+    "Øhlenschlæger åbnede målkontoen i Tyrkiet",
+    "Scholes: Manchester United skal hente Lewandowski",
+    "Quincy Promes idømt otte års fængsel",
+    "Avis: Dorgu på blokken i Roma",
+    "Bolton-spiller sigtet for voldtægt",
+    "Luka Racic forlader Litauen"
    ]
   },
   {
@@ -149,26 +149,26 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Isaksen får guddommelig hyldest i Italien",
-    "Isaksen afgør finale med to scoringer",
     "Seneste nyt fra dansk og international fodbold",
-    "NBA udvider med nyt hold – prisen er svimlende",
+    "Tidligere hollandsk landsholdsspiller får otte års fængsel",
     "Seneste nyt fra dansk og international håndbold",
-    "Vingegaard kender nu sit comeback: - Kan kun være tilfreds"
+    "I Italien er der kommet et udtryk om danske stjerner",
+    "Isaksen afgør finale med to scoringer",
+    "- Jeg skal lære at lytte, siger Tauson"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 54,
+   "kept": 59,
    "skipped": [
+    "Rio Cardines | Loan Life Trailer",
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
-    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
+    "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-    "Jersey Mike's Trophy: Arsenal and Crystal Palace U21s knocked out",
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
-    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw"
+    "Jersey Mike's Trophy: Arsenal and Crystal Palace U21s knocked out"
    ]
   },
   {
@@ -188,15 +188,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 58,
+   "fetched": 59,
    "kept": 5,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "Romano Issues Man Utd Triple Transfer Update on Mateta, Bassey and Simakan",
-    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
-    "Chelsea’s transfer strategy ahead of January 2027 explained",
-    "Fabrizio Romano delivers double Man Utd transfer verdict"
+    "Man Utd January targets: Romano explains transfer stance",
+    "Fabrizio Romano delivers double Man Utd transfer verdict",
+    "Man Utd choose THREE top priority striker targets as Romano reveals TWO will say yes to signing"
    ]
   },
   {
@@ -216,57 +216,50 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 37,
+   "fetched": 0,
    "kept": 0,
-   "skipped": [
-    "Gary O’Neil sacked by Ipswich Town - The Athletic",
-    "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
-    "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
-    "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
-    "Which Premier League players are at risk of a yellow card suspension over Christmas fixtures?",
-    "Xabi Alonso’s Chelsea have quickly reached a tipping point"
-   ]
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Aespn.co.uk%20OR%20site%3Aespn.com%20OR%20site%3Astandard.co.uk%20OR%20site%3Acroydonadvertiser.co.uk%20OR%20site%3Amylondon.news%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 1,
+   "kept": 0,
    "skipped": [
+    "Man United should have had penalty in Crystal Palace defeat - KMI panel",
     "Crystal Palace miss chance to escape relegation zone after blowing lead",
     "Thomas Frank drops Crystal Palace selection hint after shock Carabao Cup omission",
     "Why it is time for Man Utd to panic after Arsenal defeat",
     "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-    "Arsenal injury update: Saka, Lewis-Skelly, Mosquera latest return dates",
-    "Man Utd bottom of Premier League table at Christmas after Arsenal loss"
+    "Arsenal injury update: Saka, Lewis-Skelly, Mosquera latest return dates"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 4,
+   "kept": 3,
    "skipped": [
     "Carabao Cup semi-final dates confirmed",
+    "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton",
     "Sparta Prague (H) tickets now on sale",
+    "Brentford (H) fixture moved",
     "Mingueza on Osorio impact and sticking together",
-    "Report: Palace held at Sunderland after Osorio double",
-    "Team news: Your Palace XI for today's game against Sunderland",
-    "Frank on taking learnings and positives from draw at Sunderland"
+    "Report: Palace held at Sunderland after Osorio double"
    ]
   },
   {
    "team": "palace",
    "url": "https://www.skysports.com/rss/11095",
    "fetched": 20,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
     "Every Premier League club's January transfer plans revealed",
-    "Man Utd consider Toney move as January striker search intensifies",
-    "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-    "Ipswich latest: England assistant Barry frontrunner to take over",
-    "The tactical tweak that could save Man Utd from relegation",
-    "Transfer Centre LIVE! Your January transfer window questions answered"
+    "Transfer Centre LIVE! Man Utd should sign Lewandowski on loan, says Scholes",
+    "PL Predictions: How will your team fare on Boxing Day?",
+    "O'Reilly agrees contract extension as Man City appeal verdict looms",
+    "Man Utd latest: 'It was a shock' - Lammens reveals Poch's big changes",
+    "Arsenal latest: Could Saka return this weekend?"
    ]
   },
   {
@@ -299,6 +292,72 @@
   }
  ],
  "items": [
+  {
+   "title": "Everton transfer stance on Michael Keane amid Crystal Palace interest as contract ticks down",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOa01yWTN4emQzb094MXFkanJCUVdrRUNzM2V6R2xtYlVVaDYxeWtQMmIwVUNvQnNQa1hsblNteWZrMXpRQUlST21YS24wakJOZ1hYbHpfVXF3VG9OLVFGTzNyUzFxZXFsZlJDcVVhNHdVbkN6Mlc0eFVSWkZMTVBGSXFlVm1JYkZHTmU0QkNLQUYyVUlQOXZKaGNDQmxHcVhFYzVlLVpGUW5vVjA?oc=5",
+   "source": "Liverpool Echo",
+   "summary": "",
+   "published": "2026-12-23T12:37:00Z",
+   "id": "8e902d8f046d8c",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
+  {
+   "title": "He Wants to Join: Crystal Palace Ready to Sign Former England Star in January",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkc3V3N4WHZEMGwwbGFzNXdpNGd2WXdLdnZKR1FvLThzakp3ZDhkbEozOE9iWERjNVhXOXN0U2JtaG5XMVpvQ21hVVJkNm1FQ0FBQmhTc2dLUS12b3RrMTg2NWVycG5NWFpoVHNJcHdqUEVQOTlxeVEyZWRNZXZOWTlzVUFCVWNuRUg2cU82cFJLNnhtZThr?oc=5",
+   "source": "GiveMeSport",
+   "summary": "",
+   "published": "2026-12-23T12:16:14Z",
+   "id": "95b6220a486c4e",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
+  {
+   "title": "Crystal Palace targeting Everton defender Michael Keane in January transfer window - The Athletic",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjBhZGtVd1FZX3hzQ1VQSzkwZFV2RU9zdXRFc1J3Mzd0SmVDLVFsNEdlbW1mWl9IbDBveEZXV2VwRGZrUDM2Q2xVbS1MV2U3SlA0SExyQTQ1ZElLdU1iQVNIdjJDajc0djM2emVjYi1GcHk5NHdPVG9CdW9KRjY5LVZxaEhVU205YzFWQ1h2ZWZyVU1JSFN1dEtTNGdjZVJQd2VnWmNxaG8?oc=5",
+   "source": "The New York Times",
+   "summary": "",
+   "published": "2026-12-23T10:58:54Z",
+   "id": "f27f7d56ebafda",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
+  {
+   "title": "Michael Keane: crucial January Palace transfer interest",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB2cjdUWC0wdUtpZE1zdWVfZjhycVhhV09Uanc0TmZKZjRfX2VIM2lSNlRFTTJ0LWpBUkJfcHVyLUxNeE9DbFRkazcxek5tdkdFcnY5YXlIU2xPLVdMVlBqRmNHTDNyVFR3OFZlaXZ3?oc=5",
+   "source": "Dave.Sport",
+   "summary": "",
+   "published": "2026-12-23T09:40:00Z",
+   "id": "7fba3eb505f865",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
+  {
+   "title": "Everton’s Michael Keane linked with Crystal Palace move worth around £3m in January",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWUR4UkM5WGRLNHYtY2F5WHJUSEZjZ25nZml4R2dHcnVaS25PX1BETUc3M0Q1TU9PSG9sTVlCRDUzd0JuOTNmTzFxRHROUm5FSnVERmZhRXRMamNWU25EckJYclpBekFUQVh2VVJYU2xyRUlkT00wUjJldmhneTJmNGtSdHBidEFOUlpmNkJVWGhtb0xXZERTS3RB?oc=5",
+   "source": "Read Everton",
+   "summary": "",
+   "published": "2026-12-23T08:45:15Z",
+   "id": "cddd22555dc03c",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
+  {
+   "title": "Crystal Palace eyeing £3 million deal for Everton’s Michael Keane",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3NmeHdNM1FFZ01sanBwZWFDQlZtUVRiZHBRQ2k4NXF4UXN1V21wS25GTzgtSlZaVll0RWtxS0ZFYTJpdDR3Y1g4T0VjMXAtZWtPYnVYY0RYQVZ6eFFEa081VXQ3YjVUUlk1TmZjUDNzbjNIOWJQN3kzbmswc3RKd1doYUQ2VjRfRTFqRDlURmI?oc=5",
+   "source": "Yahoo Sports",
+   "summary": "",
+   "published": "2026-12-23T07:37:00Z",
+   "id": "ed798f8fc9144b",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
   {
    "title": "Sources: Crystal Palace exploring Michael Keane deal ahead of January",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDFRZWpjSXgtZVdDNmowZ2VnVXpsbTV5V3U1YnZVX1lkeENpaXc4LUhvR0kyQXVaS0lCSEJBTW82d1B3TklCUFdOWWQ1SFRpUWk1a25xRlF1V3h3N2V0U1hXbGtYcWpkdEVUaFpteEozYVdIWGJPSHZIVkZrSWhuOTZuZmUzUDc0cHptU2xEOG9JR3NpSDlvNmd2UEZrbklVMVdoalFxdDBRV2hkYkhycg?oc=5",
@@ -466,6 +525,17 @@
    "firstSeen": "2026-12-21T19:58:32Z"
   },
   {
+   "title": "Everton latest: Keane unlikely to leave amid Palace interest",
+   "link": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights",
+   "source": "Sky Sports",
+   "summary": "",
+   "published": "2026-12-21T09:00:00Z",
+   "id": "f58bffde9c37d5",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
+  },
+  {
    "title": "Crystal Palace transfer rumours: John Stones",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RY1NSTldrbzFGUlN0SXJReklRTmhZR2hFdS1NcFozeXlJMENxX24xR0JSazdwRFR4d01TTDVWSS1ZTDZuOGk1aWJVWjZuajltV0ZIMUVtZWtHN3JBX3M4MXBxUXdyZG5r?oc=5",
    "source": "BBC",
@@ -475,6 +545,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-21T10:53:50Z"
+  },
+  {
+   "title": "Gossip: Crystal Palace in race for Stones",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNDNBSlNYRGFZVGpITDNFWkRHMS1LMXNYcGlMeGlPNmtHc1MtTEd0YXNqcVJfU0dVdXNnVUJCZVJOZVZuUUYxWUR2UjIwcmFoNUI0Y24wU2M5SEhyQXN6OVpNUkREbndkMnJGU0s3VVUzcWJKMW42Y1Zzc3NZMHVLQzVYUWtvZ2thUW1WblJYWUJ0d0U?oc=5",
+   "source": "Yahoo Sports",
+   "summary": "",
+   "published": "2026-12-21T07:57:00Z",
+   "id": "280ca9d5b10cba",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-23T15:02:06Z"
   },
   {
    "title": "Man Utd Eye Mateta as Palace Resist January Sale",
