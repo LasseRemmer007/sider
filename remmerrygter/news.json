@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:42:32Z",
+ "updated": "2026-12-24T06:44:38Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -31,39 +31,38 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 63,
+   "fetched": 61,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
     "FCK og Brøndby skal spille om en tur til Haderslev",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
-    "Politiet klar til første derby i to år med fans fra begge hold i Parken",
     "Midtjysk dødbold afgjorde grim pokalfinale",
-    "FCK i kæmpe pokal-ydmygelse"
+    "FCK i kæmpe pokal-ydmygelse",
+    "AGF får bronze trods nederlag til Brøndby"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 24,
+   "fetched": 23,
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
     "Visiting guide for FC Lugano-fans",
     "FCK draw 1-1 against FC Lugano",
     "Second half: Universitatea Craiova 0-3 FCK",
-    "Nadja Brahe Andersen",
-    "GOAL SHOW: Mohamed Elyounoussi - 50 goals for FCK"
+    "GOAL SHOW: Mohamed Elyounoussi - 50 goals for FCK",
+    "Bo Svensson: The players gave everything in Lugano draw"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 2,
+   "fetched": 1,
    "kept": 0,
    "skipped": [
-    "Nu er han FC Københavns dyreste",
-    "Afsløring: Man. United i dialog med Hammarby om Chido Obi"
+    "Nu er han FC Københavns dyreste"
    ]
   },
   {
@@ -103,30 +102,23 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 25,
+   "fetched": 23,
    "kept": 2,
    "skipped": [
     "FC Copenhagen vs Lugano Box Score - December 10, 2026 - The Athletic",
     "Copenhagen's automatic qualification hopes dented by Lugano",
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
+    "Watch Universitatea Craiova vs FC Koebenhavn live today: Who is broadcasting the match on TV and via live stream?",
     "Ajax seek new loan club for forward",
-    "Copenhagen fall again as Midtjylland reach Danish Cup semis",
-    "Celtic scout Rosenborg star, but any deal would be challenging"
+    "Copenhagen fall again as Midtjylland reach Danish Cup semis"
    ]
   },
   {
    "team": "fck",
    "url": "https://www.dr.dk/nyheder/service/feeds/sporten",
-   "fetched": 20,
+   "fetched": 0,
    "kept": 0,
-   "skipped": [
-    "Ronaldo scorer mål nummer 992 i Super Cup-triumf",
-    "Annes mor fik fred på førstepladsen, men missede mesterskab",
-    "Tidligere United-stjerne efterlyser selverkendelse: 'De er i nedrykningsfare'",
-    "Sportsdomstol vil ikke behandle russisk skiskydningsklage",
-    "Ikast snupper bagspiller fra Viborg",
-    "VM-beslutning kaldes forkastelig og hul i hovedet"
-   ]
+   "error": "HTTP Error 403: Forbidden"
   },
   {
    "team": "fck",
@@ -134,12 +126,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
+    "Panel: Dorgu blev snydt for straffe i United-nedtur",
+    "Medie: Kongressen vil afhøre Infantino",
+    "Neestrups svære Viborg-farvel: Kørte rundt i timevis",
+    "FCN er Superligaens mest skydegale hold",
     "Arteta afviser Mosquera-exit",
-    "Carvalho i fokus: Brentford-boss accepterer undskyldning",
-    "Santos forlænger med Arthur Melo",
-    "Edin Terzic åben for Bundesliga-retur",
-    "Medie: Everton har budt på Luis Suárez",
-    "Leverkusen-boss afviser nye signings"
+    "Carvalho i fokus: Brentford-boss accepterer undskyldning"
    ]
   },
   {
@@ -160,20 +152,20 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 60,
+   "kept": 61,
    "skipped": [
     "Rio Cardines | Loan Life Trailer",
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
     "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
     "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-    "Jersey Mike's Trophy: Arsenal and Crystal Palace U21s knocked out",
-    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window"
+    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
+    "Jersey Mike's Trophy: Arsenal and Crystal Palace U21s knocked out"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 29,
+   "fetched": 28,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -188,14 +180,14 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 60,
-   "kept": 5,
+   "kept": 6,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Romano Issues Man Utd Triple Transfer Update on Mateta, Bassey and Simakan",
-    "Football gossip: Nunez, Keane, Camara, Schade, Balogun, Fernandez",
+    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
     "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
-    "Fabrizio Romano delivers double Man Utd transfer verdict"
+    "Fabrizio Romano delivers double Man Utd transfer verdict",
+    "Man Utd transfers: Romano gives huge update on five targets and three potential exits"
    ]
   },
   {
@@ -204,10 +196,10 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
+    "Mikel Arteta provides update on Bukayo Saka: 'He's adamant to come back!'",
     "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal a",
-    "Ref Watch: Should Sunderland have been awarded the corner they scored from against Crystal Palace?",
     "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
-    "Analysis: Why are Crystal Palace conceding so many late goals?",
+    "Ref Watch: Should Sunderland have been awarded the corner they scored from against Crystal Palace?",
     "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
     "Premier League transfer news: What every club plans to do in 2027 January window"
    ]
@@ -215,7 +207,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 38,
+   "fetched": 45,
    "kept": 1,
    "skipped": [
     "Gary O’Neil sacked by Ipswich Town - The Athletic",
@@ -244,11 +236,11 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Apremierleague.com%20OR%20site%3Acpfc.co.uk%20OR%20site%3Atransfermarkt.com%20OR%20site%3Atransfermarkt.co.uk%29%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 2,
+   "kept": 3,
    "skipped": [
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
-    "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton",
     "Sparta Prague (H) tickets now on sale",
+    "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton",
     "Carabao Cup semi-final dates confirmed",
     "Brentford (H) fixture moved",
     "Mingueza on Osorio impact and sticking together"
