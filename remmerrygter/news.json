@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:37:18Z",
+ "updated": "2026-12-25T18:57:58Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -74,7 +74,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 98,
+   "fetched": 97,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -102,7 +102,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 16,
+   "fetched": 17,
    "kept": 2,
    "skipped": [
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
@@ -131,14 +131,14 @@
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 0,
+   "kept": 2,
    "skipped": [
-    "Lazio har lovet Gattuso: Danskere bliver ikke solgt i januar",
-    "FA 2000 gafler Vanløse-profil",
-    "Inter vil beholde Calhanoglu",
-    "Steffen Højer holder alle døre åbne efter AaB-exit",
-    "Leverkusen-boss udelukker vintersalg af Quansah",
-    "Liverpool-stopper klar igen efter skrækdebut: Spillet på U21-holdet"
+    "Lampard indrømmer: Svært at møde Chelsea",
+    "Medie: Bonucci afviser Serie A-job",
+    "Wirtz peger på afgørende årsag til fremgang",
+    "Medie: Juventus forhører sig på Dorgu",
+    "Avis: Roma vil hente Chelsea-kant",
+    "Enrique om Barcelona-comeback: Usandsynligt"
    ]
   },
   {
@@ -147,54 +147,54 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "28-årig olympisk sprinter er død",
-    "Store stjerner kan snart hentes kvit og frit",
     "Seneste nyt fra dansk og international fodbold",
-    "Dansk McLaren-es har aldrig drømt om Formel 1",
+    "James nedtoner NBA-møde mod sin søn",
+    "Ekspert ser signal i Pogacars ord om rivaler",
+    "Så er det NU",
     "Seneste nyt om tennis og de danske spillere",
-    "Overtime Awards 2026"
+    "28-årig olympisk sprinter er død"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 59,
+   "kept": 56,
    "skipped": [
+    "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
     "Rio Cardines | Loan Life Trailer",
+    "FM27 predicts every player Sheffield United will sign if promoted",
     "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
-    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window",
-    "Man United dealt striker transfer blow as Premier League rivals plan to reject any offer",
-    "U21 Highlights: Luton Town 5-1 Crystal Palace"
+    "Jean-Philippe Mateta makes decision over Man Utd transfer for January window"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 29,
+   "fetched": 26,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Overgangsrykter",
     "Liverpools semifinalemotstander er klar",
-    "Nytt mareritt for Manchester United etter rystende bilder: – De skaller hverandre ned",
-    "United-krisen fortsetter: – Verre enn Sunday League"
+    "United-krisen fortsetter: – Verre enn Sunday League",
+    "Antonio Nusa til Arsenal? Leipzig skal ha senket prisen"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 55,
+   "fetched": 54,
    "kept": 5,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
+    "Man Utd transfer boost after £10m deal as striker ‘open to move’",
     "Jean Philippe-Mateta 'very open' to Man Utd January transfer as talks revealed",
-    "Fabrizio Romano delivers double Man Utd transfer verdict",
-    "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’"
+    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
+    "Fabrizio Romano delivers double Man Utd transfer verdict"
    ]
   },
   {
@@ -203,26 +203,26 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
+    "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
     "Analysis: Why are Crystal Palace conceding so many late goals?",
     "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal a",
+    "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
     "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala",
-    "Liverpool 1-1 Crystal Palace | Women's Super League highlights",
-    "Premier League transfer news: What every club plans to do in 2027 January window"
+    "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 43,
+   "fetched": 49,
    "kept": 1,
    "skipped": [
     "Gary O’Neil sacked by Ipswich Town - The Athletic",
     "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
     "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
-    "The Expected Premier League Table: Aston Villa’s signings thrive. Man Utd’s… not so much",
-    "Which Premier League players are at risk of a yellow card suspension over Christmas fixtures?"
+    "Finding a centre-back for Manchester United and Mauricio Pochettino - The Athletic",
+    "The Expected Premier League Table: Aston Villa’s signings thrive. Man Utd’s… not so much"
    ]
   },
   {
@@ -246,18 +246,18 @@
    "kept": 2,
    "skipped": [
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
-    "Frank on Christmas, Arsenal and responding to setbacks",
+    "Predicted line-ups for Premier League teams in Matchweek 17",
     "Sparta Prague (H) tickets now on sale",
-    "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton",
+    "Frank on Christmas, Arsenal and responding to setbacks",
     "'We will stay up' - How many teams in bottom three at Christmas do this?",
-    "Brentford (H) fixture moved"
+    "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton"
    ]
   },
   {
    "team": "palace",
    "url": "https://www.skysports.com/rss/11095",
    "fetched": 20,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
     "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
     "Man Utd latest: Pochettino outlines need for 'warriors' in January",
@@ -297,6 +297,50 @@
   }
  ],
  "items": [
+  {
+   "title": "Chiakha åbner op om Vejle-tid: Hård periode",
+   "link": "https://bold.dk/fodbold/klubber/rosenborg/nyheder/chiakha-abner-op-om-vejle-tid-hard-periode",
+   "source": "bold.dk",
+   "summary": "Amin Chiakha fortæller i et interview med norske Nettavisen, at det var hårdt at blive frosset ud i FC København og efterfølgende blive udlejet til Vejle. Amin Chiakha nyder stor succes i den norske liga for Rosenborg, hvor han blev topscorer i den netop overståede sæson. Inden d",
+   "published": "2026-12-25T18:57:00Z",
+   "id": "8a6556ead67270",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-25T18:57:58Z"
+  },
+  {
+   "title": "Crystal Palace Transfer Rumour: Best €19m Danilo Santos Offer Boost",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4a1pGQ0JubVhSQ1RMV05ORi1JWEJiMDZma1ZGY2JabDN1NGx1dm9abjdKa19XY2JwdHlyeXVUbFgtZGhKb01ZZjhSVHJKVGd5X01NXzlPcDRIMGN5M0NWdWF3Q19sTFdWSV83bTNjMG1mZmhtZEZjWQ?oc=5",
+   "source": "Dave.Sport",
+   "summary": "",
+   "published": "2026-12-25T16:47:00Z",
+   "id": "9c5c5a2eef9cce",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-25T18:57:58Z"
+  },
+  {
+   "title": "Papers: Man Utd eye Balogun deal with Palace's Mateta 'very open' to joining",
+   "link": "https://www.skysports.com/football/news/11095/13627396/man-utd-want-to-reunite-mauricio-pochettino-and-folarin-balogun-with-crystal-palace-star-jean-philippe-mateta-very-open-to-joining-paper-talk",
+   "source": "Sky Sports",
+   "summary": "The top stories and transfer rumours from Saturday's newspapers...",
+   "published": "2026-12-25T16:35:00Z",
+   "id": "57e8d6c9df9694",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-25T18:57:58Z"
+  },
+  {
+   "title": "Medie: FCK og FCM lurer på Hammarby-profil",
+   "link": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/medie-fck-og-fcm-lurer-pa-hammarby-profil",
+   "source": "bold.dk",
+   "summary": "FC København og FC Midtjylland er interesserede i Hammarbys Frank Junior Adjei. Det kan Expressen ifølge Fotbollskanalen fortælle. FC København og FC Midtjylland kigger mod Sverige i jagten på forstærkninger. Begge Superliga-klubber har nemlig rettet blikket mod Hammarby, hvor 22",
+   "published": "2026-12-25T13:10:24Z",
+   "id": "769dbd835b8051",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-25T18:57:58Z"
+  },
   {
    "title": "Crystal Palace Transfer News: Talks for 11-Goal Star Yilmaz",
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1udFNQY0FRWXpKb2xCZHg0eVllM29hSFFYb0pNQ3FocWZPdEljZm9LOENpODB3THowLVNydV9nZHNuSXIzX2N4UEFES1ZtbTNtVTFxMHpFb0tqVXZLTTAyZFBKbGZmNDRvZy1icQ?oc=5",
