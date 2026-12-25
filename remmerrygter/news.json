@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:57:58Z",
+ "updated": "2026-12-25T23:16:13Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -51,9 +51,9 @@
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
     "FCK draw 1-1 against FC Lugano",
     "Second half: Universitatea Craiova 0-3 FCK",
+    "THE FCK LIST: Top 3 dribblers",
     "GOAL SHOW: Mohamed Elyounoussi - 50 goals for FCK",
-    "Bo Svensson: The players gave everything in Lugano draw",
-    "F.C. Copenhagen give Christmas support to around 4,900 families this year"
+    "Bo Svensson: The players gave everything in Lugano draw"
    ]
   },
   {
@@ -69,7 +69,8 @@
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20Copenhagen%22%20OR%20%22FC%20K%C3%B8benhavn%22%20OR%20FCK%29%20%22Fabrizio%20Romano%22%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 0,
-   "kept": 0
+   "kept": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
@@ -107,8 +108,8 @@
    "skipped": [
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
     "CS Universitatea Craiova vs FC Copenhagen Box Score - December 17, 2026 - The Athletic",
-    "Ajax seek new loan club for forward",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
+    "Ajax seek new loan club for forward",
     "Celtic scout Rosenborg star, but any deal would be challenging",
     "Everton transfer news: Merseyside club eye Algerian starlet who supports Chelsea"
    ]
@@ -119,26 +120,26 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Chiakha gik fra fortvivlelse i Vejle til topscorer i Norge på et år: 'Det var utrolig svært'",
+    "Ny teknologi skal forbedre atleters træning: 'Hjernegodt for dem, der har det. Pisseærgerligt for de andre'",
     "28-årig sydafrikansk OL-sprinter er død",
     "Ro i salen: Det er ikke 'roh'. Det er 'rrrruuuuuhhh'",
-    "Holger Rune har store grand slam-ambitioner for 2026",
-    "VM-blues ramte nordmændene: 'Man følte sig ganske enkelt tom'",
-    "Danmarks nye verdensetter tvivlede selv på stor bedrift",
-    "Messi eller CR7? Fodboldlisten kårer årtusindets bedste"
+    "Holger Rune har store grand slam-ambitioner for 2027",
+    "Danmarks nye verdensetter tvivlede selv på stor bedrift"
    ]
   },
   {
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 2,
+   "kept": 1,
    "skipped": [
-    "Lampard indrømmer: Svært at møde Chelsea",
-    "Medie: Bonucci afviser Serie A-job",
-    "Wirtz peger på afgørende årsag til fremgang",
-    "Medie: Juventus forhører sig på Dorgu",
-    "Avis: Roma vil hente Chelsea-kant",
-    "Enrique om Barcelona-comeback: Usandsynligt"
+    "Le Bris hylder Sunderland-profil: Indbegrebet af vores identitet",
+    "Inter-præsident erkender defensiv krise: Vi skal have rettet op",
+    "Newcastle-træner om Haaland: Håber, vi kan stoppe ham",
+    "Fortaleza forlænger med succestræner",
+    "Bernardo Silva: Real Madrid er umulig at sige nej til",
+    "Midtjylland-profil drømmer om Liverpool-skifte"
    ]
   },
   {
@@ -159,42 +160,42 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 56,
+   "kept": 59,
    "skipped": [
-    "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
     "Rio Cardines | Loan Life Trailer",
     "FM27 predicts every player Sheffield United will sign if promoted",
     "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
     "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January",
+    "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Jean-Philippe Mateta makes decision over Man Utd transfer for January window"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 26,
+   "fetched": 28,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
+    "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Overgangsrykter",
     "Liverpools semifinalemotstander er klar",
-    "United-krisen fortsetter: – Verre enn Sunday League",
-    "Antonio Nusa til Arsenal? Leipzig skal ha senket prisen"
+    "United-krisen fortsetter: – Verre enn Sunday League"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 54,
+   "fetched": 53,
    "kept": 5,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
-    "Man Utd transfer boost after £10m deal as striker ‘open to move’",
-    "Jean Philippe-Mateta 'very open' to Man Utd January transfer as talks revealed",
+    "Manchester United handed major transfer boost after £10m deal as striker ‘open to move’",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
-    "Fabrizio Romano delivers double Man Utd transfer verdict"
+    "Fabrizio Romano delivers double Man Utd transfer verdict",
+    "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’"
    ]
   },
   {
@@ -207,22 +208,22 @@
     "Analysis: Why are Crystal Palace conceding so many late goals?",
     "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal a",
     "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
-    "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala",
-    "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!"
+    "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
+    "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 49,
+   "fetched": 53,
    "kept": 1,
    "skipped": [
     "Gary O’Neil sacked by Ipswich Town - The Athletic",
-    "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
+    "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
     "Forest click, Brighton soar and nobody can stop Harvey Barnes. Who won the Premier League weekend?",
-    "Finding a centre-back for Manchester United and Mauricio Pochettino - The Athletic",
-    "The Expected Premier League Table: Aston Villa’s signings thrive. Man Utd’s… not so much"
+    "The Expected Premier League Table: Aston Villa’s signings thrive. Man Utd’s… not so much",
+    "Review of 2026: World Cup heroes (and villains), Arsenal triumph, and a jaw-dropping judgment - The Athletic"
    ]
   },
   {
@@ -234,8 +235,8 @@
     "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
     "Man United should have had penalty in Crystal Palace defeat - KMI panel",
     "Man Utd get new penalty review for challenge on Patrick Dorgu",
-    "Arsenal XI vs Crystal Palace: Confirmed team news, predicted lineup and injury latest for Premier League",
     "Crystal Palace miss chance to escape relegation zone after blowing lead",
+    "Arsenal XI vs Crystal Palace: Confirmed team news, predicted lineup and injury latest for Premier League",
     "Crystal Palace hopes of Arsenal win hit as Frank reveals new injury blows"
    ]
   },
@@ -247,9 +248,9 @@
    "skipped": [
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
     "Predicted line-ups for Premier League teams in Matchweek 17",
+    "'We will stay up' - How many teams in bottom three at Christmas do this?",
     "Sparta Prague (H) tickets now on sale",
     "Frank on Christmas, Arsenal and responding to setbacks",
-    "'We will stay up' - How many teams in bottom three at Christmas do this?",
     "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton"
    ]
   },
@@ -297,6 +298,17 @@
   }
  ],
  "items": [
+  {
+   "title": "Everton agree Crystal Palace signing in bold predicted January transfer window",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczdkZ1lCa0ROVmNXMUZnbWtuS0V1M2RsSldvRE8yb1ZGUUxFYTdENmVCRFVSZWNlUlJiUGZPYng2MzZjcTE0Q29iUHYyOWZ2WmRKaHdzM2l1bUZCVkRRTFBSX0hvUUU0WHNZUkhfdWdnX0JVcE1UbjVRNHlULUxwekw5Zko5LUFma1h5ZFlNdlZ4WnpldE9aNWdmVE5ieFJYYUZoWExWQ2pJSnN3eFNQdU1EajhhaWxscmE4?oc=5",
+   "source": "3 Added Minutes",
+   "summary": "",
+   "published": "2026-12-25T19:00:00Z",
+   "id": "5e5e51b9ff4eab",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-25T23:16:13Z"
+  },
   {
    "title": "Chiakha åbner op om Vejle-tid: Hård periode",
    "link": "https://bold.dk/fodbold/klubber/rosenborg/nyheder/chiakha-abner-op-om-vejle-tid-hard-periode",
