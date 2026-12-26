@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T19:46:33Z",
+ "updated": "2026-12-26T23:04:29Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -30,7 +30,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 76,
+   "fetched": 78,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
@@ -77,7 +77,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 92,
+   "fetched": 93,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -105,7 +105,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 15,
+   "fetched": 14,
    "kept": 2,
    "skipped": [
     "CS Universitatea Craiova vs FC Copenhagen Box Score - December 17, 2026 - The Athletic",
@@ -122,12 +122,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+    "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
     "Svensk Liverpool-angriber brænder kæmpe chance i skuffelse mod oprykker",
     "Van der Poel fortsætter absurd stime i mudderet",
     "Danmark med i opløbet om stor olympisk event",
-    "Vaseline på stolperne? Tidligere landsholdskeeper har gjort målmandstrend populær",
-    "Ansættelse af Jakob Poulsen blev kaldt enormt uambitiøst",
-    "Ny teknologi skal forbedre atleters træning: 'Hjernegodt for dem, der har det. Pisseærgerligt for de andre'"
+    "Vaseline på stolperne? Tidligere landsholdskeeper har gjort målmandstrend populær"
    ]
   },
   {
@@ -136,12 +136,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Lillestrøm mister dansk profil",
-    "Liverpool dummede sig i stort chancehav",
-    "Oliver Sørensen blev afgørende for Celtic",
-    "Osula bænket for tredje kamp i træk mod City",
-    "Medie: Juventus jagter Manchester City-back",
-    "Nye tider for Tottenham: Ikke godt under forskellige trænere"
+    "Maresca efter ny Donnarumma-fejl: Måske skal han bænkes",
+    "'Sacked in the morning': Moyes har intet problem",
+    "De Zerbi kritiserer Marmoush: Det er ikke godt nok",
+    "Haaland lynede i City-triumf mod Newcastle",
+    "Iraola sur over kendelse: Dommeren lavede flere fejl",
+    "Bournemouth-træner lægger låg på Evanilson-konflikt"
    ]
   },
   {
@@ -150,8 +150,8 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Boxing Day",
     "Seneste nyt fra dansk og international fodbold",
+    "City genvinder andenpladsen trods kæmpe målmandsfejl",
     "Seneste nyt fra dansk og international cykling",
     "Russisk langrendsstjerne mister status som neutral",
     "Isaksen skinner i Italien – har fået flere bud fra klubber",
@@ -175,7 +175,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -206,9 +206,9 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Analysis: Why are Crystal Palace conceding so many late goals?",
     "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala",
     "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal a",
+    "Analysis: Why are Crystal Palace conceding so many late goals?",
     "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
     "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
     "Liverpool 1-1 Crystal Palace | Women's Super League highlights"
@@ -217,15 +217,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 55,
+   "fetched": 48,
    "kept": 2,
    "skipped": [
-    "Gary O’Neil sacked by Ipswich Town - The Athletic",
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
+    "Gary O’Neil sacked by Ipswich Town - The Athletic",
     "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
-    "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
-    "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic"
+    "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic",
+    "Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest - The Athletic"
    ]
   },
   {
@@ -236,8 +236,8 @@
    "skipped": [
     "Arsenal XI vs Crystal Palace: Predicted lineup and confirmed team news",
     "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
-    "Man United should have had penalty in Crystal Palace defeat - KMI panel",
     "Man Utd transfer boost after £10m deal as striker ‘open to move’",
+    "Man United should have had penalty in Crystal Palace defeat - KMI panel",
     "Crystal Palace miss chance to escape relegation zone after blowing lead",
     "Crystal Palace hopes of Arsenal win hit as Frank reveals new injury blows"
    ]
@@ -250,10 +250,10 @@
    "skipped": [
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
     "Gallery: Christmas preparations for Arsenal!",
+    "Predicted line-ups for Premier League teams in Matchweek 17",
     "Sparta Prague (H) tickets now on sale",
     "'We will stay up' - How many teams in bottom three at Christmas do this?",
-    "Frank on Christmas, Arsenal and responding to setbacks",
-    "The Scout’s FPL Gameweek 17 transfer radar"
+    "Frank on Christmas, Arsenal and responding to setbacks"
    ]
   },
   {
@@ -262,12 +262,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Reaction as Hull score controversial equaliser for draw vs Liverpool LIVE!",
-    "Burn fit for Newcastle to face Man City, who keep Donnarumma in goal LIVE!",
-    "Hull extend unbeaten home run with controversial equaliser against Liverpool",
-    "Gomez off pitch as Egan hits home Hull equaliser vs Liverpool",
-    "Liverpool latest: Carra slams law that aided Hull equaliser",
-    "SHOCKER! Isak misses huge opportunity to score Liverpool opener"
+    "Donnarumma might 'need a rest' after latest error, admits Maresca",
+    "Donnarumma's blushes spared once again as Man City beat Newcastle",
+    "Doku brilliance helps Man City overcome Donnarumma error to beat Newcastle",
+    "'What is THAT?!' - Donnarumma throws straight to Murphy for Newcastle goal",
+    "Contentious Hull equaliser sees Liverpool draw",
+    "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw"
    ]
   },
   {
