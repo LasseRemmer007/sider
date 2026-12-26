@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:54:47Z",
+ "updated": "2026-12-26T19:46:33Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -30,7 +30,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 65,
+   "fetched": 76,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
@@ -96,24 +96,24 @@
    "skipped": [
     "Robin Olsen",
     "Andreas Cornelius",
-    "Andreas Cornelius - Player profile 26/27",
     "Amin Chiakha",
     "Neo Jönsson - Squad number history",
-    "Junnosuke Suzuki"
+    "Junnosuke Suzuki",
+    "Rodrigo Huescas"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 14,
+   "fetched": 15,
    "kept": 2,
    "skipped": [
-    "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
     "CS Universitatea Craiova vs FC Copenhagen Box Score - December 17, 2026 - The Athletic",
     "Copenhagen fall again as Midtjylland reach Danish Cup semis",
     "Ajax seek new loan club for forward",
     "Everton transfer news: Merseyside club eye Algerian starlet who supports Chelsea",
-    "Arsenal Targets FC Porto Midfielder Victor Froholdt Ahead of January Transfer Window"
+    "William Clem free in June as Marseille keep tabs on him",
+    "Superliga results 2006/07: all fixtures and scores"
    ]
   },
   {
@@ -122,8 +122,8 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Svensk Liverpool-angriber brænder kæmpe chance i skuffelse mod oprykker",
     "Van der Poel fortsætter absurd stime i mudderet",
-    "Bizart selvmål baner vejen for Aston Villa-sejr",
     "Danmark med i opløbet om stor olympisk event",
     "Vaseline på stolperne? Tidligere landsholdskeeper har gjort målmandstrend populær",
     "Ansættelse af Jakob Poulsen blev kaldt enormt uambitiøst",
@@ -134,14 +134,14 @@
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 1,
+   "kept": 0,
    "skipped": [
-    "FCN-nordmand drømmer om EM i 2028",
-    "Bedøm selv: Blev Brighton snydt for straffespark?",
-    "Celtic-chef forklarer fravær: Høgh er skadet",
-    "Pochettino om transfers: Vi leder intensivt efter muligheder",
-    "Jon Dahl må vente på Norwich-debut: Sidder på tribunen",
-    "Leeds-spiller med dumt selvmål: Jeg har ondt af ham"
+    "Lillestrøm mister dansk profil",
+    "Liverpool dummede sig i stort chancehav",
+    "Oliver Sørensen blev afgørende for Celtic",
+    "Osula bænket for tredje kamp i træk mod City",
+    "Medie: Juventus jagter Manchester City-back",
+    "Nye tider for Tottenham: Ikke godt under forskellige trænere"
    ]
   },
   {
@@ -151,8 +151,8 @@
    "kept": 0,
    "skipped": [
     "Boxing Day",
-    "Seneste nyt fra dansk og international cykling",
     "Seneste nyt fra dansk og international fodbold",
+    "Seneste nyt fra dansk og international cykling",
     "Russisk langrendsstjerne mister status som neutral",
     "Isaksen skinner i Italien – har fået flere bud fra klubber",
     "Vanvidstackling sender nordmand på hospitalet"
@@ -162,7 +162,7 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 61,
+   "kept": 63,
    "skipped": [
     "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
     "Loan Life | Rio Cardines",
@@ -175,7 +175,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 23,
+   "fetched": 21,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -183,14 +183,14 @@
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Palace mistet seieren: United fortsatt sist",
     "Liverpools semifinalemotstander er klar",
-    "United-krisen fortsetter: – Verre enn Sunday League"
+    "Fotballryktene: Giganten vil lokke Liverpool-juvel"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 50,
-   "kept": 3,
+   "kept": 4,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
@@ -206,26 +206,26 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala",
     "Analysis: Why are Crystal Palace conceding so many late goals?",
+    "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala",
     "Premier League predictions & Jones Knows' best bets: Manchester United vs Nottingham Forest, Crystal Palace vs Arsenal a",
     "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
     "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
-    "Premier League transfer news: What every club plans to do in 2027 January window"
+    "Liverpool 1-1 Crystal Palace | Women's Super League highlights"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 50,
+   "fetched": 55,
    "kept": 2,
    "skipped": [
     "Gary O’Neil sacked by Ipswich Town - The Athletic",
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
-    "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
+    "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
-    "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic",
-    "Manchester United are bottom at Christmas. What are the odds they are relegated? - The Athletic"
+    "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
+    "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic"
    ]
   },
   {
@@ -250,10 +250,10 @@
    "skipped": [
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
     "Gallery: Christmas preparations for Arsenal!",
-    "Predicted line-ups for Premier League teams in Matchweek 17",
     "Sparta Prague (H) tickets now on sale",
     "'We will stay up' - How many teams in bottom three at Christmas do this?",
-    "Frank on Christmas, Arsenal and responding to setbacks"
+    "Frank on Christmas, Arsenal and responding to setbacks",
+    "The Scout’s FPL Gameweek 17 transfer radar"
    ]
   },
   {
@@ -262,12 +262,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Spurs on top vs Bournemouth after Maddison opener LIVE!",
-    "Angulo gives Sunderland deserved lead at Everton LIVE!",
-    "Norwich hit back to level at West Ham LIVE!",
-    "Villa leapfrog Leeds into fifth after calamitous Gruev own goal",
-    "Brighton in front and dominating against Fulham LIVE!",
-    "Ipswich looking improved without O'Neil vs Brentford LIVE!"
+    "Reaction as Hull score controversial equaliser for draw vs Liverpool LIVE!",
+    "Burn fit for Newcastle to face Man City, who keep Donnarumma in goal LIVE!",
+    "Hull extend unbeaten home run with controversial equaliser against Liverpool",
+    "Gomez off pitch as Egan hits home Hull equaliser vs Liverpool",
+    "Liverpool latest: Carra slams law that aided Hull equaliser",
+    "SHOCKER! Isak misses huge opportunity to score Liverpool opener"
    ]
   },
   {
@@ -301,6 +301,17 @@
  ],
  "items": [
   {
+   "title": "Crystal Palace Transfer News: Eagles ‘In Particular’ Explore Loan for Porto Winger Borja Sainz",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5Ua2YxZHY5ZWVMMGozYlN2OEF1NjlheXhJN2NjR2NsMmJNMUZRMmcwb2lyb25wQ24xVk1mUmFlZXFlQVFialJOZ3RTR21qWHQzY0FFUFYtNDZ6SkQ2S1BIZU92OVk1Ym00QmF1WExaaVQ4Z00?oc=5",
+   "source": "Dave.Sport",
+   "summary": "",
+   "published": "2026-12-26T17:28:00Z",
+   "id": "96ba463990075f",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-26T19:46:33Z"
+  },
+  {
    "title": "Man Utd transfer boost as Crystal Palace star Jean-Philippe Mateta ready to explore Old Trafford move to save Red Devils from relegation",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdUFtM1ZGc3NRd2tINF9zQmZQY0N1SkZyVUdHM01OZG5EaUprRTllVkRpS3k4RUN0WndUTG9nOG9zd1NJVkYtd1AwNjB0VU9WN0dNMU1GY3BoeWlMaTg5S2dmc1FPNHFTWmFORlYybG5wa252T0V2Tk5vY3lyZnBYUndFUnEwd19iVjBSQkJwYw?oc=5",
    "source": "Yahoo Sports",
@@ -321,6 +332,17 @@
    "team": "palace",
    "tag": "rygte",
    "firstSeen": "2026-12-26T15:54:47Z"
+  },
+  {
+   "title": "“In the summer I could have moved to Crystal Palace – they offered around €15 million, but the president said it wasn’t enough for a player of my quality” Cenk Tosun on nearly joining the Eagles sooner",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPVnlQZUFIME1ialFEX0NQSVpnejBYWkZnSWV5UTZpdlZBQ3ZBVkpwQTVoQnd2dlhhSjNfRFFyMHhKcnp3Y3FLeFlyVnVXNDFkVFk5ZGhPb3ZHMXByd0tLWHJmeFdFbHR0bEN0dTNfSEdXQTJoR3lXbWVVUUVGcW5CX2FmY09taFBiUWFqbHh4NHZ2d0plQXVkdHJpZFljdkpXdm5HcUJzWmF2d1VWSFV3Z0Y1RlhjWHo5MVh1dW9iRHp5bU1JUEJFSHZMVlo4OGxHa0tQZjhZRmZZcUNEaXJVTVFYWnozbnAzeFNoaDZuRkRaeDd4RGl0eTZJc0xHaENBcGlCd2tQUHk1dVJMcjUzRm1peTE1SWxJblBvNF8yeXQtc243QTNHSjVTQVIyWmFsSlNqUVZaQU84eS1iTHl4enZSc1J4Yzk3b0o2dy1KNGhDSm9RVnlwNWRyUQ?oc=5",
+   "source": "FourFourTwo",
+   "summary": "",
+   "published": "2026-12-26T13:00:00Z",
+   "id": "c2bac3a529d7df",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-26T19:46:33Z"
   },
   {
    "title": "Medie: FC København har Biereth på listen",
