@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T23:16:13Z",
+ "updated": "2026-12-26T03:04:34Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -31,29 +31,29 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 60,
+   "fetched": 59,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
     "FCK og Brøndby skal spille om en tur til Haderslev",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
+    "AGF-spiller scorede årets mål",
     "Midtjysk dødbold afgjorde grim pokalfinale",
-    "FCK i kæmpe pokal-ydmygelse",
-    "AGF får bronze trods nederlag til Brøndby"
+    "FCK i kæmpe pokal-ydmygelse"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 21,
+   "fetched": 20,
    "kept": 0,
    "skipped": [
     "F.C. Copenhagen enters into partnership with PSV, Brighton, Bayern Munich, Club Brugge and Sporting Clube de Portugal",
     "FCK draw 1-1 against FC Lugano",
     "Second half: Universitatea Craiova 0-3 FCK",
-    "THE FCK LIST: Top 3 dribblers",
     "GOAL SHOW: Mohamed Elyounoussi - 50 goals for FCK",
-    "Bo Svensson: The players gave everything in Lugano draw"
+    "Bo Svensson: The players gave everything in Lugano draw",
+    "F.C. Copenhagen give Christmas support to around 4,900 families this year"
    ]
   },
   {
@@ -68,14 +68,16 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20Copenhagen%22%20OR%20%22FC%20K%C3%B8benhavn%22%20OR%20FCK%29%20%22Fabrizio%20Romano%22%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 0,
+   "fetched": 1,
    "kept": 0,
-   "error": "HTTP Error 429: Too Many Requests"
+   "skipped": [
+    "Kobenhavn squad 2026/27: players, contracts and ETV"
+   ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 97,
+   "fetched": 94,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -103,7 +105,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 17,
+   "fetched": 15,
    "kept": 2,
    "skipped": [
     "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
@@ -160,7 +162,7 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 59,
+   "kept": 58,
    "skipped": [
     "Rio Cardines | Loan Life Trailer",
     "FM27 predicts every player Sheffield United will sign if promoted",
@@ -173,7 +175,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 28,
+   "fetched": 27,
    "kept": 0,
    "skipped": [
     "Jean-Philippe Mateta ønsker seg til United, men...",
@@ -187,7 +189,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 53,
+   "fetched": 50,
    "kept": 5,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
@@ -247,9 +249,9 @@
    "kept": 2,
    "skipped": [
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
-    "Predicted line-ups for Premier League teams in Matchweek 17",
-    "'We will stay up' - How many teams in bottom three at Christmas do this?",
+    "Gallery: Christmas preparations for Arsenal!",
     "Sparta Prague (H) tickets now on sale",
+    "'We will stay up' - How many teams in bottom three at Christmas do this?",
     "Frank on Christmas, Arsenal and responding to setbacks",
     "U21s Report: Palace’s historic EFL Trophy run ended by holders Luton"
    ]
