@@ -17,8 +17,8 @@
    "kept": 0,
    "skipped": [
     "Hele Europa holder øje: Chiakha åbner op om fremtiden",
-    "Afsløring: Flere klubber jagter dansk mester i Sverige",
     "Nu er han FC Københavns dyreste",
+    "Afsløring: Flere klubber jagter dansk mester i Sverige",
     "Brøndby IF"
    ]
   },
@@ -31,16 +31,9 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 78,
-   "kept": 1,
-   "skipped": [
-    "Anja Andersen tager ni spillere med",
-    "FCK og Brøndby skal spille om en tur til Haderslev",
-    "Guldfest i Herning: FC Midtjylland er dansk mester",
-    "AGF-spiller scorede årets mål",
-    "Midtjysk dødbold afgjorde grim pokalfinale",
-    "FCK i kæmpe pokal-ydmygelse"
-   ]
+   "fetched": 0,
+   "kept": 0,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
@@ -48,23 +41,20 @@
    "fetched": 19,
    "kept": 0,
    "skipped": [
-    "FCK draw 1-1 against FC Lugano",
     "Second half: Universitatea Craiova 0-3 FCK",
     "GOAL SHOW: Mohamed Elyounoussi - 50 goals for FCK",
     "Bo Svensson: The players gave everything in Lugano draw",
     "Svensson reflects on 'strong team performance' in 0-0 draw with FCM",
-    "Visiting guide for FC Lugano-fans"
+    "Visiting guide for FC Lugano-fans",
+    "FCK draw 1-1 against FC Lugano"
    ]
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20K%C3%B8benhavn%22%20OR%20FCK%20OR%20%22FC%20Copenhagen%22%29%20tipsbladet%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 2,
+   "fetched": 0,
    "kept": 0,
-   "skipped": [
-    "Nu er han FC Københavns dyreste",
-    "Hele Europa holder øje: Chiakha åbner op om fremtiden"
-   ]
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "team": "fck",
@@ -78,16 +68,8 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 92,
-   "kept": 0,
-   "skipped": [
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "Danish Superligaen Table - Football League Tables & Standings",
-    "Starting Lineups - CS Universitatea Craiova vs FC Copenhagen | 17.12.2026",
-    "Danish Superligaen Table - Football League Tables & Standings"
-   ]
+   "fetched": 0,
+   "kept": 0
   },
   {
    "team": "fck",
@@ -106,15 +88,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 12,
+   "fetched": 14,
    "kept": 3,
    "skipped": [
     "Celtic told striker transfer target with Zlatan Ibrahimovic traits is Premier League quality",
     "Ajax seek new loan club for forward",
+    "Superliga transfers 2013/14: all signings and departures",
     "William Clem free in June as Marseille keep tabs on him",
     "Arsenal Targets FC Porto Midfielder Victor Froholdt Ahead of January Transfer Window",
-    "Superliga results 2006/07: all fixtures and scores",
-    "Chelsea Positions Amin Chiakha on Transfer Shortlist to Reinforce Attack"
+    "Superliga results 2006/07: all fixtures and scores"
    ]
   },
   {
@@ -123,12 +105,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Manchester United spiller sig over nedrykningsstregen med sjælden sejr",
+    "Norge selvantænder over uventet dart-helt",
     "Wout van Aert får endelig hul på sejrsbylden",
-    "Frank får ros inden brag mod engelske mestre",
     "'Det dummeste nogensinde': Drone driller verdens bedste skakspillere",
     "Cykelrytter råber op efter overfald på træningstur",
-    "Dansker leverer overlevelses-guide til Manchester United",
-    "Dansker åbner NHL-mestrenes målfest"
+    "Dansker leverer overlevelses-guide til Manchester United"
    ]
   },
   {
@@ -137,12 +119,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Joao Pedro skød Lampards tropper i sænk",
-    "Medie: Inter vil hente Donnarumma",
-    "Dorgu starter mod Forest",
-    "Arbeloa meldes på vippen",
-    "Målscorer Riis vil bygge videre efter comeback",
-    "Thorup planlægger 'hemmelig træningslejr'"
+    "LIVE: Franks og co. bagud mod Arsenal",
+    "Vil væk: Napoli-forsvarer sættes i forbindelse med Besiktas",
+    "Pochettino om Rashford: Han er en fantastisk spiller",
+    "Fra Dick til Titz: Nijmegen meldes tæt på ny træner",
+    "Forest trynet på defensive dødbolde: Glasner varsler ændringer",
+    "Tielemans efter sejr: Vi spillede en god kamp"
    ]
   },
   {
@@ -151,12 +133,12 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
+    "Jan Larsen havde det \"fysisk dårligt\" efter trænerfyring",
     "Seneste nyt fra dansk og international fodbold",
+    "United spiller sig over stregen efter tiltrængt sejr",
+    "Vingegaard i markant ændring – ekspert ser klart potentiale",
     "Norsk talent har pådraget sig alvorlig nakkeskade",
-    "Seneste nyt fra dansk og international cykling",
-    "Nye tider i Brøndby – akademiet kan advare mod transfers",
-    "Ung stjerne skriver NBA-historie i vildt comeback",
-    "Gidsels vilde 2026 – har overhalet Karabatic og Mikkel Hansen"
+    "Seneste nyt fra dansk og international cykling"
    ]
   },
   {
@@ -165,18 +147,18 @@
    "fetched": 100,
    "kept": 60,
    "skipped": [
-    "Allen for Sansom: 1980's bizarre transfer saga",
     "Loan Life | Rio Cardines",
+    "Allen for Sansom: 1980's bizarre transfer saga",
     "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
     "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
-    "FM27 predicts every player Sheffield United will sign if promoted",
-    "Crystal Palace latest: Thomas Frank says Jean-Philippe Mateta will NOT be sold in January"
+    "Rio Cardines | Loan Life Trailer",
+    "FM27 predicts every player Sheffield United will sign if promoted"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 18,
+   "fetched": 19,
    "kept": 0,
    "skipped": [
     "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
@@ -197,7 +179,7 @@
     "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
     "Jean Philippe-Mateta 'very open' to Man Utd January transfer as talks revealed",
     "Manchester United handed major transfer boost after £10m deal as striker ‘open to move’",
-    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
+    "Romano Issues Man Utd Triple Transfer Update on Mateta, Bassey and Simakan",
     "Fabrizio Romano delivers double Man Utd transfer verdict"
    ]
   },
@@ -207,9 +189,9 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
+    "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
     "Crystal Palace vs Arsenal: How to watch, TV channel, live stream, NOW TV and score prediction",
     "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
-    "Analysis: Why are Crystal Palace conceding so many late goals?",
     "Sunderland 2-2 Crystal Palace: Kevin Danso scores last-gasp equaliser as Eagles fail to hold on to another lead",
     "Sunderland vs Crystal Palace: Kevin Danso scores last-minute equaliser against Eagles!",
     "Premier League Boxing Day games: Hull vs Liverpool, Newcastle vs Man City, Man Utd vs Nottingham Forest and Crystal Pala"
@@ -218,15 +200,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 47,
+   "fetched": 39,
    "kept": 2,
    "skipped": [
-    "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
-    "Bayern Munich weighing up move for Marcus Rashford from Manchester United - The Athletic",
+    "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
     "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic",
     "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window - The Athletic",
-    "Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest - The Athletic"
+    "Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest - The Athletic",
+    "Hull 1 Liverpool 1: Explaining Joe Gomez controversy for Hull equaliser - The Athletic"
    ]
   },
   {
@@ -235,12 +217,12 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
+    "Arsenal XI vs Crystal Palace: Starting lineup, confirmed team news, injury latest for Premier League today",
     "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today",
     "Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash",
-    "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank",
+    "Premier League live updates: Arsenal visit Palace, United defeat Forest",
     "Man Utd transfer boost after £10m deal as striker ‘open to move’",
-    "Crystal Palace miss chance to escape relegation zone after blowing lead",
-    "Man United should have had penalty in Crystal Palace defeat - KMI panel"
+    "Crystal Palace's Jean-Philippe Mateta out for 'some weeks' with injury - Frank"
    ]
   },
   {
@@ -249,12 +231,12 @@
    "fetched": 100,
    "kept": 2,
    "skipped": [
+    "Team news: Your Palace XI to face Arsenal",
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
     "TV information & how to follow Crystal Palace v Arsenal",
-    "Gallery: Christmas preparations for Arsenal!",
     "Sparta Prague (H) tickets now on sale",
-    "Predicted line-ups for Premier League teams in Matchweek 17",
-    "Frank on Christmas, Arsenal and responding to setbacks"
+    "Gallery: Christmas preparations for Arsenal!",
+    "Predicted line-ups for Premier League teams in Matchweek 17"
    ]
   },
   {
@@ -263,12 +245,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Joao Pedro scores hat-trick in Chelsea win at Coventry LIVE!",
-    "Dorgu starts for Man Utd but Cunha absent vs Forest LIVE!",
-    "'Oh he's back alright!' - Joao Pedro completes clinical hat-trick",
-    "Joao Pedro and Palmer combine for Chelsea's second",
-    "Joao Pedro opens scoring after Chelsea carve through Coventry defence",
-    "Merson: Man Utd's next two games are their biggest in 20 years"
+    "Havertz puts Arsenal in front against Crystal Palace LIVE! & highlights",
+    "Rashford scores as Man Utd beat Forest to rise out of relegation zone",
+    "Man Utd latest: Gary Neville calls for TWO new defenders in January",
+    "Pochettino says Rashford Man Utd exit 'not on the table'",
+    "Joao Pedro hat-trick guides Chelsea to win at Coventry",
+    "Rashford to the rescue as Man Utd win to move out of drop zone"
    ]
   },
   {
@@ -291,12 +273,12 @@
    "fetched": 20,
    "kept": 4,
    "skipped": [
+    "Crystal Palace v Arsenal: Premier League – live",
     "‘That’s why we’re everyone’s second team’: Premier League fans assess the season so far",
     "Premier League: 10 talking points from the weekend’s action",
     "Premier League: 10 things to look out for this weekend",
     "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-    "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
-    "Premier League: 10 talking points from the weekend’s action"
+    "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals"
    ]
   }
  ],
