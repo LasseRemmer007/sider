@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:10:16Z",
+ "updated": "2026-12-28T06:11:12Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -31,7 +31,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 72,
+   "fetched": 71,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
@@ -69,16 +69,13 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20Copenhagen%22%20OR%20%22FC%20K%C3%B8benhavn%22%20OR%20FCK%29%20%22Fabrizio%20Romano%22%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 2,
-   "kept": 1,
-   "skipped": [
-    "Kobenhavn squad 2026/27: players, contracts and ETV"
-   ]
+   "fetched": 1,
+   "kept": 1
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 94,
+   "fetched": 93,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -106,14 +103,14 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 14,
+   "fetched": 16,
    "kept": 3,
    "skipped": [
     "Celtic told striker transfer target with Zlatan Ibrahimovic traits is Premier League quality",
-    "Club legend accuses ex-Sunderland man of ‘baffling’ decisions in new role",
     "Ajax seek new loan club for forward",
-    "Superliga transfers 2014/15: all signings and departures",
+    "Superliga transfers 2007/08: all signings and departures",
     "William Clem free in June as Marseille keep tabs on him",
+    "Superliga transfers 2013/14: all signings and departures",
     "Arsenal Targets FC Porto Midfielder Victor Froholdt Ahead of January Transfer Window"
    ]
   },
@@ -135,14 +132,14 @@
    "team": "fck",
    "url": "https://bold.dk/feed/rss.xml",
    "fetched": 30,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
+    "Glasner ’hader sig selv’: Tager det fulde ansvar",
+    "Arsenal-komet vraget: Må kun udtage 18",
+    "Australiens landstræner stopper: Har fået klubmulighed",
+    "Henderson om sejr: Solid udebanepræstation",
     "Forest-profil ærgrer sig efter nederlag: Vi skal blive bedre",
-    "Arteta efter pointdeling: Vi skal se os selv i spejlet",
-    "Raya skuffet efter pointtab mod Frank og co.",
-    "Skråsikker Frank så hånd på Arsenal-mål: En klar fejl",
-    "Palace-keeper duftede alle tre point mod Arsenal",
-    "Trods Bayern-rygter: Pochettino vil beholde Rashford"
+    "Arteta efter pointdeling: Vi skal se os selv i spejlet"
    ]
   },
   {
@@ -151,24 +148,24 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Thomas Frank og Palace henter stort resultat mod Arsenal",
     "Seneste nyt fra dansk og international fodbold",
+    "Fiasko lurer for stjernespækket hold – flere er klar til slutspillet",
+    "\"Danmarks største talent nogensinde\" står foran vigtigt år",
+    "Thomas Frank og Palace henter stort resultat mod Arsenal",
     "Disse 20 danske spillere kan snart hentes kvit og frit",
-    "Jan Larsen havde det \"fysisk dårligt\" efter trænerfyring",
-    "United spiller sig over stregen efter tiltrængt sejr",
-    "Vingegaard i markant ændring – ekspert ser klart potentiale"
+    "Jan Larsen havde det \"fysisk dårligt\" efter trænerfyring"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 62,
+   "kept": 59,
    "skipped": [
     "Loan Life | Rio Cardines",
     "Allen for Sansom: 1980's bizarre transfer saga",
+    "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
     "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
-    "Rio Cardines | Loan Life Trailer",
     "FM27 predicts every player Sheffield United will sign if promoted",
     "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope"
    ]
@@ -176,25 +173,25 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 19,
+   "fetched": 21,
    "kept": 0,
    "skipped": [
     "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
     "Unggutt med marerittkamp for United: – Fryktelig å se på",
     "Lekker Ødegaard-assist da Arsenal snublet mot tabelljumbo",
-    "Liverpools semifinalemotstander er klar",
+    "På vei mot en avgjørende vårsesong",
     "Ankelsmell setter Strand Larsen utenfor mot Arsenal – Mateta også uaktuell",
-    "Fotballryktene: Giganten vil lokke Liverpool-juvel"
+    "Manchester United risikerer å bli slått av Barcelona i jakten på Mateta."
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 49,
-   "kept": 3,
+   "fetched": 47,
+   "kept": 2,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
-    "Man Utd: Poch starter told he ‘can leave’ in January in huge Romano update",
+    "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
     "Jean Philippe-Mateta 'very open' to Man Utd January transfer as talks revealed",
     "Manchester United handed major transfer boost after £10m deal as striker ‘open to move’",
     "Romano Issues Man Utd Triple Transfer Update on Mateta, Bassey and Simakan",
@@ -211,36 +208,36 @@
     "Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw",
     "Crystal Palace 1-1 Arsenal | Premier League highlights",
     "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-    "Crystal Palace vs Arsenal: How to watch, TV channel, live stream, NOW TV and score prediction",
-    "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope"
+    "Starting Lineups - C Palace vs Arsenal | 27.12.2026",
+    "Live Commentary - C Palace vs Arsenal | 27.12.2026"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 38,
+   "fetched": 37,
    "kept": 2,
    "skipped": [
     "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+    "Tottenham and their 582-day wait (and counting) for a Premier League penalty",
     "Elite clubs have a striker problem. They are obsessed with potential over potency - The Athletic",
-    "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window - The Athletic",
-    "Hull 1 Liverpool 1: Explaining Joe Gomez controversy for Hull equaliser - The Athletic",
-    "Forest January Transfer DealSheet: Latest on Aina future and Mamardashvili interest - The Athletic"
+    "Liverpool players need to ‘help’ Alexander Isak through goal drought, says Alisson - The Athletic",
+    "Man Utd January Transfer DealSheet: Latest on Quansah and Mateta interest ahead of window - The Athletic"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Aespn.co.uk%20OR%20site%3Aespn.com%20OR%20site%3Astandard.co.uk%20OR%20site%3Acroydonadvertiser.co.uk%20OR%20site%3Amylondon.news%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
+    "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
     "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today",
     "Arsenal player ratings: Stalwart delivers 8/10 masterclass in draw",
     "Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash",
     "Why Kepa is not in Arsenal squad vs Crystal Palace as Arteta explains absence",
-    "Arteta has new Arsenal priority as repeat issue threatens to undermine title defence",
-    "Arsenal urged to move for €100m January target to fix glaring problem facing Mikel Arteta"
+    "Arteta issues Lewis-Skelly injury latest as Arsenal decision explained"
    ]
   },
   {
@@ -250,11 +247,11 @@
    "kept": 2,
    "skipped": [
     "Vote for your Player of the Match from Arsenal!",
-    "Report: Palace pick up point against league leaders Arsenal",
+    "Report & Highlights: Palace pick up point against league leaders Arsenal",
     "Team news: Your Palace XI to face Arsenal",
+    "Reaction: Frank on \"big point\" against Arsenal",
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
-    "TV information & how to follow Crystal Palace v Arsenal",
-    "Sparta Prague (H) tickets now on sale"
+    "TV information & how to follow Crystal Palace v Arsenal"
    ]
   },
   {
@@ -301,6 +298,28 @@
   }
  ],
  "items": [
+  {
+   "title": "FCK meldes tæt på Isak Jensen",
+   "link": "https://bold.dk/fodbold/stillinger/superligaen/nyheder/fck-meldes-taet-pa-isak-jensen",
+   "source": "bold.dk",
+   "summary": "Tipsbladet skriver, at FC København er tæt på at leje Isak Jensen. Kantspillerens lejeaftale med Lorient skal dog først ophæves. Transfervinduet nærmer sig, men det ser ud til, at FC København tyvstarter en smule. Tipsbladet skriver, at løverne nærmer sig sig Isak Jensen. Det er ",
+   "published": "2026-12-28T05:10:23Z",
+   "id": "18947370a4a46f",
+   "team": "fck",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-28T06:11:12Z"
+  },
+  {
+   "title": "Arsenal's draw with Palace another sign that their defense is starting to falter",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa1F0d2lYYkdfWGstaVU0YXBHbGFJQllYdWJYNzhCaHFYQUtTYTFPY0Qzb3lNT1Z6NlZzNGh4RXQ0WG1jU0J5NnB3N05pMlNkWUE2ellwb2tmLWowREtZYVR4WE13ZlZTMEtrT1ZLNkZIR1lmR3pKMmxDYTlyNDJ4ZVVGRWVoVFNHeWRLNkphaE54eTdqTjdWTFNlbE1acmcxanZyQjZoYW9Tdw?oc=5",
+   "source": "ESPN",
+   "summary": "",
+   "published": "2026-12-27T23:11:00Z",
+   "id": "bc724952c70d00",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-28T06:11:12Z"
+  },
   {
    "title": "Dowman may prove answer to Arteta’s problems but Carragher’s canteen warning rings true | Ed Aarons",
    "link": "https://www.theguardian.com/football/2026/dec/27/max-dowman-arsenal-crystal-palace-premier-league",
