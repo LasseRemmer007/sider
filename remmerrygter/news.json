@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:42:37Z",
+ "updated": "2026-12-29T07:40:30Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -35,15 +35,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 87,
+   "fetched": 80,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
     "FCK og Brøndby skal spille om en tur til Haderslev",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
+    "AGF-spiller scorede årets mål",
     "Midtjysk dødbold afgjorde grim pokalfinale",
-    "FCK i kæmpe pokal-ydmygelse",
-    "AGF får bronze trods nederlag til Brøndby"
+    "FCK i kæmpe pokal-ydmygelse"
    ]
   },
   {
@@ -73,21 +73,21 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28%22FC%20Copenhagen%22%20OR%20%22FC%20K%C3%B8benhavn%22%20OR%20FCK%29%20%22Fabrizio%20Romano%22%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 1,
-   "kept": 1
+   "fetched": 2,
+   "kept": 2
   },
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 92,
+   "fetched": 90,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
-    "Danish Superligaen Table - Football League Tables & Standings",
     "Starting Lineups - CS Universitatea Craiova vs FC Copenhagen | 17.12.2026",
-    "Danish Superligaen Table - Football League Tables & Standings"
+    "Danish Superligaen Table - Football League Tables & Standings",
+    "Starting Lineups - FC Copenhagen vs Lugano | 10.12.2026"
    ]
   },
   {
@@ -124,12 +124,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Millionarv fra ukendt kvinde skal fremme dansk skiskydning",
+    "Fløj efter comeback og finaleplads: 'Vi viser karakter i dag'",
+    "Slut med maratonkampe? Antonsen mister mulig fordel med nyt pointsystem",
     "Flyvende landsholdsfløj efter 10 mål på 18 minutter: 'Det var lidt voldsomt'",
     "Vanvittigt Odense-comeback er en realitet",
-    "Første finaleplads i 11 år: Viborg er klar til pokalfinalen ved Final 4",
-    "Flyvende landsholdsfløj sikrer Viborg første finaleplads i 11 år",
-    "Magnus Carlsen misser guldet ved VM i hurtigskak",
-    "Juleferien er slut for Rune - nu venter holdkamp med Clara Tauson"
+    "Første finaleplads i 11 år: Viborg er klar til pokalfinalen ved Final 4"
    ]
   },
   {
@@ -138,12 +138,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
-    "Medier: Fulham lurer på Vitor Pereira",
-    "Porto buldrede videre",
-    "Ronaldo jagter 1000: Jeg mærker presset",
-    "Jon Dahl: Opbakning fra kræftramt Clement var afgørende",
-    "Dommerkritik udløser disciplinærsag mod Porto-chef",
-    "Rygtetid: PL-klubber interesseret i Kochen"
+    "Rygtetid: Juventus vil have 750 mio. for PSG-emne",
+    "Medie: United er åben for Diallo-afsked",
+    "Arsenal-spanier roser Thomas Frank: Fantastisk træner",
+    "Liverpool-midt kæmper: Ikke et godt år for mig",
+    "Medie: PL-emne koster 261 mio.",
+    "Maresca varsler ændringer i travlt program"
    ]
   },
   {
@@ -152,12 +152,12 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
+    "Milliardær reddede forfalden storklub – nu henter de stjernespillere",
+    "Stor overraskelse ved VM i dart – sidste års finalist er ude",
+    "Møller og Holmgren trodser skuffelse – ser tegn på noget større",
     "Seneste nyt fra dansk og international fodbold",
     "Skomar Champ – dag 1",
-    "Overblik: Dét skal stjernerne køre",
-    "Semifinalerne ved Final 4",
-    "Seneste nyt fra dansk og international håndbold",
-    "- Det er en stor forandring, siger Dorgu om ny United-træner"
+    "Overblik: Dét skal stjernerne køre"
    ]
   },
   {
@@ -166,26 +166,26 @@
    "fetched": 100,
    "kept": 57,
    "skipped": [
-    "Man Utd want to reunite Mauricio Pochettino and Folarin Balogun, with Crystal Palace star Jean-Philippe Mateta 'very ope",
     "Allen for Sansom: 1980's bizarre transfer saga",
+    "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
     "Loan Life | Rio Cardines",
     "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
-    "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
-    "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert"
+    "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
+    "FM27 predicts every player Sheffield United will sign if promoted"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 23,
+   "fetched": 21,
    "kept": 0,
    "skipped": [
-    "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
     "Arsenal skuffet på bortebane – greide bare 1–1 mot Crystal Palace",
+    "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
     "Lekker Ødegaard-assist da Arsenal snublet mot tabelljumbo",
-    "På vei mot en avgjørende vårsesong",
     "Ankelsmell setter Strand Larsen utenfor mot Arsenal – Mateta også uaktuell",
-    "Manchester United risikerer å bli slått av Barcelona i jakten på Mateta."
+    "Manchester United risikerer å bli slått av Barcelona i jakten på Mateta.",
+    "Carragher til Arteta: «Mer kvalitet i siste tredjedel» for å løfte Arsenal"
    ]
   },
   {
@@ -196,10 +196,10 @@
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd transfer boost after £10m deal as striker ‘open to move’",
-    "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’",
-    "Man Utd Still Want Mateta Transfer After Talks, He’s a Better Fit Than Watkins",
+    "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January",
+    "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
     "Olise prediction made over Madrid move as Man Utd dealt blow - Euro Transfer News",
-    "Arteta gets ruthless as Romano reveals Arsenal ‘message’ on Lewis-Skelly exit"
+    "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan"
    ]
   },
   {
@@ -211,23 +211,23 @@
     "Ref Watch: Should Kai Havertz goal vs Crystal Palace have been disallowed for handball?",
     "Starting Lineups - C Palace vs Arsenal | 27.12.2026",
     "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
-    "Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw",
     "Crystal Palace 1-1 Arsenal | Premier League highlights",
-    "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream"
+    "Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw",
+    "Live Commentary - C Palace vs Arsenal | 27.12.2026"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 43,
+   "fetched": 50,
    "kept": 2,
    "skipped": [
     "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+    "The night Crystal Palace showed the calm resilience Thomas Frank has been searching for - The Athletic",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
     "Brighton bamboozled Fulham and Villa kept up incredible run. Who won the Premier League gameweek?",
     "Is Mikel Arteta getting the most out of Arsenal’s much-vaunted squad depth? - The Athletic",
-    "Bayern, Man Utd and the Rashford enigma. Plus: Havertz’s controversial equaliser",
-    "Tottenham and their 582-day wait (and counting) for a Premier League penalty - The Athletic"
+    "Bayern, Man Utd and the Rashford enigma. Plus: Havertz’s controversial equaliser - The Athletic"
    ]
   },
   {
@@ -237,11 +237,11 @@
    "kept": 1,
    "skipped": [
     "‘Scandalous’: Arsenal get new verdict on Crystal Palace goal controversy",
-    "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
     "New footage reveals ‘foul on William Saliba’ before Arsenal concede",
     "‘The only certainty’: Arsenal handed new Kai Havertz handball verdict after goal review",
     "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
-    "Arsenal urged to move for €100m January target to fix glaring problem facing Mikel Arteta"
+    "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
+    "Arteta issues Lewis-Skelly injury latest as Arsenal decision explained"
    ]
   },
   {
@@ -251,10 +251,10 @@
    "kept": 2,
    "skipped": [
     "Revealed your Player of the Match from Arsenal draw!",
-    "Report & Highlights: Palace pick up point against league leaders Arsenal",
     "Disasi: We felt the support",
-    "Reaction: Frank on \"big point\" against Arsenal",
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
+    "Reaction: Frank on \"big point\" against Arsenal",
+    "Report & Highlights: Palace pick up point against league leaders Arsenal",
     "Team news: Your Palace XI to face Arsenal"
    ]
   },
@@ -264,12 +264,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "PL Predictions: How will your team fare this midweek?",
-    "Should players be sent off for feigning injury?",
     "PL talking points: Spurs attack face tough test as pressure ramps up on Moyes",
-    "Ref Watch! 'More handball than not' - Havertz call and others analysed",
-    "Should Havertz goal vs Palace have been disallowed for handball?",
-    "Transfer Centre LIVE! Retire after 1,000 goals? Ronaldo gives update on future"
+    "PL Predictions: How will your team fare this midweek?",
+    "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
+    "Why Gomez is the Premier League's most unusual player",
+    "How to watch every midweek PL game on Sky Sports this week",
+    "Premier League predictor - play and see how the table could look!"
    ]
   },
   {
