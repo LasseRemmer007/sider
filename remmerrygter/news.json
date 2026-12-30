@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:58:57Z",
+ "updated": "2026-12-30T02:27:23Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -34,15 +34,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 74,
+   "fetched": 69,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
     "FCK og Brøndby skal spille om en tur til Haderslev",
     "Guldfest i Herning: FC Midtjylland er dansk mester",
-    "AGF-spiller scorede årets mål",
     "Midtjysk dødbold afgjorde grim pokalfinale",
-    "FCK i kæmpe pokal-ydmygelse"
+    "FCK i kæmpe pokal-ydmygelse",
+    "AGF får bronze trods nederlag til Brøndby"
    ]
   },
   {
@@ -78,7 +78,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 91,
+   "fetched": 88,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
@@ -123,12 +123,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Dartkometen Littler slår norske Dekker og er klar til VM-kvartfinalen",
+    "Dart-sensation er færdig ved VM",
+    "Midlertidig cheftræner afleverer nøglerne sammen med pokal",
+    "Trine Østergaard: 'Det brænder indvendigt'",
     "Vikar jubler over pokal: 'Odense Håndbold er sat i verden for at vinde titler'",
-    "Odense Håndbold genvinder pokalguld",
-    "Med bronzemedaljen går Esbjerg fra \"kæmpe katastrofe\" til \"lille katastrofe\"",
-    "Odense løber fra Viborg i pokalfinalen",
-    "Esbjerg afværger pokalfiasko i bronze-duel",
-    "Chelsea-stjerne undskylder efter omdiskuteret interview"
+    "Odense Håndbold genvinder pokalguld"
    ]
   },
   {
@@ -137,12 +137,12 @@
    "fetched": 30,
    "kept": 0,
    "skipped": [
+    "Benfica vendte Lissabon-derby på hovedet",
+    "Marmoush greb chancen: Glad på hans vegne",
+    "City snublede mod kriseramte Everton",
     "Leeds kan spotte CL: Sæsonen er lang",
     "Efter 437 dage: Burnley bryder skrækstime",
-    "Jon Dahl fik drømmestart i Norwich",
-    "Afklapsning: Leeds bragede ind i top-4",
-    "Spurs' drømmestart blev spoleret",
-    "Jaissle øjner fremgang: Vi havde City på vippen"
+    "Jon Dahl fik drømmestart i Norwich"
    ]
   },
   {
@@ -151,19 +151,19 @@
    "fetched": 50,
    "kept": 0,
    "skipped": [
-    "Kvartfinaler i Skomar Champ",
     "Seneste nyt fra dansk og international fodbold",
+    "22-årigt fænomen er færdig ved VM",
+    "Semifinalisterne i Skomar Champ er fundet",
     "Odense vinder Pokalen for andet år i træk",
     "Seneste nyt fra dansk og international håndbold",
-    "De startede mere end 600 – nu kæmper otte danskere om titlen",
-    "Seneste nyt fra dansk og international cykling"
+    "De startede mere end 600 – nu kæmper otte danskere om titlen"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 55,
+   "kept": 56,
    "skipped": [
     "Allen for Sansom: 1980's bizarre transfer saga",
     "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
@@ -176,15 +176,15 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 24,
+   "fetched": 23,
    "kept": 0,
    "skipped": [
     "Arsenal-smell mot tabelljumboen: – Hva har skjedd?",
     "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
-    "Arsenal skuffet på bortebane – greide bare 1–1 mot Crystal Palace",
     "Lekker Ødegaard-assist da Arsenal snublet mot tabelljumbo",
     "Ankelsmell setter Strand Larsen utenfor mot Arsenal – Mateta også uaktuell",
-    "Manchester United risikerer å bli slått av Barcelona i jakten på Mateta."
+    "Fotballryktene: Giganten vil lokke Liverpool-juvel",
+    "Carragher til Arteta: «Mer kvalitet i siste tredjedel» for å løfte Arsenal"
    ]
   },
   {
@@ -207,10 +207,10 @@
    "fetched": 100,
    "kept": 0,
    "skipped": [
-    "Starting Lineups - C Palace vs Arsenal | 27.12.2026",
     "Live Commentary - C Palace vs Arsenal | 27.12.2026",
-    "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
+    "Starting Lineups - C Palace vs Arsenal | 27.12.2026",
     "Ref Watch: Should Kai Havertz goal vs Crystal Palace have been disallowed for handball?",
+    "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
     "Crystal Palace 1-1 Arsenal: Leaders frustrated as Axel Disasi cancels out Kai Havertz goal in draw",
     "Crystal Palace 1-1 Arsenal | Premier League highlights"
    ]
@@ -218,12 +218,12 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 56,
+   "fetched": 55,
    "kept": 2,
    "skipped": [
     "Carlos Corberan, Vitor Pereira and Anthony Barry in frame for Ipswich job - The Athletic",
-    "The night Crystal Palace showed the calm resilience Thomas Frank has been searching for - The Athletic",
     "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
+    "The night Crystal Palace showed the calm resilience Thomas Frank has been searching for - The Athletic",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
     "Premier League predictions: Man Utd vs Sunderland, Villa vs Liverpool and rest of GW18",
     "Ask the Ref: Did VAR miss best angle of Havertz’s handball? What is persistent fouling?"
@@ -236,11 +236,11 @@
    "kept": 0,
    "skipped": [
     "‘Scandalous’: Arsenal get new verdict on Crystal Palace goal controversy",
-    "‘The only certainty’: Arsenal handed new Kai Havertz handball verdict after goal review",
     "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
     "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
     "Arsenal's Arteta wary of 'very dangerous' Crystal Palace clash",
-    "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today"
+    "Arsenal XI vs Crystal Palace: Predicted lineup, confirmed team news today",
+    "Disasi the hero as Crystal Palace frustrate Arsenal in tense draw"
    ]
   },
   {
@@ -254,7 +254,7 @@
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
     "Disasi: We felt the support",
     "Reaction: Frank on \"big point\" against Arsenal",
-    "Revealed your Player of the Match from Arsenal draw!"
+    "Report & Highlights: Palace pick up point against league leaders Arsenal"
    ]
   },
   {
@@ -263,12 +263,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
-    "Everton vs Man City still level late on LIVE!",
-    "Brighton claim point at Spurs as Marmoush scores then misses sitter",
+    "Rulli earns Man City draw with Everton after replacing Donnarumma",
+    "Everton earn deserved point as Rulli saves Man City",
+    "Man City latest: Maresca stays coy on goalkeeper choice",
     "Marmoush scores but wasteful Spurs draw with Brighton",
-    "Leeds thrash Hull to go fourth",
-    "Leeds hit Hull for FIVE with Stach brace",
-    "West Ham strike again at Southampton LIVE!"
+    "Brighton claim point at Spurs as Marmoush scores then misses sitter",
+    "Spurs latest: 'Never seen a ref involved in a set-piece routine!' - Robertson"
    ]
   },
   {
@@ -291,7 +291,7 @@
    "fetched": 20,
    "kept": 5,
    "skipped": [
-    "Premier League news: Pochettino ‘trying to avoid’ the table, Iraola wants better finishing",
+    "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
     "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
     "Crystal Palace 1-1 Arsenal: Premier League – as it happened",
     "Disasi rescues point for Crystal Palace against Arsenal after Havertz’s controversial opener",
@@ -301,6 +301,28 @@
   }
  ],
  "items": [
+  {
+   "title": "Crystal Palace Transfer Rumour: Atletico Madrid Hold Talks for Elche Winger German Valera as Eagles Wait",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SOXpSMFNEY3haUHNmcjNvbmttWUszUkdQSUV3b241RzE5UFd4RlRBYkxOY0RJNDhqTEg1b2JhZkNtYjVXRGhIejJvRnhqN3BBRGZDYTlxV25qVGhhZXoyYUdCMWwxM2lSSU1od2MwRQ?oc=5",
+   "source": "Dave.Sport",
+   "summary": "",
+   "published": "2026-12-29T23:17:00Z",
+   "id": "797578e219f93e",
+   "team": "palace",
+   "tag": "rygte",
+   "firstSeen": "2026-12-30T02:27:23Z"
+  },
+  {
+   "title": "Leeds United transfer news: Whites join Sunderland, Crystal Palace in striker hunt?",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWER1MmxMaEtFWVJEYlJBTDFZNkNkZnVCN1Y4MjliSTFET0xmUzdaN2xGZUdjT1l6QlNQYVQyUmhkaUZGMGpZN2hVZU92a0xVUmJvYW5YcHJuNUNsWXNUdmN2cFdYRlBJNmFac181ajBTUUlWS2t2c185N2JwNmZzek1QaEF0dG94MmRjazMwRnJjN1otc3NZM0dzX3lzQUR0VXRScG1lMWl0MEJWS2dkbHgtVk1xWTJxdGdKaEo2aHI4a0xZc3ZacjVCV2JWUm8?oc=5",
+   "source": "Sports Mole",
+   "summary": "",
+   "published": "2026-12-29T22:49:50Z",
+   "id": "71a346caafada2",
+   "team": "palace",
+   "tag": "nyhed",
+   "firstSeen": "2026-12-30T02:27:23Z"
+  },
   {
    "title": "Crystal Palace Transfer News: Eagles Push for New Tyrick Mitchell Deal as Three Premier League Clubs Wait",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01N1BzTGxRNl9sUEVXZ0dOT1B2SFhMU04ySmgzaGthcFJieUhfcEllOHgwYnJQVHBnUGJDdkxQeWZBLWNnU1ktNDZWZm5za3cwMGJHUnJXYXNrcUlwZ0pXMEVWMlc4OVprckhDODdGU29hRlNqSlQ0QQ?oc=5",
