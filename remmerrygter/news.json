@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:48:06Z",
+ "updated": "2026-12-31T03:07:55Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -35,7 +35,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 63,
+   "fetched": 61,
    "kept": 1,
    "skipped": [
     "Anja Andersen tager ni spillere med",
@@ -49,7 +49,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 17,
+   "fetched": 16,
    "kept": 0,
    "skipped": [
     "Visiting guide for FC Lugano-fans",
@@ -79,14 +79,14 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 94,
+   "fetched": 96,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
-    "Starting Lineups - CS Universitatea Craiova vs FC Copenhagen | 17.12.2026",
     "Danish Superligaen Table - Football League Tables & Standings",
+    "Starting Lineups - CS Universitatea Craiova vs FC Copenhagen | 17.12.2026",
     "Danish Superligaen Table - Football League Tables & Standings"
    ]
   },
@@ -107,7 +107,7 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 18,
+   "fetched": 17,
    "kept": 3,
    "skipped": [
     "Celtic told striker transfer target with Zlatan Ibrahimovic traits is Premier League quality",
@@ -138,12 +138,12 @@
    "fetched": 30,
    "kept": 1,
    "skipped": [
+    "Pochettino afslører Mount-skade",
     "Arbeloa regner ikke med fyreseddel",
     "Dyr hjerneblødning: Liverpool vendte 0-2 til 5-2",
     "Chelsea nedlagde tamme Ipswich",
     "Rashford hyldes: Måske folk misforstår ham",
-    "Newcastle smed tomålsføring mod Forest",
-    "Palace-krise: Frank og co. nedlagt i egen hule"
+    "Newcastle smed tomålsføring mod Forest"
    ]
   },
   {
@@ -164,20 +164,20 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 58,
+   "kept": 60,
    "skipped": [
     "Allen for Sansom: 1980's bizarre transfer saga",
     "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
     "Loan Life | Rio Cardines",
-    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
     "Crystal Palace 'doing everything' to block Dean Henderson joining Nottingham Forest - Expert",
+    "Thomas Frank gives Jean-Philippe Mateta injury update after Crystal Palace draw",
     "FM27 predicts every player Sheffield United will sign if promoted"
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20k%C3%B8b%20OR%20salg%20OR%20skifter%20OR%20kontrakt%20OR%20leje%29%20when%3A14d&hl=da&gl=DK&ceid=DK:da",
-   "fetched": 24,
+   "fetched": 23,
    "kept": 0,
    "skipped": [
     "Arsenal-smell mot tabelljumboen: – Hva har skjedd?",
@@ -191,14 +191,14 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 59,
-   "kept": 4,
+   "fetched": 56,
+   "kept": 3,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd transfer boost after £10m deal as striker ‘open to move’",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
     "‘I can confirm’: Romano verifies Man Utd interest in Premier League attacker who’s ‘keen’ on Old Trafford move in Jan",
-    "Olise prediction made over Madrid move as Man Utd dealt blow - Euro Transfer News",
+    "Jean-Philippe Mateta: 2 major hurdles to Man Utd deal",
     "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January"
    ]
   },
@@ -219,7 +219,7 @@
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Anytimes.com%20OR%20site%3Atheathletic.com%20OR%20Ornstein%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 56,
+   "fetched": 55,
    "kept": 2,
    "skipped": [
     "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
@@ -234,7 +234,7 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28site%3Aespn.co.uk%20OR%20site%3Aespn.com%20OR%20site%3Astandard.co.uk%20OR%20site%3Acroydonadvertiser.co.uk%20OR%20site%3Amylondon.news%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 0,
+   "kept": 1,
    "skipped": [
     "Twist in Man Utd sporting director hunt as candidate becomes available",
     "Arsenal must 'look in the mirror' after Crystal Palace draw - Mikel Arteta",
@@ -254,8 +254,8 @@
     "The Opposite View: Bournemouth boss Rose on first Selhurst visit",
     "Preview: Frank on Bournemouth challenge and fighting spirit",
     "Team news: Frank on Mateta and Mitchell ahead of Arsenal",
-    "Premier League referee appointments: Matchweek 20 officials",
-    "TV information & how to follow Crystal Palace v Bournemouth"
+    "TV information & how to follow Crystal Palace v Bournemouth",
+    "Premier League referee appointments: Matchweek 20 officials"
    ]
   },
   {
@@ -264,12 +264,12 @@
    "fetched": 20,
    "kept": 0,
    "skipped": [
+    "Liverpool produce INCREDIBLE comeback to beat 10-man Villa",
     "Liverpool put five past 10-man Villa in astonishing turnaround",
     "Villa down to 10 as Mings sees RED for foul on Mac Allister",
-    "Incredible scenes! Chiesa scores with FIRST touch to put Liverpool ahead",
-    "Reaction as Liverpool score five to beat 10-man Villa LIVE!",
     "Arsenal edge Fulham to extend lead at top as pressure mounts on Arbeloa",
-    "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa"
+    "Arsenal edge past Fulham to go six clear as pressure heaps on Arbeloa",
+    "Hits and misses: Rashford emerges as Poch's main man"
    ]
   },
   {
@@ -278,12 +278,12 @@
    "fetched": 24,
    "kept": 1,
    "skipped": [
+    "Marco Rose post-match interview - Crystal Palace 0-2 Bournemouth",
+    "Thomas Frank post-match interview - Crystal Palace 0-2 Bournemouth",
     "Brooks helps Bournemouth beat Crystal Palace to end winless run",
     "Glasner is 'one of the best'",
     "Sutton's predictions v superstar DJ Paul Oakenfold",
-    "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-    "Should Arsenal's goal have been ruled out for handball?",
-    "Palace fan savours 'retribution game'"
+    "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?"
    ]
   },
   {
@@ -292,7 +292,7 @@
    "fetched": 20,
    "kept": 5,
    "skipped": [
-    "Bournemouth end winless run to push Palace deeper into relegation trouble",
+    "Bournemouth end winless run to push Crystal Palace deeper into trouble",
     "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
     "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
     "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
