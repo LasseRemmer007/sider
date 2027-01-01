@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:28:02Z",
+ "updated": "2027-01-01T03:54:05Z",
  "teams": {
   "fck": {
    "name": "FC København"
@@ -34,8 +34,8 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20%28site%3Abt.dk%20OR%20site%3Aekstrabladet.dk%20OR%20site%3Atv2.dk%20OR%20site%3Adr.dk%20OR%20site%3Ajyllands-posten.dk%20OR%20site%3Ajp.dk%20OR%20site%3Apolitiken.dk%20OR%20site%3Avia.ritzau.dk%20OR%20site%3Asuperliga.dk%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 61,
-   "kept": 1,
+   "fetched": 60,
+   "kept": 0,
    "skipped": [
     "Anja Andersen tager ni spillere med",
     "FCK og Brøndby skal spille om en tur til Haderslev",
@@ -48,15 +48,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%28FCK%20OR%20%22FC%20K%C3%B8benhavn%22%29%20site%3Afck.dk%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 15,
-   "kept": 0,
+   "fetched": 18,
+   "kept": 1,
    "skipped": [
     "Svensson reflects on cup exit at FC Midtjylland",
+    "Bo Svensson on 3-0 win at Craiova: Great to head into the break like this",
     "FCK end 2026 in style with 3-0 win in Craiova",
     "Visiting guide for FC Lugano-fans",
     "F.C. Copenhagen and Red Cross to host Christmas party 2026 in Parken",
-    "Rolex Kingdom",
-    "FCK draw 1-1 against FC Lugano"
+    "Rolex Kingdom"
    ]
   },
   {
@@ -78,15 +78,15 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20site%3Askysports.com%20when%3A30d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 99,
+   "fetched": 96,
    "kept": 0,
    "skipped": [
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
     "Danish Superligaen Table - Football League Tables & Standings",
-    "Starting Lineups - CS Universitatea Craiova vs FC Copenhagen | 17.12.2026",
-    "Danish Superligaen Table - Football League Tables & Standings"
+    "Danish Superligaen Table - Football League Tables & Standings",
+    "Starting Lineups - CS Universitatea Craiova vs FC Copenhagen | 17.12.2026"
    ]
   },
   {
@@ -106,23 +106,30 @@
   {
    "team": "fck",
    "url": "https://news.google.com/rss/search?q=%22FC%20Copenhagen%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
-   "fetched": 14,
-   "kept": 1,
+   "fetched": 16,
+   "kept": 4,
    "skipped": [
+    "FC Copenhagen: today's matches, results and league table",
     "Ajax seek new loan club for forward",
+    "Youssoufa Moukoko - Player profile 26/27",
     "Superliga transfers 2007/08: all signings and departures",
     "William Clem free in June as Marseille keep tabs on him",
-    "Youssoufa Moukoko - Player profile 26/27",
-    "Superliga transfers 2013/14: all signings and departures",
     "Isak Jensen closes in on Copenhagen after failed Lorient spell"
    ]
   },
   {
    "team": "fck",
    "url": "https://www.dr.dk/nyheder/service/feeds/sporten",
-   "fetched": 0,
+   "fetched": 20,
    "kept": 0,
-   "error": "HTTP Error 403: Forbidden"
+   "skipped": [
+    "Kan du huske, hvilke danske atleter som stoppede karrieren i 2026?",
+    "Gense de største danske sportsøjeblikke måned for måned",
+    "Argentinsk slagsbror er årets spiller i Syd- og Nordamerika",
+    "Dansker går viralt ved at ydmyge de fodboldgale i favelaen",
+    "Dårlig opførsel indbringer russisk superstjerne en fyreseddel i NHL",
+    "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr"
+   ]
   },
   {
    "team": "fck",
@@ -156,14 +163,14 @@
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%28transfer%20OR%20signing%20OR%20bid%20OR%20loan%20OR%20deal%20OR%20contract%20OR%20target%20OR%20fee%29%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 100,
-   "kept": 56,
+   "kept": 57,
    "skipped": [
     "Allen for Sansom: 1980's bizarre transfer saga",
     "Frank has a point to prove at Crystal Palace, says Standard Sport reporter",
     "Arsenal accused of complacency after Crystal Palace draw as Premier League lead cut to four points",
     "FM27 predicts every player Sheffield United will sign if promoted",
-    "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
-    "Barca to rival Man Utd for Mateta - Paper Round"
+    "Barca to rival Man Utd for Mateta - Paper Round",
+    "Match Action: Crystal Palace 1-1 Arsenal"
    ]
   },
   {
@@ -174,24 +181,24 @@
    "skipped": [
     "Crystal Palace – Arsenal på TV: Norsk duell på Selhurst Park",
     "Lekker Ødegaard-assist da Arsenal snublet mot tabelljumbo",
+    "Strand Larsen ikke med i Crystal Palace-troppen",
     "Ankelsmell setter Strand Larsen utenfor mot Arsenal – Mateta også uaktuell",
-    "Fotballryktene: Giganten vil lokke Liverpool-juvel",
-    "Manchester United risikerer å bli slått av Barcelona i jakten på Mateta.",
-    "Carragher til Arteta: «Mer kvalitet i siste tredjedel» for å løfte Arsenal"
+    "Palace mistet seieren: United fortsatt sist",
+    "Manchester United risikerer å bli slått av Barcelona i jakten på Mateta."
    ]
   },
   {
    "team": "palace",
    "url": "https://news.google.com/rss/search?q=%22Crystal%20Palace%22%20%22Fabrizio%20Romano%22%20when%3A14d&hl=en-GB&gl=GB&ceid=GB:en",
    "fetched": 59,
-   "kept": 4,
+   "kept": 3,
    "skipped": [
     "Fabrizio Romano drops exciting Jean-Philippe Mateta to Man Utd January transfer update",
     "Man Utd transfer boost after £10m deal as striker ‘open to move’",
     "Romano: Man Utd Holding Talks to Sign 55-Goal Premier League Striker for Pochettino",
-    "Fabrizio Romano reveals Real Madrid decision on selling ex-Chelsea star to Man Utd after 'surprise talks'",
+    "Arteta gets ruthless as Romano reveals Arsenal ‘message’ on Lewis-Skelly exit",
     "Fabrizio Romano reveals Arsenal decision reached on selling Myles Lewis-Skelly in January",
-    "Arteta gets ruthless as Romano reveals Arsenal ‘message’ on Lewis-Skelly exit"
+    "Romano reveals ‘busy’ Man Utd striker search update on two stars: ‘My understanding is’"
    ]
   },
   {
@@ -203,9 +210,9 @@
     "Crystal Palace 0-2 Bournemouth: David Brooks and Justin Kluivert score as Cherries snap winless run at Selhurst Park",
     "Live Commentary - C Palace vs B'mouth | 30.12.2026",
     "Crystal Palace 0-2 Bournemouth | Premier League highlights",
+    "Man Utd and Everton interested in bringing John Stones back to England as doubts grow over Lisandro Martinez's United fu",
     "Premier League transfer news: What every club plans to do in 2027 January window",
-    "Form and head to head stats C Palace vs B'mouth",
-    "This midweek's Premier League fixtures and channels"
+    "Form and head to head stats C Palace vs B'mouth"
    ]
   },
   {
@@ -215,11 +222,11 @@
    "kept": 3,
    "skipped": [
     "Bayern Munich weighing up move for Marcus Rashford from Manchester United",
-    "The night Crystal Palace showed the calm resilience Thomas Frank has been searching for - The Athletic",
     "The Transfer DealSheet: Latest on January window plans for Man Utd, Arsenal, Liverpool, Real Madrid and more",
+    "The night Crystal Palace showed the calm resilience Thomas Frank has been searching for - The Athletic",
+    "The best of 2026: Our staff pick their favourite pieces (by their colleagues)",
     "Premier League Briefing: Rashford’s renaissance, in praise of Arsenal – and the teams being cut adrift",
-    "Ask the Ref: Did VAR miss best angle of Havertz’s handball? What is persistent fouling?",
-    "Tottenham have come a long way but their big problem is obvious. So what’s the solution? - The Athletic"
+    "Ask the Ref: Did VAR miss best angle of Havertz’s handball? What is persistent fouling?"
    ]
   },
   {
@@ -233,7 +240,7 @@
     "Frank miffed after VAR allows Arsenal goal: 'No doubt' Havertz got advantage",
     "Disasi the hero as Crystal Palace frustrate Arsenal in tense draw",
     "Why Kepa is not in Arsenal squad vs Crystal Palace as Arteta explains absence",
-    "Arsenal XI vs Crystal Palace: Starting lineup, confirmed team news today"
+    "Man Utd transfer boost after £10m deal as striker ‘open to move’"
    ]
   },
   {
@@ -282,18 +289,29 @@
    "team": "palace",
    "url": "https://www.theguardian.com/football/crystalpalace/rss",
    "fetched": 20,
-   "kept": 5,
+   "kept": 4,
    "skipped": [
+    "Premier League: 10 things to look out for this weekend",
     "January transfer window 2027: what every Premier League club wants",
     "Bournemouth end winless run to push Crystal Palace deeper into trouble",
     "Europe’s wanted men: 10 transfer targets to keep an eye on in the January window",
     "Premier League news: Arteta hints at playing Dowman more, Pochettino avoids the table",
-    "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
-    "Crystal Palace 1-1 Arsenal: Premier League – as it happened"
+    "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw"
    ]
   }
  ],
  "items": [
+  {
+   "title": "CONFIRMED: Sten Grytebust signs for FC Copenhagen",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHJnS0RyRWZRRDVpQUZZU2hCSmVaVEMxbVlQanY1akNxRERBYTdDblJsMnpzTEpXWmpsMFVzZ2s0cGRwbzJuSWlHcXNEWDdiS040cUdKeXhpVGhaVHh0bHpVTHhiSTRPSVZTNXRQcEpsQ2lvSUJQcGFNaUVnMUtJTmN0ZUozZnBtSXlxTlhHZ1htM2xNRHd3X2FpMlRFTlEtaERsblpiSEg1UQ?oc=5",
+   "source": "www.footballtransfers.com",
+   "summary": "",
+   "published": "2026-12-31T20:17:36Z",
+   "id": "82de59e897c3ad",
+   "team": "fck",
+   "tag": "officielt",
+   "firstSeen": "2027-01-01T03:54:05Z"
+  },
   {
    "title": "Crystal Palace 'at risk' of losing Tyrick Mitchell as Man United move on the cards - Transfer Expert",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZ29IWWVXZGFDVF9PMjBqYjV3Vk1aU1IzTGxfbU16NVo5cFNySXJDdngwSWZSbmE3X1pDWHJPYTB6TGxTVW5vdEI4RUZ6VGF0ZkhiRXkzeFM5Y0F4YjdodDJ1a09tM25wUHJFd0NjeFlZbzl4eFlPamJVd1lPWTVNNnp0VWY5Q3FkVV93T2JULVBGM1lodEhkQUk4YVZ5VlNKMGN5bl96dVVhaEEyb1JNbmxicXllVlBpSlgwd2RlZ3ZjbGpRMFMxNEQ5aDVvMjBhZnJ3VEEwUV93cldGcHNGWnRmUQ?oc=5",
